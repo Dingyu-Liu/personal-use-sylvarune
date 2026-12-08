@@ -1,0 +1,26 @@
+{
+  "app": "SylvaRune TD Preview.app",
+  "version": "4.5.1.stable.official.f62fdbde1",
+  "architecture": "x86_64",
+  "host": "macOS-15.7.9-x86_64-i386-64bit",
+  "signed": "local ad-hoc, not notarized",
+  "pck_sha256": "440ceeefa82c1e1ca75ee13af3a0b75cac71a4dd3890b411c10f2c081fa834d5",
+  "runtime_sha256": "2da442de4a523ef71933cebecf20ad8842c67bd85a47a4785dd611fa084f1dcc",
+  "launcher_sha256": "7ea5d2ec5c60ed9af1d61ac408c3b0104c22e6a14d81177aa192afaf9ecdd577",
+  "runtime_bytes": 324612271,
+  "checks": [
+    "codesign --verify --deep --strict",
+    "bundled launcher runs exported camp and battle with isolated progress",
+    "53 delivered units and 283 animation textures resolve in exported pack",
+    "18 full bilingual character dossiers, five chapters, 25 stage stories and gallery thumbnails",
+    "source manuscripts and translation cache excluded"
+  ],
+  "app_version": "1.4.0",
+  "not_checked": [
+    "Apple notarization",
+    "Physical Android phone performance"
+  ],
+  "built_at_utc": "2026-12-04T10:28:27Z",
+  "zip": "SylvaRune-TD-Preview-macOS.zip",
+  "zip_sha256": "54e07d3fef47192f0bb1ad56188bbffa15bc612880e42b10f1ee3d3207b57cf3"
+}

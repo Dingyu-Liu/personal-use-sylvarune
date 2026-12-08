@@ -72,7 +72,7 @@ The existing Android application ID is `com.sylvarune.td.preview`. Updating an i
 
 ## Screenshots and validation
 
-The screenshots in `docs/screenshots/` are actual captures of the existing APK running in an Android emulator. They are not physical-phone captures or new gameplay validation of the AAB. Existing automated reports are retained as historical evidence; uploading the project does not constitute a new full gameplay or balance test. The AAB passed packaging/signature checks and emulator installation/launch checks; its full visual gameplay has not been verified. See [release validation](docs/release-validation-1.4.0.json) and [Android notes](docs/ANDROID_TEST.md).
+The screenshots in `docs/screenshots/` are actual captures of the existing APK running in an Android emulator. They are not physical-phone captures or new gameplay validation of the AAB. Existing automated reports are retained as historical evidence; uploading the project does not constitute a new full gameplay or balance test. The AAB passed packaging/signature checks and emulator installation/launch checks; its full visual gameplay has not been verified. See the [AAB validation record](docs/releases/1.4.0/android-aab-validation.json), [macOS build record](docs/releases/1.4.0/macos-validation.json), [download hashes](docs/releases/1.4.0/download-manifest.json), [source release validation](docs/release-validation-1.4.0.json) and [Android notes](docs/ANDROID_TEST.md).
 
 ## Notices
 

@@ -1,0 +1,69 @@
+{
+  "version_name": "1.4.0",
+  "version_code": 1004001,
+  "application_id": "com.sylvarune.td.preview",
+  "aab": "SylvaRune-1.4.0-code1004001-Android.aab",
+  "bytes": 210162865,
+  "sha256": "eaf7d69241c96fba3aeea9babffc1f2a8a423c6c27d2da3fc4d384ece83d9651",
+  "architectures": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "min_sdk": 24,
+  "target_sdk": 36,
+  "method": "Godot official release template + Android aapt2 protobuf conversion + Google bundletool + jarsigner",
+  "restored_official_unused_resources": [
+    "res/mipmap-anydpi-v26/themed_icon.xml"
+  ],
+  "godot_cleanup_timeout": false,
+  "checked": [
+    "release manifest",
+    "bundletool validate",
+    "signed JAR verification",
+    "bundle manifest",
+    "ZIP CRCs",
+    "three native ABIs",
+    "bundled game and bilingual narrative data",
+    "original signing certificate retained",
+    "universal and ARM64 split APK generation",
+    "universal APK signature",
+    "16 KB ZIP and 64-bit ELF load alignment",
+    "all runtime asset bytes and sparse index records compared with accepted APK"
+  ],
+  "private_key_included": false,
+  "uploaded_to_google_play": false,
+  "built_at_utc": "2026-12-07T06:17:30Z",
+  "signing_certificate_sha256": "cc90205f70feac2988ad064eb4a20f8867c031f9fa3b9cf9694b6de1e01c4bf2",
+  "same_certificate_as_existing_apk": true,
+  "compile_sdk_of_official_engine_template": 35,
+  "universal_apk_generation_passed": true,
+  "arm64_device_splits_generation_passed": true,
+  "universal_apk_signature_passed": true,
+  "zip_16kb_alignment_passed": true,
+  "elf_64bit_16kb_alignment_passed": true,
+  "runtime_assets": {
+    "runtime_files_byte_identical": 1374,
+    "export_settings_differences": [
+      "project.binary",
+      "assets.sparsepck directory order and project.binary record"
+    ],
+    "sparse_index_record_comparison": "All 1372 entries identical except project.binary export settings checksum",
+    "characters": 18,
+    "enemies": 35,
+    "bilingual_narrative": true,
+    "passed": true
+  },
+  "emulator_smoke": {
+    "emulator": "Medium Phone API 37.0 (x86_64)",
+    "install_timeout_seconds": 180,
+    "physical_phone_test": false,
+    "package_query": "package:com.sylvarune.td.preview versionCode:1004001\n",
+    "launch_output": "Starting: Intent { cmp=com.sylvarune.td.preview/com.godot.game.GodotApp }\nStatus: ok\nLaunchState: COLD\nActivity: com.sylvarune.td.preview/com.godot.game.GodotApp\nTotalTime: 19202\nWaitTime: 19412\nComplete\n",
+    "launch_returncode": 0,
+    "status": "install version confirmed and Android activity launch returned OK; visual runtime not verified because fullscreen tutorial and an ANR dialog cover the screen",
+    "gameplay_verified": false,
+    "visual_runtime_verified": false,
+    "diagnostic_screenshot": "aab-emulator-smoke.png"
+  }
+}

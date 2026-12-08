@@ -1,0 +1,17 @@
+[
+  {
+    "name": "SylvaRune-1.4.0-Android.apk",
+    "bytes": 210572489,
+    "sha256": "2b8a7860d4f0101d25bbd7eb54024bee725673cccc845d03769a8ebb93f19780"
+  },
+  {
+    "name": "SylvaRune-1.4.0-code1004001-Android.aab",
+    "bytes": 210162865,
+    "sha256": "eaf7d69241c96fba3aeea9babffc1f2a8a423c6c27d2da3fc4d384ece83d9651"
+  },
+  {
+    "name": "SylvaRune-1.4.0-macOS-x86_64.zip",
+    "bytes": 218250189,
+    "sha256": "54e07d3fef47192f0bb1ad56188bbffa15bc612880e42b10f1ee3d3207b57cf3"
+  }
+]
