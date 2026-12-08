@@ -1,0 +1,1 @@
+Blender ready. Please begin independent modeling jobs now. Read ENGINE_TASK.md or SIM_TASK.md and INTERFACE.md. User latest document only changes character design; scene work continues. Root coding UI and battle integration.

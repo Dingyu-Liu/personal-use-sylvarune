@@ -1,0 +1,27 @@
+; SylvaRune Forest Defense — local native preview
+config_version=5
+[application]
+config/name="SylvaRune · 森符秘境"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/description="森符秘境：守林誓约 — 塔防本机预览"
+config/icon="res://assets/art/app-icon.png"
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1440
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+[input_devices]
+pointing/emulate_mouse_from_touch=true
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.025,0.065,0.06,1)
+[audio]
+driver/enable_input=false

@@ -1,0 +1,5868 @@
+{
+  "version": "anime_pixel_v2",
+  "assets": [
+    {
+      "path": "assets/hd/characters/A1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ad6596503d68f47e2c6eb67295310febe49cd46bbcecc4ac16650910717d3910",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8db773d69c8a137450e86f8aac00a1f5d37e1bd5a37fe2dd05b2e43fa08f73cc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5469fc5b7aa7bc659d681f0b1e3dbb4b145f4571c6dc4a120a97575ca6bd5cf7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "7a7c56639de94e64fe7bae7b01e651ab438a5d25c590ca5bdb0bbc5f8d752ccc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "0c8f2815915ae00e6fe7e5bfc2d98462f417a3bf26d36aa2199fe8b318b8e2fe",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "d234b4ca85b1f03c6adf891da1e080355169bef1d90f3436362ab3bf7c88ef9d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "649842f49c604b4bdddad20118e3acde81da0e09840b9f0e183a98ad88cb055f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "edc570723f6840c8c49d72d982989f6b2850a4e75f1b469596836e095b948f21",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "56c637be10e029b9898f3f4663a02b2c98bb7475525950924a8cf953a8534e0a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "22b8f66e5d3f22ca622eae641edd30b4c4cef3377ad9da0a6db2ef43d8a39e8f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "815b0e01395d10169aa46f89b3272a8f1914d3db4749142bf2e1c8b94dbf6b1a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "649842f49c604b4bdddad20118e3acde81da0e09840b9f0e183a98ad88cb055f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6b95eb2b0d80b9fa1f179288f778e485f491df8726c4355ae072f1e38d1c4202",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7dad61ce0e3b8d055955b16de34915b9361076a30cfe34c4123350fcea5f9ecf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "179fa566cf3dd046d53acfccb0db0e1dfaf71e5e2cf09396622886886e1d6b28",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "49d70719c161702162b06100ae706959946a237f11cfe880073b8cef37b257eb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5dac8047366ebcc1ad680c8664611c1d12582cd596a9c38a25d7f0a7c99e8469",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "1004d66c1dabaae4fb0db03b7b5db54c28be628f2d876257204177d45720a2a2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "bab877d73966f103134da0bcc1fa2ee876fd6be9a6a067461a47af1fd71fcb73",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "16a68acd742da1058ff084915df5d892f1bbdaaf6d5eca0c7c2cb822148b8f8f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "95d20bda22976fecf1d0b0d40ad82870845dd175bb24bbf8f54a480b9614a219",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "ec3a8638b7916cefd8d45c3fce3a15e556aee7f8c4b33e330295cbe22cfb8755",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9abdf6b197972f30794657ae9131a949f1957031623158921a1e46f04f446d2e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d16130632fdc2b0c988421227e41ed85aa2de407918eafff8a83b209e50eca36",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "587ad54a73d899e3eb498f078786a9c99cfd824b382f9d38f1f3fd5da71847fa",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "95d20bda22976fecf1d0b0d40ad82870845dd175bb24bbf8f54a480b9614a219",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "295b7368b5b71404079c79b8d937e724957c25b768015e9f837ce11145f77721",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "49131df3f0d6ba070ef3279c36a1a9ba292b310a81e072249ad134f7da23f2ff",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c83c5f6855077158e50c356a60c598bf93a6aeacca45dee3b75f3b07fdfaf891",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c7a0640926a526cb7238c6f344559b077d4fa2f569fb7f2fc5d54d00ac02deb5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "8fcfaddf3832fc991dda6c89b0ad8702f29f5fd9f87739e1f4a7f2ecfc17e0bd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "22c17a18404cef9826d33fb78ea3ac14fcdb26c3cfb96dfdaeb8c96de3f51d93",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "241fb8ec92515f1be3fc4baae8f159526bd8744b218f1057d94e947596e005c8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "07cafb883fae08f62a901ba35a9dca8f5df573461a2cbe688e48a3669dca5c4f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "00566473f1c3ae014a03d28254464fac13a24fab7e1526a1d3a16bc9e45310b0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "1c500366f4cf4a95babfc16d79e833e70aceef684fd3faccf8761096ce70a876",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b604816d1ac02c2320a1cd1163bfd3c27b01fc7688a197cbdbdae1cb1c2b8924",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "70c4e99484c0897e1b2b0b8f248b8f112dc30331a1f5c65c3af44857fec253a2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "95a4d136a6b164156c62b7b37c207dbf11ef60c8e270a056566a549224dbf375",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "00566473f1c3ae014a03d28254464fac13a24fab7e1526a1d3a16bc9e45310b0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3480dae455d33ff0c840d48467fa7831fa62585bdc4f58b88497e513a83d82b3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/A3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e338a12f21f9d7331d83980a1720698b9535032cef5517b83d818eddc8632383",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1f67ce30b2e7c4a4170ae35d44d26d9ed4bb755b3a5a5d1bc822737dfc32cb17",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3f0a014b2a4ea6fa924dce15ea5d3ede2d908a200a78d8758b8b7e6252c10555",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "fdc240175ce5a8eb7e4e575714e0ba19416f37309a16f7e77885d3ff832e3751",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "4f5318998e85a582351f792b8d00d04d8598de8b5ba2cfe6807f88d83b1e5b2b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "0ec8fcd82cf7158364f5aa27ef52cc1d0de56832d4947f0c2d6b394199260514",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "7c0e79d75783e09d27801ede90169fc45a197b9f0eff70464876bd894c6e5385",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "265e182d749c5293f7d04a1e1278f10e69c4ae9a86c0a4865b776006d9f8bba7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "31b83cd6cd2b4ec389beb805d0905e2c32cef4ab36639c853093472f9781eb54",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "df7b03eaf5a19f2dfeba1ba7d624a2716d91d7efe77b427f52c8b2e9f8b93bdc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2e679f4e459bc62cb157c530984e76beae2ced9b1ab80e104dfd971adfd57c7e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "faa17d3d10c0699ebade92c7fcd0bf5b88922ad7d8bbcdd6e010b650628e93b9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "265e182d749c5293f7d04a1e1278f10e69c4ae9a86c0a4865b776006d9f8bba7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "28b0ee22f400df4258a1938105e44912b531a72ce9aa6d9e9d4a08bc6ac549d7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9176111f506c55761242df0f1851585ac87d14c368b6cbe226ea93738471c375",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6cf9d7397fc7f8bfba1737c604b572bd3ad7cc302726bd279536c9c97eed3716",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0353ae863855b50f79bea65c5519f8141fa54de8ba7b46d7859291a48a838c7f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "ee7c640c91e109f5a1aaed25d12df1e13af2c78e8340d564176bac955da46ef5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "9aa2af0758e59fc94884a949dfccbcb3aca4aef643d38fa10062d3ed3e72be36",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "abb9eb1f4bcddeb7fc76c81e28bb9a1f2296c6c2439ad6e7596cd86bcf5c88cb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "c80172d3da6961ef1695bfafaefeafeef9d28a22754a7ba38a9cb954b59c8c73",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f79e461efefedd4088b95d24b4e6975d1b492a0d3b2dd44109372661c218c378",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "fe46ac0a95204ec243eb0775bb11ca1440d5a191cfc13fc65c1084e404ae9dbb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7b5903f02c0e32c35e7a63b364f91583cc8adb6e3fce374b44c804476e7b9fbc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "b687d2d002d1be6683af2d1c0752f6763f1440e173b97edb5a35b7519e1c4720",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b05130ac6e8da2bbd31cd29bda4f9f8b1769cd0844fcdc2db5c69f26476d728a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f79e461efefedd4088b95d24b4e6975d1b492a0d3b2dd44109372661c218c378",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "03cc6d665af27712d86baa755669e42b9c82c2c92adbbb75245aa1035786c131",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bb4806c9e1bb6ba0e38a735e0130d224169e7782e49fd249b60f2b7aba842bbe",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "dcd784c82ac083a1cd463860bbab140292e45b699e3a313c2f68e1422f1f5224",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "34a2da15fe5befbc88f48fec6c18e97fa3fb432556b884afedf4fc4d95bd90c0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "facd4c4792337115d2d6093402b5de44f01c274052e470c030aaf7ff5ae1f125",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "cd0cc4887e18de160e2e2a28da592222340de08e901fb2258f5a4890d843a52a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "099b270bf1ce7b1bfb10525bb795e642c9246261f8b38bcd36906bbe9322fac3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f45a2a6abb3918b83d25e11aa945b732499c4606a7d9668669a7d49143e2996a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "6d207741975c941918308c2d48be493ab935631e952336545ea4b87f76fae12b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "071d60241da9b8e5de51088ab0a2b71357e9b0a0f10fa5039aea7b7373325aea",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "27ce6fd8b1659263cf74e64cfca94444a6e2a57da1f6f632bb3141a025088c54",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "a4854a6679ff9040df601e0d741250a0ea4795dffcbbdc67ce353f6f319e55b4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d5278098b0e4cf5edc1ffb85ba03cf67c08aa6eac939853278a06fe9b5c25b92",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "6d207741975c941918308c2d48be493ab935631e952336545ea4b87f76fae12b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8bc77a1f0830cee5350cf1dc22e34cb180c883382a1a1e13a8d2ea38711ccf4e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/D3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "cc0e370751cba5e63b5264e539a6634e14c860ccc3c3142af253ed76ca2996e1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "deb745d8bbb2c93b82c9c47fda52e2ed253de8472efeddd6a4fceeab86b0af6f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d99a31ceab5bc69c6cefcd6395ba1396aa0f6f8f7c06e7057b2eb431fe82b9f5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a7a93db1ea17eec191578f1030c2e43b6c702026ef98bfa7f4247fe477038390",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "129b0176e3428eea62c19a953c8074a55f0beedd8487cf0445c849730712b714",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "525e42371921426c37822ac276bd18c7f8b8f6f2d7aa0fa5e73e5d754a5a1a2a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5891b5d9306aa8ccc7e5e0d008ba37bd42cfa81d427a74d7bfc49e092777bd82",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "30290073c78864f29a121fbd7871ecb51707529ab9548047c748f2081e52943d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "4afebb0d1929d35056464dfa1dcb1611cfa146cd90823f96ddeb54cb9f856081",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8e88d68213d2bfeeae0ba0fac1cc8c672c25082b9e7a78c2ec19321e3805a20a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "a8136fd92c28436896d19ac83002ac48900742f7b6f8df828a34f94812e9d229",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "676827dfbd6e5416a5e2adad10daa922497a20c3373e91b8e3cbffc396e92500",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "30290073c78864f29a121fbd7871ecb51707529ab9548047c748f2081e52943d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e5d2fff5948d13718f3f14d0deb7c6f3d4b92a520ae43df4a6c595a20dcb698e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4d4b4e7f3fe1de3df877c0b9f09eef7a3ed30eff076690dae21593da144f9579",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c8a4fbb3adaa7916ffd003ec55268230a93d76bfac205acd47271bf0a6d6dabb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6915a4b313c9a043a12ac6934c963cf2a0f2126fd78f0dc69656ba66eb582b0d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a721553eb95b64fcd838af4cb6a8ad8006a13dabad99e31ea961dfb1c3227845",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "25569a332593355282a0c3decb2bdbc5a177604eefb192c9384d2d0e50b83b1b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "db8eb6a2d3cb146ec0b06c580725d7dd6169731a9665e7533260a0c8fb8af22f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "518af702d3722d86e3e0d2ea302a7725f761b8d62cf03d6e5ac7409c10b8dd62",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "65394c520e22f846120b7370dc76efcb885449305189ec0f63707e0a05d4d79e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "6259c89d43cd2e4c93af02ab5477cdb076f1f0a6b3ddaa5eb411829034729f3e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "98e420714f98dec955dd7b6ed54c7f1f779707cac22d807702d977d886c17d43",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "eb963c9280b39c955752f6eb3c418678f2e44f7beac62d40c3511a8394e69075",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4371c099dc26d7967c41b8d45c15113a45277c90209d0434631355bf547f0aac",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "65394c520e22f846120b7370dc76efcb885449305189ec0f63707e0a05d4d79e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a805113dbf879c1c74956466134f7055ea56611d095759a189270ea90a1a0d73",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a5c24fc6539c580cf8cb45066f269e9887364c3b7faf8c5a1fca2d99781a6596",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "644a9637ee007219d115c48479af4de88c7295cde22c13f8fab934f787db676c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6e741ab074ad762ea4f15ebab5cf18129856e63c4bd8ef61a87d14c51784a2f5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "28ce9dc18668e92992de42387c567eb976f9f8f5a72f964654e083e7e7ace5b3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "3070f2e70488aabb3800ca0278bc831c9f8484303dfe6c9de8e8958ebf1e075e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "2fceb0f2dccc369650b689c026c36c1395e045b4e0e0007929fb66d1d28d49b7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "af0cba87b530aa1efe3f62e1a197091af98c2e10242d370c1cb05c67f122700d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5f1678767e3eca22cd0d662fb7eddfcb0a14fea27b8fcf819184782150af2ad7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "27808db1202abba168e62e4ff3182d5d0fddd45a3a439533f2a82873455b9bbb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "49ebe4e56ea0346900dd9735ae561549957774501c9813b4fb385523393d2165",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "276e2297e21fb3e802c4613d6062d6c502b57d68c09b99a7308c161821f85ac9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "510cb1e7c24e23f385598e433a70d131c57b76af6ef9a39e58c864b106092c30",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5f1678767e3eca22cd0d662fb7eddfcb0a14fea27b8fcf819184782150af2ad7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "fa365bd16cbaaf82e9af21509d2f8718501b60e7667a92d70d8f3f1a0b27dbb8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/F3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "719b58b9fa4a89dc063d5e139b88228fc46fcd76e6f82d82e31bd79bcf0269b2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "fb88c1e418bb20d2fc2d9ee53f2b37ff8c8123775ecaade30229384dab3652ee",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6c8937086f2b7753e1526d0b41adb99c1a4173d2bd1ddda616b8ca3434d80a40",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f43673c0f02c81e0abe7ee864951acddc4d75f7ac0c71ba5c9ee8ad14aaa7a41",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5ef55760f5473a5dedd62c7e0d66c6efca40533eac055c30f6aa9b84ac15fdce",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "2a0db0f606e387a4c5be24976bea0dc5ed666e213ab12645eb5eff5028c8551b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "0acd7d879d3501c43136f8376f61d042406e36bd1d8a5481aad48ce76290ad4a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "e0534835c82ea76eb81899116ddeb12ce714dd9fc4c5c09a42c23d76506939d7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "e8771bd55b7f2eb4ae42fadd98f335e45af866bbcac1eee00b44e71a60fd8edf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "330451f33146f315cd1e864eaa2d5658b90e6f5e1f881f5f63f492a0b3a431ba",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c0f9a30571ab85810390db79adfe3d10f19bfec7a534094eb09c5a0f8fe7269e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "adfba050da015e6f1ca3f923f9fef9f9466c4add4ab5f0ee9fc38261d93bba77",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "e0534835c82ea76eb81899116ddeb12ce714dd9fc4c5c09a42c23d76506939d7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5e06e1644248a70938c97ba6d9418140b190284b3a589fd93560dbc4887ead97",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "78c500e34275021de3edf426e4581a351bcd278bd0938b81b983e6e6b611b170",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bdd38082bab2ffe54d395534398580f5e5321f88cd20a28207e4b4d56e9569c1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ac72df1bd97d88c9b84ce02d4846094db990b79e65d084d66236c8aceebda1b9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "b6d40be96c420eb7f6f87c0c26efb2762cf8a5ca8ccf902f07cf12751381921f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "85c85f40b355882e14cb9c3aeddf44b9fca58c9c0a6659c7bd20fcabdf822ad3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "56df9789c18410797566e293b5f723a4225702cad79ea5eec6d047807f1ee124",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "d3677c31251923e51e5ec0f6fcf45758196147b386d3f63fa0f36065314c560e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "820c03ab8d912096bdef0406ad0cb6510ec4f769ac9d79632ae4a93a3b8d5a66",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "69b5d103fa3a539e3c48e87fbfe82108a68489a36a64150a7201155c12784d37",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "607df69ea7e0930fc8d4101c90d998a743a04eb95b77749e910cc83181309147",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "17bef01464c8666b344392aca2b32538c7fe499b228fd44164bee7547dc12afd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c445a4007841cd3f772be10a86e047e42769f530633cfa0886572a8d0921fbda",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "820c03ab8d912096bdef0406ad0cb6510ec4f769ac9d79632ae4a93a3b8d5a66",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "53b619d6201511693a15f12f78130c506f01734cd7b1db5f2b9a1343305e3d64",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d8c2d4b1f323484cc64aa26cb7439a959c42b58ac87c65f2ebc1cb134e6956e8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "78c8475d1103454a345b3e0e2d2c97000e3697f9536d3f1b71f9ff90dfc9f2dc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bc2bef4fd3c3bc7f5eb9c6e8e0c3beb49447d170b3d3dc1a6f3fcf1efe7c420a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "82fee15906f2d2c127cb245157c096a7ae105832cebddbf678cde21602b2c4e7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "4f99281d4032b8a3cf0631e754e279f5d98e258ec99ffd8db65853549eb7607d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5c1a30ef9be5d4997f6240620e1f3aab08ca6820ca04b938ffe92994c5abb482",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "d5085d791d863f6e95d50a7db2b2bea5cad305013361e692f30f0c13db9222ff",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "2710f32630824be509942819ebb464808448b4bc67e69deb749fb3e0f7b0a973",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "2f9e525592709de857ae5cd4d64e39a92bf83467ce1b04004498d7636349c34c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "05a29dafbf647118b83d9a166fc4067f9c7397262138e7334ffd7e6fc57a80e9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d80873e0d92f96dbadfac998911d5f87afdcf83e1400549a3c97107bca8ac2d3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8bda2f943ea6ccf5f6a0ba0730b62f40fb1218ac98545d6dfc40b68f2c73d483",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "2710f32630824be509942819ebb464808448b4bc67e69deb749fb3e0f7b0a973",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3b7a1cb6c6fb3386d485db20f28018fe47219c1f3ab58e4b3acf717b259b1bf7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/H3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a4fce51c4d8f651debb658ebd44cd2e7eda2e40e49e82da84f0823ed30baca9a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2e074c6937cd5bf83bf1ebc877a8cc27dace88d41360a643d28dbfd3b3717370",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "807c608eb0e4ea1e456a7b9d777ce5a2eb961666227c861e95b5e80e3536bdd1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "553487aa4113d50339e0229b8ec9c9e46c6a89fbf32b96ec052e5005e5ed5a9d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "07b8b2ef42677eb5f44d01ae674dcf230bb24dfaf71b6e7bba373b7462199235",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "48715b5d9260cba758bae7d3ec05a56a4fc99c3a92c52900b3a0c99a3eb9ff79",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "ffa2881fcd2f727b2b4398bb8272f18fec2390082e281f1a211c017b64abc5a1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f7aec45a77e355e6500bab4cb731d2f9d7c6c295a7d0c845d7129e0570ee1356",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "231e51b98bd255cef8024f9da9b15dc40bce3c818d77787cd93a90535ff215a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ab692952d7b0020f3ab061b4fa7ed14fce288f51db723eedc4205c5e0458c66c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "207d0242be310fe5b392bf34487c73108d978a9d622dcf6467a7ec93a078376d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d02cb55bea11fd73e6793a534365e1c8a41b31914ba9f1dded666bf09b634bd3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f7aec45a77e355e6500bab4cb731d2f9d7c6c295a7d0c845d7129e0570ee1356",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2e825d0daa78c6436bbd6e6f4ff67eebd05c320c7ecfbabc2836987286463dcd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7699469892f336ff32a5962892624067ce9c6197b4b5b732f35a46c2597fd06c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "167a48ff4e249233006ad4816394f5e92d07355ef0eda14e33779f2db2850010",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7292f98486443c5d11c6ae90164c2680326ced4a558431b7bc1e584b8cf9f3af",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "3b2128f6d1a3ad06d12f11b22d2a342da78b7784e03af0ab98c3bdc2db78e00e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "8b4cdc6b407d5b85d7ad280ead3f5505b91b49569f8119907a3c2333a816351f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "4cc8ac030f802e701d01142087b5bc554b11780f689c124446bbaa2f6829a009",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "eb914aef539d4d868f057f468aac91332e0ef773bf286102eaf847bd0bfac1a4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "605a9565c75f0c8d6e3a826b13c4e09ecd64684c7bf389375ef20ad1f876d1a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "65c8a9b5e30f419d97b4ea8ec7500410789a2db8b2902ec82412051a7a8cf150",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "33a7281f451d28e70f4c5ce2fd39eebabfa31bb90c04331699f579cb05d8fffc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9ff309bc5416b5eba8b01b8915fa86048361646bfcd71af23d5f01f3e9531e97",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bee88ae9c1848c9433c9a730abd9483a692dde9a2c4293c058c8fbb17a05760a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "605a9565c75f0c8d6e3a826b13c4e09ecd64684c7bf389375ef20ad1f876d1a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "f5e37c4f2fdf50ad1efcef45d3477e66d687097048dfc3d19f6b96cba07d26f1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "27d44c50f158a16b7759468c9add15a36f94eca03cc523d2ec96883f1d46b1ac",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5511beaeb15aff41541b82bce16453efab802c16f35afc79548fcf7eb7c4bf4c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "02bc22af1bd4965e21d6bde8cc7253f3fb8e704e21cbbc8c2bf94def12b1cbed",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "36f2702178619f2b6aa0558335dcb4cd57efa60c343e6c1d64d3592c04f26845",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "c26f57714ff6f069e1f8f6804d3bd6bdaf6b44ec23be5d1f1dc4f3432377f599",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "8e709b23e0fbd2db7e0658787b8831517b8735f7cdb99f32497b2a22e034f979",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "7064a46b851032d5f815a0adeabff4d94ea34c58f874562ba02d8ef0ddf202e8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "792490800d4a774c79f9be12e570af22dfefe92f9bd989517d5fa52c53d56022",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "a3ad46e06f41111d9880ef4662b366ee5be3527542857509f26a72c5bef71c2d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "92e9e46f50476b70803c5735eeb208fcb831165589e661d505be6b6291a20cee",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "fd9da175c577754aa315b6a0f6bf47bb098638283f7d1110f9918fb7cfb8caf3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2e47e3fcb4a48d6ce549ad6c94493165ddd17414f0cc39133230c5c650e4e2b9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "792490800d4a774c79f9be12e570af22dfefe92f9bd989517d5fa52c53d56022",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "304579339a143e0f6b7fa07de8ccff841df10b91c5f50c4e1fcfea9ef3b5b194",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/S3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e79a13486ca490524247a5ead8aff9809edbd99a6c299c9650bfa82480397036",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "db920f70be84f429d601569ddde05214a031d7968f6463fe72198f470e96fc14",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8eae4c4025d5f6b2f30296cd51e665effc4bd337545014e5344dc19b3cec040a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "7a4c752a0273a4e471e072c1ef70504263ce3d44cb02336f93b46fb6064923c9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "37c189edd7ad443dfdf90a74e22fd97258b2b11bee4c7aa0f6a892fd509f15c5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a95831ee59bc7b8321abb0e84a105f6a0b9955b19dbc75491950ba683e4e08b3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "60510bff52fdbf61655a08473044ed9fd9b6e87e4c50d95f7cad4a942f35b61f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "51e2f09951f1eeec9211be8101c1d72dcfa7de366d4b11a261f0ddb6f72836a6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "5f75fd97424663a4891649c792b1a1b2117c3e84ffb57dbe2cc575c1aa42d1d5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0b22b6be91f2b79f4752aadbffd6d3ad52fdab68393aa445ea68f1b10c663dfb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "6cd407c167daeaef6a700a576a3e6a64932c304e7a7b77f9925903f2f881ea84",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3ff5176f6bebc4a2b871ca02f3f542a0153977c4947b28cbcaccf379e09a62de",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "51e2f09951f1eeec9211be8101c1d72dcfa7de366d4b11a261f0ddb6f72836a6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "838f4076ccc997dd0a979bebd654c7f1333f9795cdc1bfc7355029669756fed3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6c42f10916c34ddba5f9bf4ead05790ddf07645257763eb1b8b626b35e446783",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "237dbf27cdf8bfdb20627c276b285e7761b23387dca3e70c15eef9dc02217455",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2f60675ce0fe44b053393e768f92ae5ad6b43c8dd0e429bbd59887dea0ebae81",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "64a3f5bf01e8cdb4affe0f269854823df605fbd721fb248845517b4d71dc957f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "f589f832c23878c4f16562a556200a1aa7172a5e1ea1bd0b72bb7361bec3008e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "5c297f19b033771a812c7ae2aed051b4fa2d26625d85cae1d8e740df22dbfe8a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a9583766cb9f79cd7f17d1e3547d18ef0755dcdddd53c799eb6206dfe5c72ea9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a0ae4602ff3cf7b74dd897db59ebca0cef2e54847028e77164a93fc0c6c8868d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "cc807047e0166bd7baf3efa531ead95a20f760b34e20f8144e5592b95f98abad",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e2944be566860bc5898e2c4fd4528ad0ad8df761ada26b10e078a9a914b1dade",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "0ed244f5900ae6fa6f3fe2ab3cbd4c39b603796b2087f91466c2db7b90b93b13",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2989d8ce9da2be51580eae58bd6e90d40ac4c5436c1c2d6fecd0155802ff4968",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "a0ae4602ff3cf7b74dd897db59ebca0cef2e54847028e77164a93fc0c6c8868d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "aa25f8095c5c8360030702efd8ca1f55e909657751611d123b051b1069cb6beb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "93c9d2f2e6ddc21892d472294d85acc95d5b86417739f5ec34577321d738f3ba",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ef4f00eb71d27425f256765c31bae8a2ca3f5a6335a19a89e65cd3b907f3c487",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "274fa7f2cc7d59a1e35159246e063174ba2634d685973a3baca7ea0cb3847cc6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/face_alert.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "2c20baf5083b00c95a9828b26ccad472d6cebbdbcdcf8f620c8410ab241d5f56",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/face_focus.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "8719e67ed53c03dd27eb4d174b6d7737a4b5c5bb2df622e51f18e42f15a8e7d9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/face_happy.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "9bd72ee2e2f168ed06e85279feb22d972eafd67ce04db5f33e4fc97e32cfaacf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/face_hurt.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "92f29683191a68a0197cd2ae5ae5e1ebc3d0f1c68317d091bab5256996553888",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/face_neutral.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "b7fd959226feba3936aaf7b980adb7b0fe9c0d74b8faf9408fe16c30bc6c3e1e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/fullbody.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "4a46aed42bddd8c6290d7c35be66af4e10c315fb3895071796b522d5046ebbcf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9cb362c5ce3f1cc40b386de0f684ae4cf6eff46fc14d89f89d07d432861dc0fe",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "32a4fde8afa385c03b0a444c8790abdb7f4f393d7d3a91a8e2410f988631f47a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "f91648e0c66d35bfb84850bdc06b5f27e738ae017e554e9fe0738cd5494ac5f6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/portrait.png",
+      "size": [
+        280,
+        320
+      ],
+      "mode": "RGBA",
+      "sha256": "b7fd959226feba3936aaf7b980adb7b0fe9c0d74b8faf9408fe16c30bc6c3e1e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/skill_sheet.png",
+      "size": [
+        1152,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9dccac519cac837360e1c385d6e1f276cf3f539134748683fe30c1b53bca6649",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/characters/W3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "317ff1e8a7010fb216aaf955f86d4230636162b0d7db7c7c9dbe95d86b65dfc2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "16fa40d880fe20d49103ef10b729c389a16e07027b2b7901cb046969ac5e3136",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "41a1cda29be383d3fe3dc04060500f14d1d9c73e534f9a89957688c0f6cca7da",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b32a9266f73005095034194ce73bc975bf1aab0a2188c59a0bcd55d5b58cb38a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "88d06b8362cee565cb7809adcea66caa3ac76c7e9220478abd0f7d47f1341fd0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8ae0e6c927e8348f6d2248c1faf0ce10a7c180196429adb2e3c6f2b6f6905fd3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "01aeb626dd2d5173933d947c768a917328cdb847d9037021c24969297e582f03",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8f8493b03086bca7a12960db9c7f7e520bc0a0b45cc2b4d44df9aaea40892217",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "210fecf618f8c431579f49e1cb01eafde0a82630fbafdd29b54a127274e39b50",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "92bae410ecea3a821c5530f1bea8ea3c3bb80d3190b08f47d392dbc6d1a55575",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "cb09f0c005a4127a47a2e85fb9ea2fc285c5a9926262c6f7ac25859bbcfab693",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7d239e4b5591355f1a3d3298c4dc541122eda83b24e776db78eb62ac06c4d0e9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a19e7c58cda2094fd4be4b5099b6783aa97ef981ae6101048bfbf8fb7514a1d3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2a7c548caf7199a64ff393f03a6c5776ff0a3129a1aa810b0cadcce61b4fbd84",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "93aec3f4939cb3c4b079082916c4cdee405ad630287ffd9c8754f77713c5ec77",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e94ac76f3e9c263fdca1e834e2e3c4ec6770834d567c2bb09f240cc3ee0fbe93",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e28fb77b13f043e07c4ab063ec426dda7b4ed4cca49616f4507fb8ae7588ea50",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "55db8872abf7e7d4aa1e9662c5bcfd77d50c35e0d83e92ba69d9b7f07f7f8254",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e740cb7e24e75c829b2999c4619cb43b35c210d2e8f3cd6a1d75f1664d17089a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "948d7321a6f3bee5932b010d838d7e5bdec180a76a5b8b717df6c4c93842ff27",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1f3b12224a902090607062a193a174b61b4da7423732e9a7ca89d2e01a2ec4f8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "aaeba3c4f8c13b4a6aed2e9d4bdacff3951b9874546cf912c80387e6ec506e42",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "628ba58ca2e045271fdce6a390230881971aa195e97809f1d86fd3231460d2d8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3ec8370ea2b1194786f0db422902ef2a08adbc97d9757427b78263789d382067",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D4/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c6248f4d5f85823f102300e50b82eb2a07c1932eb472fecac2bb936154712a91",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3a4de5a8fc559b7125517cc4038ff089cf3fd2aa480bb750c737d7082fb3dba1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "02fba43fda2e116a75b226fb6b0d930409bef979ac09001cdc728e290e56c45e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "50539fa68a54bca05b9a4bc155dd11c64bf130d0da6bb5b7b6e27b7382254a02",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "aaf1e40854d90186c85f23a83c3cbb903d197b6c19f08bae33c2cad7202fed6c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ea75ad00ce1efed8b07bba79985e4187ae83586b7940ff6f635ed86b8be27a5f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D5/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "967e220a09393aa168042b18ff821306e69d96d1b9c8159a3519f7694f5d44da",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b9616cd1f736dfa2a63b973d745d9a5e3add18e47694af734b7e2085ca370b04",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c21f1598cd94a324e4d80ffb346b36e441a44533c52002dbc82d1e3abe02ef9d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "055f5db621de482503b3219a4ef90a78d47991ef7a783ff46c3cfb1738aa2fc2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "415abbe86adaca4e8c641cb698ff1e9de919df18eaf712faf934c3aa29d38904",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bd1a8fc33dc73d911d12ba4ea1d901ef4cab0b5874c2482d0e1618fd66cfdafc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D6/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6dcb3f6b5c2f79464e5dfe8f3b9b9fcdfe33e716440ab17265d121c5b967d2eb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9483478eb5f160639fc69eb38912cebf24615bdb801517659a89cf2015f1b150",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9971bc60dd9919912df2fe431ece3bc8361eef5d7d29684eca0a11b9cfca5514",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a452e9034811752576244498a2138ee5b2b78223bb34026f8e4ff89e2985ac0a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "42f90238fdff44dc6a5bd2d315030c408d464d542ac807b3a60a7d7536a97718",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "f86a7218667e6d6e86d705f0449c489d1b78fe6409d152898957350773b66cab",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/D7/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "cfd34c9b4abed124c9ae72b97131b197d7c6f45fbbd66efde87825ca34fbb672",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4948dccf410aee302ed69441df5fac72b988f80e91814c3578fdc119b420dc67",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8d97b12f1d473aaa1967131658308a42118d5fdf337a11c7cbe3a8338c44884e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9df344e579d9435c821c9109543148f1c91949b7b8e9f820d19121f531d2ed71",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "271b32f9b3f8db8ae1c5157c6e411a42a946ebd60f218e2aaed86e445398c8f4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9335fe63bc3c4255760faf7633ea25d36ae0801097027601ab9b920cad1286f6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c2723960e56f3479609ef6808682dc999a2ffbc1abb537a752aab0049e23b0ae",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6dfe4ff012a2fc3dde7131c24913c9bf63f77bccf09fc63731b2a1396f0c868d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "410ef1165412984a53e8318c68f67d884a7b0a3e8c7dd0836939972af85ae757",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "775fe6c1d712b35459eaf43a338dd2aee0afd389f9b5c84b820cca7332c1760e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c9c1be1da3c493b94b23aa448562e43154d8f21fbdc2dee8405d37bbd82ecc78",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "931daf4116ab061c8b5637e423ae03de28482e8130ad310dbff43b90a11db509",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "7c1ab2bbf96899f42a79574e66a8541ac767fa3eb43e808fe8cbb00386537ce8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0641ff36d400a765c344bd4e119ca6dbcffca92ffa58350cda9d63a2014d6d86",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b27a8cac3b8ef6cc594b08d2af065ccf3472d7fa80917901d9a5763cf9291572",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "67c8f1a11765ec8a8057d5d966492991d81438951c5a9bcb57c0ca6b9867f4bb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2f72ea2cbcb57bdf45fc9762d254aedd8ffce427b40932f60fe699cbc819660f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "53cb81f42c49024d5817585a4671ac50b45edfda72d226b3ee6ddf805d88da83",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "811539a8c6faeffd7f7d7f7bf6c30056ca6699fde8acc6f7eb03a96822399d04",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "90ee2184754561548a263b5da5433d771c629375711f85c52dc19662fc594146",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c212b74d5dc0f1618cbb3ab40c6f903a4188a0a30579e915142dcb90dd458441",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5885168d56b2086fb96c879914b2e0b6d7434d688c4729b1c67a0a6a71a80e20",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "aeab9f37c36bc0f1b6d5aa0f3f69621c88b2429427f791cc43e21e839014e496",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3b9dc71b2517172f02d4a18772717c00485ea03cded01ac34632f6d40a2e79d8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G4/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b3caa39b0d0fa309f783ddf19a594e406f211cf24f1735beced25234e9443de9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8fd62ceb85684ed65a497124910b9f7385ae8aa52de17e0862145a25cde5a315",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ec297d655a221172d88047e444fd829ae035fa144bd1b55175d96bc7099f660e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0af902125fee371d62380754ebcedd1b7de73646daec6526573b469e2889bf96",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "16a77741058388ffd720025c92a38aa6a59807e9529c29c726edcd962c1ec84e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "efefea3c2e8b3cf1ffe7f453eea59371858fd9994f3c59f7f2b26fc2381e7f0c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G5/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0b04deaa57bb42a76550098272349fa592bde83fdd3989f3682964844212d2db",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "04652476a01414eb4c9bf1f7cc7b3e75fb07946cd4e15e6211b71f7269bcaa4a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "93dd07ae8e42c898536cb33e4f8dd51ac001016bbe8f298baef652c5cf05788d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b251f0be4f9469ab6f89a1691a1b092fb99dc3e5b8722a3ddc857ee17b663d55",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "6d8a5c3274e670fe2a8e0719e76ebc5056bd0653809291a50561cd6a1135a03d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5757ed12b4e80b7262b10063484e9d7e3dbf2b630bcc83b65d1cb3b8b6d29766",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G6/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "85ed168e7d0bf3deab1cfb31c893d1478e85f89d8bdba617b5df7ca231d95ce0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "90f5053bbcecbb8ce8e9367040a1866d848dce508412dc488e4047b383ac7bae",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "13eafdee76e784ecdc831e0659c7196d8a71792d5d64238b8598b276dbf1846e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bc4570ab437056b5f6e620c196f8f0e50089d7a5b1d23f537c050aa5b30b6a91",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d3d8e7417782516d632330313e74ad6d3d51d28cab24ec82b0a6ce210f6824b2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "89ed50afd316673da5350017a6163838e16202098c9ddc69f5369efc9ff759b4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/G7/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1cec538c0f975c26efd5f7aed0dd4ce0c35b60f25be118e8a7d87d13e00426d1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2fae74e7661428ef3a78e629938d0e00db4e56dcca1d672f181dee94a4a80beb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "124409a2b78353fbeb23b8ff2bda92d4d5238b78d418ec7c884cf61c0fde621d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "52f6630d24cd7bd4f768726e63ffabd103b3efcc23f9afd46cf3edad95bb3581",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9902d2ade4ed91531bd2c578842f8c4b4f0894c299da923541cad707b790a536",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "849c8a68d6f5682c19bb5de87362eef3c89f5c803fa45d1da14cd1b21b5f62d6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "aebdce3da34fe45bbc73cb0d7525e5d2a5c8f27bcd00f9bb7c36b0ad64b5acb0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "41643bc3940ffb971d23c5747933a81c3156911854d1a4751af72d4ab2c83624",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b28a8d150999fea36734941d86d133daba879ac15527f266c05c65ba9739870d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "453e73e7ae92c32f07ec964a34c2f5a9101673994ef0f53e1264f69006ca4986",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "386eee1cf698022f92122a1b64b9c0e3b8a742b63c1a95e1f21d1a8ead5944d5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "93cb9e1be6b2458e997deb6b2a70848e571fed560cfa0e31dff2cc77521cdf53",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "07481823c4f4b69aa3dac93eff810a677f75d5c4834782e1bcb5faee2e6dbfae",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "db9130f0eece66fa4264266ead1b8da7f3b66cadaa5f5e300c3e36808c9798b2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9986e717845d0d96bbc9735e98b99517c66cd7fb144908af0a42af4057460c79",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bbbaf9d124379b50ab3173c5beb1ce8a5c92df5c7fb4519dba85744e8d3c7db8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "dfb323c7c9ce582be458c6146f7b4abea2ec793be2151b7ad069e61263008c08",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0336aacec4bbf8023e4b60ff953a3a8227debb1c8e290585e19268402ba07ac1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "805b32d5175207c3e10743f96f2540cbb32cc0e302d33993ba2dd580ea064d27",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "14cb6fcbca43aaff979a543f7b8257b4044aaf1cc4976f5b42147cebe40132a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6b257da31ca5e7cef66ebc655323eb895d6d8b22adf9d036f12cdabf1d43e030",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6e80a9d5b474fa187c46059edc39d4190ea6beacf5f47c6b4554279535f99d54",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "7c8826884100c0fe472dc71ae5dc0a96651c42be20484d7ba801f33e9ac79298",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c2a5b1295137eb92d7d74a8616e0123a4e94a9357180515ba8f2a4f34209bbd7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L4/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "12e642835ebd7dd434d7419a726fdf908f4a795bacd42ca78754a4f90d2101c3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c2d92c068142ad662493cb271537b594a5108d6eff1e7212e4aa65c9ca988be0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "24d68f1d3fca7d3010d7b7df7a77b6453fc648af4ac3d7fe3f08a40b461c9d81",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "cdecdcf2bad0741f125335a6a153c4d8f13ef6be29036322b309c3b75d13e8bd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "53ec4cfbb0a66655e54b6c55354fc7a8b30d9e95f89572a62149293df61c8f88",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ed7d17133df0cd3b967a7ed49a645cd00e9788806bda3115a3ccb0337c591ebf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L5/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9aef1d442e49e766512e4685f025c09c4b577a280f34b6c17137e69b5fafb7e0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d7a54f57ec6cb26e3cad4c50f855bbcac7163d77a1bc9128cfd658aaa83a5159",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e391cc2cb8f7efecd860d90958207967d8710325157419be2eecb7f411e693a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "271fdfdb08bba81015ed9c8d6667da16082c75a915c05e37b7057ec78a9305ed",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "06a60b012fb84f6586c203248475ba1633d2f93bddcb238c3d3c3e325a5e8ecd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2be7a9062812f2d13fa7c0280f8b36857ecd4ee10e76754cb4fa2422713d617c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L6/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b5a7d10fa2b749817f02cca3e2d13c8c045bd9eddb52e4431787229e911d0974",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1500076a674fe3ac3fb9df4c03dce80f94bcdc3f9fe000d25e3d12ca68f7576c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bb0b09d95647df4a9d92063e29c15ee8cb196c81fadf38d5e3288cb5c827478e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c145da8d15d8caa201216d148234ec7f7411ad027f69938f9ecb39b25e6c0077",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e1d3298b25cfa970ad36f8634483ddf544d1897b6ae7652fa2678a4bca7d1690",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1f821f311e0b32fac93f8a1ad48bfeda12026210bfc37e2caa88c1fdd08d510f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/L7/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b761702fc489d30eabf299627f1e3b156e8815f99c657477def4e17568a2ae07",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ecaace13698073aa1fa4331681051dc24d49a293a3a60f769694abaa72cf0533",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "419d66327be92312e5a385529546cf5f13efc4cb52cda89a87d04db85fe38d71",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4f46dc3e24a7bdfee6e666957e92c60023614f2462e82c65b2f83b3012943802",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "44151f4300a49d1ca892ad1e1e7f50e8c8264876fb67d98391d77e92120d1813",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "52cb6e8cca38ef403c395c0b9bc30d4d915085c82eb26af4d3175e5619cfc9a9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0d394b94e243f8b88db300168b23c6494395ff90e294af120c9b23596d9dd1d4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c767076198e75e50c124bd4c9422b1ab0514bf417426cd52bed9f7f8971431ef",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ef47ccf4241a81ecfcf229974ef8ca4c63a5ed2cf7282d96cd9780a049e38947",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "67d18e5c7ab2543bcb04570b66619d7e16e471b526e5b75e20de9ceb7f19d4dd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "ace9d31f60ee0cab3c3f3165da9b3e4e8e26166ce8ed7b07ddc256722b241999",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b01ee34271a7d54a775a8c01370f7bc47383861def8a0dfeb7904f2866cd9ca6",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3f4d2707c6ff0393cfe6dd5ddab7033a45086b691b8617267ce01b45a634a655",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d24e3936d99bd02d6419baa819b7b6dc0e6b83ea94a11458ca4002832970ee8d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2365401db5242fffaf26e7fd055909da972e97810cc63dd38c8958b3dd019c94",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "793a155cf8a38f207a8ec9618684d8bad2833913b85887a1f5790e19fdd87e30",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e0c5725da519b9cb2efff1c9c1f7aca4ce2dbeaa7eaedd1856605171cb4b9657",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "87f40fb68b2b557289603317ed89acfae955dacf8e843c1d564010cd3642f227",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "473f70139e5b6a0a428724f16c38915b94d1153c51c6e72a82dfa2e92ec13d1c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "88950a29f29c4309164749700bdcdb93a90d6aa1942c40b54af02d402942863d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "921d0be8ed22f608c8132f7f672e089066c5e0425b5a7aee4825fa3587174aeb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "081cf523272f26f1d4224941a441cd69c3fcde0f5e35e9bfe8ff76d8bc69932a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "3d7372e3ca12c8f1799de90843268c8a7c5b4e286eb28e175a6ab15d05474745",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "921d0be8ed22f608c8132f7f672e089066c5e0425b5a7aee4825fa3587174aeb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P4/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e82f52900340ec873512ac8aecc19bde80a6106b9a45b563a00022e665932acc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "098bbed628ef60adc95248c6572888cce4f2424b020588705b277fdbf95bd2bb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "195fb814f06ede72f9b8d85141296401374bd2ff80ad08a5a97d1902b4e323df",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5c1e5662d0da56f30441bb69103c8cf1775421a13b9ae628dc5c34a9ed3f7ab4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c2aa67dd00158ce0dde6c1fbca159062c33cf2b45f224615c6f8e0a0586d8d2c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6dadd90a486f1301df3ec3e3f84dea07cc6bade98bf678fed21776b81bd9b0c4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P5/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b505bca384cec064e39a84f633eb3cc2c6fd1a8882327ce9d268e26d1abecba9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "8b9de9c374493e13db04f0936d05ac5771e935a4731020775ad701e6586c52b1",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "fbc0273dc76822af72970a15809dd369a5f78720fb2c4df5d41ff3debaa57744",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4005db4384fe874c910704a700369ec6a16467daf5251004995a92dbba0119f5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2e02a6d575bdc96057280cf2483a13f32d5e89f4bb1e97f065cf9791c84d20cb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0d0775534c17ab0ab16dd8c273d22408616024f029e879832737b697ba98466c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P6/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "bcf639d922e0c90bb112fd35edb18d8cd65567a4c6c81536c0b951724a02a9b2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "523325faf99677d6e0e32077477415d67c961d9f1688b531d69898a687a3b554",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "25750860e0ca3fa1d09aee526fec3ba1629949b860e7f1b0299c5b538f43fb35",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a8d09ce54baa24138389b8fc31495ee9c1ead7e5bc944346a7f4e2c3d5eb51a8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "3cdc72ae11da60896e0016939f4d6d1eda9532749456b18de30ae9b828be36d4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "55af65122377e92eb341c284d93037872b45e680b6e2a64f2655fc0e1ce1a17e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/P7/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b230eec85c09ca06a667e75f1aba18c6efc790081e64f794df228999fef2688c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a4727ecf394210c5e7e7539d59839c79ef8d6f559fad874337b4a734bcd7cf89",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9b93d2a8ae5ecc2664b055489f23a99963dbcf613f1aa4e02ae96858f527e874",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a99d68d7798a64a4b44e6a7956950e25501de7ee7bf439f61c98ac19d5013a61",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "dce6ddda0dea179941c8a05b781ca2a8595fbceca35ea4d1d7ce4b66302a9157",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ed0ebd0b12fe6102a2f6d3a7613a196fa9a372573f071e9fb232a958e09bc2c0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf1/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6665545d8f58aa1d9a8cf089cc3c5a3456191ccb6f698d0c497e5566f70e380d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "5f08c7b79c884145307bc3500935f43eec9777c9abfc801ecf7335447716d01c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "10ebf7e82afa9d62cbaeb0a27aafb0bd0fafc5bfa86a4ac5f4b77fafd1824af0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "fb74ab9b9fbf0f39371d35593db07469e6db766de7aecb3ef25b084df44560a9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "bc18d9cc4860452e66f67294401c5d4c755ae134780a83f9d5462f6a1211ce71",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e356823d0d8c8f07a26f9a0fa4f8b032ae1b750b427c99521d8920dae2d93793",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf2/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "ab6ffa326c4f58d24ba383e79baf42f504e628555b052dd1823a23bbd10069df",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6da34b6e2737d20d18e0b5141586660e14cfaede4e4d0a209dc1a669aecd065b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "a4742282b60d9da18846e553f8fb316cd5ad21a59474e4f564c7461c32391e7f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "b503e79a9eb590c74306df33a4100fcf281ba7ba58ff5fbe5e58a01d54491c62",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "de39022eabfee50e16dcd47de7e9f18900fff5bd9da850099bde0a5260819a69",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "615ad47c04c0ccaa156746c1fcaf2484fc8c68d0110a342f0904f61354590037",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf3/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e057a4a589636907012781d5a112f8f9f0bacdc8d9c50f30b287e8775ee44f61",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "be06abdbcaa98a0118d0ad3784b805f3cf3bd7359dad756749d54a1572f91de0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "2e2f45ad44abee5a7003b906761ecc4b2d6ed0c29bdbb891635ce8ac46b4675b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "47df26214a9243af7c92dcd836d3526e2406bb9f37bdff6698d8221b0e4fe6cd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9dfc5a863e44fc69e8cf525c2b6078d2b929db9abb0d05ac3c30c8373a7b0c6f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6508e677b2e2edd8c7a842c10f8a696770e9de1474f2051e1913149248d27dba",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf4/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "679fd32d1d2e3785985b99599cafdffff6ab1eb2c9fc6a22b73486d4e1e0e085",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "284077f2b339f970cb1c0c06da6b2ddf06fc6fee3e69130d525485b358c9b4dc",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "4868fbe9095beeec14549e970521ef16cb4c1f61cd4a2bdd05d9050dcca8ee4e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c41cd5e7cbcdb8242d80f0ccbd2eea76b438bf41bfc013f7594b1ef597710719",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "429833a9cbf4f2247d34bc4fc8c1b5f2e13644f3f6ebc1b20602aeb121e55160",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "af80cfa5f9006ed6ec32932e361eaaf0e6fca0fc5e6ff13098d3c55abee99365",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf5/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "714202337c0e2b7d080c5d080046f04ce29fe37d2e450816e81f32d0df596a6b",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "6c9cb10ba95f7061d32ddc5f19299d6a95c34c8a874a142f8ba375930fb3da0a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "07243e5a1ac33c34118aa2424766d5b460d4907789c94c18e919a5afd7985024",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "c2e2d119c460153a30fede0e06091ce53c17e49873094f1a7a14f7d9bd862e33",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "b5d73d5b41d82fe9a0b84af21b8e0e7caab6a5914bea0ad28655c5693fc41eb9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "1ba37ba86046172bb88c06709a3b927428a41f872e6fe63e140e54078ef7c23c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf6/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "eeaaaa0fdd7962cf48dc5b4604421ca0ae7707855d3c4ab8db4692afcb912786",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/attack_sheet.png",
+      "size": [
+        1536,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "3749e98bfb229d784231a5b3100f7c6d987c5938e88d03715a25cc0b847fa240",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/death_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "d5ba207c3dddb1d052dff1594792600555715a3bb225684ca05627905ff76e01",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/hurt_sheet.png",
+      "size": [
+        384,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "9c083e318247f4756fae220f6183809f64c1bb36ec56f042e1ffbc707c775756",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/idle.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "7715ff1ff2b5a4daf9638677eba6a7626598be71eca12aca2c14dc1afc6f1685",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/idle_sheet.png",
+      "size": [
+        576,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "e2d48310009dd4ade7ce3cef0824e8fa4056aaee82457636f61ea19794c16ffd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemies/Wf7/walk_sheet.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "sha256": "0aa065c3ad4bee1b54caa50bd9bcdacb9a5d665217ad7aa8beb9528e7d193479",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "88d06b8362cee565cb7809adcea66caa3ac76c7e9220478abd0f7d47f1341fd0",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "cb09f0c005a4127a47a2e85fb9ea2fc285c5a9926262c6f7ac25859bbcfab693",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e28fb77b13f043e07c4ab063ec426dda7b4ed4cca49616f4507fb8ae7588ea50",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D4.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "628ba58ca2e045271fdce6a390230881971aa195e97809f1d86fd3231460d2d8",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D5.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "aaf1e40854d90186c85f23a83c3cbb903d197b6c19f08bae33c2cad7202fed6c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D6.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "415abbe86adaca4e8c641cb698ff1e9de919df18eaf712faf934c3aa29d38904",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_D7.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "42f90238fdff44dc6a5bd2d315030c408d464d542ac807b3a60a7d7536a97718",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "271b32f9b3f8db8ae1c5157c6e411a42a946ebd60f218e2aaed86e445398c8f4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c9c1be1da3c493b94b23aa448562e43154d8f21fbdc2dee8405d37bbd82ecc78",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2f72ea2cbcb57bdf45fc9762d254aedd8ffce427b40932f60fe699cbc819660f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G4.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "aeab9f37c36bc0f1b6d5aa0f3f69621c88b2429427f791cc43e21e839014e496",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G5.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "16a77741058388ffd720025c92a38aa6a59807e9529c29c726edcd962c1ec84e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G6.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "6d8a5c3274e670fe2a8e0719e76ebc5056bd0653809291a50561cd6a1135a03d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_G7.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d3d8e7417782516d632330313e74ad6d3d51d28cab24ec82b0a6ce210f6824b2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9902d2ade4ed91531bd2c578842f8c4b4f0894c299da923541cad707b790a536",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "386eee1cf698022f92122a1b64b9c0e3b8a742b63c1a95e1f21d1a8ead5944d5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "dfb323c7c9ce582be458c6146f7b4abea2ec793be2151b7ad069e61263008c08",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L4.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "7c8826884100c0fe472dc71ae5dc0a96651c42be20484d7ba801f33e9ac79298",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L5.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "53ec4cfbb0a66655e54b6c55354fc7a8b30d9e95f89572a62149293df61c8f88",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L6.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "06a60b012fb84f6586c203248475ba1633d2f93bddcb238c3d3c3e325a5e8ecd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_L7.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e1d3298b25cfa970ad36f8634483ddf544d1897b6ae7652fa2678a4bca7d1690",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "44151f4300a49d1ca892ad1e1e7f50e8c8264876fb67d98391d77e92120d1813",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "ace9d31f60ee0cab3c3f3165da9b3e4e8e26166ce8ed7b07ddc256722b241999",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "e0c5725da519b9cb2efff1c9c1f7aca4ce2dbeaa7eaedd1856605171cb4b9657",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P4.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "3d7372e3ca12c8f1799de90843268c8a7c5b4e286eb28e175a6ab15d05474745",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P5.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c2aa67dd00158ce0dde6c1fbca159062c33cf2b45f224615c6f8e0a0586d8d2c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P6.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2e02a6d575bdc96057280cf2483a13f32d5e89f4bb1e97f065cf9791c84d20cb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_P7.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "3cdc72ae11da60896e0016939f4d6d1eda9532749456b18de30ae9b828be36d4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "dce6ddda0dea179941c8a05b781ca2a8595fbceca35ea4d1d7ce4b66302a9157",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "bc18d9cc4860452e66f67294401c5d4c755ae134780a83f9d5462f6a1211ce71",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "de39022eabfee50e16dcd47de7e9f18900fff5bd9da850099bde0a5260819a69",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf4.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9dfc5a863e44fc69e8cf525c2b6078d2b929db9abb0d05ac3c30c8373a7b0c6f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf5.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "429833a9cbf4f2247d34bc4fc8c1b5f2e13644f3f6ebc1b20602aeb121e55160",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf6.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "b5d73d5b41d82fe9a0b84af21b8e0e7caab6a5914bea0ad28655c5693fc41eb9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/enemy_Wf7.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "7715ff1ff2b5a4daf9638677eba6a7626598be71eca12aca2c14dc1afc6f1685",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_A1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "22b8f66e5d3f22ca622eae641edd30b4c4cef3377ad9da0a6db2ef43d8a39e8f",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_A2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d16130632fdc2b0c988421227e41ed85aa2de407918eafff8a83b209e50eca36",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_A3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "70c4e99484c0897e1b2b0b8f248b8f112dc30331a1f5c65c3af44857fec253a2",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_D1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "2e679f4e459bc62cb157c530984e76beae2ced9b1ab80e104dfd971adfd57c7e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_D2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "b687d2d002d1be6683af2d1c0752f6763f1440e173b97edb5a35b7519e1c4720",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_D3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "a4854a6679ff9040df601e0d741250a0ea4795dffcbbdc67ce353f6f319e55b4",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_F1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "a8136fd92c28436896d19ac83002ac48900742f7b6f8df828a34f94812e9d229",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_F2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "eb963c9280b39c955752f6eb3c418678f2e44f7beac62d40c3511a8394e69075",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_F3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "276e2297e21fb3e802c4613d6062d6c502b57d68c09b99a7308c161821f85ac9",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_H1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "c0f9a30571ab85810390db79adfe3d10f19bfec7a534094eb09c5a0f8fe7269e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_H2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "17bef01464c8666b344392aca2b32538c7fe499b228fd44164bee7547dc12afd",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_H3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "d80873e0d92f96dbadfac998911d5f87afdcf83e1400549a3c97107bca8ac2d3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_S1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "207d0242be310fe5b392bf34487c73108d978a9d622dcf6467a7ec93a078376d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_S2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "9ff309bc5416b5eba8b01b8915fa86048361646bfcd71af23d5f01f3e9531e97",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_S3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "fd9da175c577754aa315b6a0f6bf47bb098638283f7d1110f9918fb7cfb8caf3",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_W1.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "6cd407c167daeaef6a700a576a3e6a64932c304e7a7b77f9925903f2f881ea84",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_W2.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "0ed244f5900ae6fa6f3fe2ab3cbd4c39b603796b2087f91466c2db7b90b93b13",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/hero_W3.png",
+      "size": [
+        96,
+        128
+      ],
+      "mode": "RGBA",
+      "sha256": "32a4fde8afa385c03b0a444c8790abdb7f4f393d7d3a91a8e2410f988631f47a",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_A1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "edc570723f6840c8c49d72d982989f6b2850a4e75f1b469596836e095b948f21",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_A2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "ec3a8638b7916cefd8d45c3fce3a15e556aee7f8c4b33e330295cbe22cfb8755",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_A3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "1c500366f4cf4a95babfc16d79e833e70aceef684fd3faccf8761096ce70a876",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_D1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "31b83cd6cd2b4ec389beb805d0905e2c32cef4ab36639c853093472f9781eb54",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_D2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "fe46ac0a95204ec243eb0775bb11ca1440d5a191cfc13fc65c1084e404ae9dbb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_D3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "071d60241da9b8e5de51088ab0a2b71357e9b0a0f10fa5039aea7b7373325aea",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_F1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "4afebb0d1929d35056464dfa1dcb1611cfa146cd90823f96ddeb54cb9f856081",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_F2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "6259c89d43cd2e4c93af02ab5477cdb076f1f0a6b3ddaa5eb411829034729f3e",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_F3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "27808db1202abba168e62e4ff3182d5d0fddd45a3a439533f2a82873455b9bbb",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_H1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "e8771bd55b7f2eb4ae42fadd98f335e45af866bbcac1eee00b44e71a60fd8edf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_H2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "69b5d103fa3a539e3c48e87fbfe82108a68489a36a64150a7201155c12784d37",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_H3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "2f9e525592709de857ae5cd4d64e39a92bf83467ce1b04004498d7636349c34c",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_S1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "231e51b98bd255cef8024f9da9b15dc40bce3c818d77787cd93a90535ff215a7",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_S2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "65c8a9b5e30f419d97b4ea8ec7500410789a2db8b2902ec82412051a7a8cf150",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_S3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "a3ad46e06f41111d9880ef4662b366ee5be3527542857509f26a72c5bef71c2d",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_W1.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "5f75fd97424663a4891649c792b1a1b2117c3e84ffb57dbe2cc575c1aa42d1d5",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_W2.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "cc807047e0166bd7baf3efa531ead95a20f760b34e20f8144e5592b95f98abad",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    },
+    {
+      "path": "assets/hd/portraits/hero_W3.png",
+      "size": [
+        512,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "4a46aed42bddd8c6290d7c35be66af4e10c315fb3895071796b522d5046ebbcf",
+      "source": "tools/generate_art_v2.py",
+      "rights": "Original authored procedural project artwork; no third-party pixels copied"
+    }
+  ]
+}

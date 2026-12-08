@@ -1,0 +1,26 @@
+{
+  "id": "W2",
+  "name": "焰斧·赤砧",
+  "visual_spec": {
+    "g": "f",
+    "age": 38,
+    "height": 140,
+    "body": "dwarf",
+    "race": "dwarf",
+    "skin": "#C18B62",
+    "hair": "#984F38",
+    "coat": "#344C39",
+    "trim": "#65432F",
+    "glow": "#D88B45",
+    "weapon": "axe",
+    "hand": "both",
+    "hairdo": "doublebraid",
+    "eye": "#BC9459"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

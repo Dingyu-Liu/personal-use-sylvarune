@@ -1,0 +1,1 @@
+Godot 4.5.1: source-only project imported successfully on 2026-12-07. No script, parse or resource errors. Generated cache removed after verification.

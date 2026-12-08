@@ -1,0 +1,26 @@
+{
+  "id": "A2",
+  "name": "烬弦·赤栎",
+  "visual_spec": {
+    "g": "f",
+    "age": 31,
+    "height": 182,
+    "body": "tall",
+    "race": "elf",
+    "skin": "#B49B76",
+    "hair": "#80513C",
+    "coat": "#263F32",
+    "trim": "#8E4637",
+    "glow": "#D3974D",
+    "weapon": "bow",
+    "hand": "L",
+    "hairdo": "braidL",
+    "eye": "#A77E44"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

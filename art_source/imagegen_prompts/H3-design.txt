@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创51岁男性人类医疗奥林·晨烛，188cm清瘦，灰暖肤色、长脸、褐眼、自然年龄纹，灰金耳下卷发、灰鬓、整洁短须，神情寡言而温暖。灰麻高领内衫、深森林绿及踝上开衩长袍、内有长裤，外覆暗哑旧铁胸甲和细肩护片，腰挂灯芯盒三枚钥匙，褐黑软靴。双手右上左下握深木三枝烛灯杖，三个铜灯杯短烛、中灯略高、接蜡盘清楚，杖底着地。原创精细像素幻想全身立绘，平视三分之四，布铁铜蜡分层、克制暖金烛光，单人透明背景、杖脚完整。无骷髅、无现实宗教符号、无恐怖祭司、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

@@ -1,0 +1,27 @@
+{
+  "id": "F3",
+  "name": "赫兹·雷枝",
+  "visual_spec": {
+    "g": "m",
+    "age": 45,
+    "height": 137,
+    "body": "dwarf",
+    "race": "dwarf",
+    "skin": "#B78661",
+    "hair": "#303532",
+    "coat": "#2A463A",
+    "trim": "#A76D43",
+    "glow": "#A9D8CF",
+    "weapon": "thunder",
+    "hand": "R",
+    "hairdo": "short",
+    "beard": "triple",
+    "eye": "#6A5140"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

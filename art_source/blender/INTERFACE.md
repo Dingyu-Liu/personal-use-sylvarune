@@ -1,0 +1,9 @@
+# Shared environment render interface
+Root project: /Users/edy/Documents/ChatGPT/产品/outputs/塔防/demo
+Blender: /Users/edy/Documents/ChatGPT/产品/outputs/塔防/.toolchain/Blender.app/Contents/MacOS/Blender
+Each agent launches its OWN --background Blender process. CPU Cycles for Intel compatibility, 4 threads per process (two parallel).
+Build original diorama scenes from data/design.json routes/high/special. Keep roads/deployment sites clear and readable. Save .blend and .glb. Output rendered battlefield: assets/hd/maps/{mapid}/background.png, 960×550 RGBA.
+Coordinate: logical tile centers (x,y) -> Blender (x,-y,0). Scale60px per world unit horizontally and44px per world unit map y. No horizontal shear. Camera orthographic, ortho_scale16, image960×550. Aim at (7.5,-5.227272727,0), looking along Y and down, elevation asin(44/60)=47.167deg. Camera offset(0,-20,21.574397); compute exactly with sin angle=.733333333. Image projection tile centers: (30+60*x,45+44*y). Validate via bpy_extras.object_utils.world_to_camera_view.
+Game draws background at (40,145). Its point function is (70+60*x,190+44*y). High platforms0.245world Z (10px screen elevation). Draw decorations low to avoid covering routes. Background can opaque with atmospheric charcoal-teal world, floor slab. Side vegetation above field allowed but keep within canvas. Lighting upper left, detailed rocks, roots, moss, paths, material color variation, atmospheric restrained emissives. World type distinct per chapter.
+Game will add dynamic bog ripples, mist, embers, sprites, overlays and tactical markers separately. Do not bake actors/labels/UI into environment. Special bog needs shallow dark water pools with muddy shore geometry.
+Ownership: game_engine handles forest and marsh; td_simulation handles cave, grave and rift. Each owns separate Python file and output directories. Shared interface file owned by root; don't edit each other's files.

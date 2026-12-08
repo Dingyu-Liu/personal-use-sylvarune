@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创森林魔法塔防角色岚翎·逐风羽，24岁成年男性翼人，轻健身形，暖小麦肤色、灰绿眼睛、灰绿后梳短发，右眼透明茶色单片铜风镜，左眼无遮挡。两条人形手臂，背部一对栗色羽翼、米色内羽；灰麻衬衣外穿深松绿轻皮胸甲、右肩小皮甲、灰绿长裤和棕短靴，腰挂信筒，左胸小叶徽。左手持杉木铜铰折叠长弓，右手持箭，左脚前踏，一翼微开，警觉而坦率。原创精细像素幻想全身立绘，平视三分之四，成熟正常比例，清楚像素簇与材质明暗，左上柔光、微弱青绿风光。单人、透明背景，全身和羽翼弓箭完整入画；无文字、无UI、无水印、无商业IP模仿。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

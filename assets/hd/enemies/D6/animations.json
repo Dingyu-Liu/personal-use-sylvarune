@@ -1,0 +1,111 @@
+{
+  "id": "D6",
+  "art_version": "anime_pixel_v2",
+  "animations": [
+    {
+      "state": "idle",
+      "path": "assets/hd/enemies/D6/idle_sheet.png",
+      "columns": 6,
+      "rows": 4,
+      "cell": [
+        96,
+        128
+      ],
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "fps": 6
+    },
+    {
+      "state": "walk",
+      "path": "assets/hd/enemies/D6/walk_sheet.png",
+      "columns": 8,
+      "rows": 4,
+      "cell": [
+        96,
+        128
+      ],
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "fps": 12
+    },
+    {
+      "state": "attack",
+      "path": "assets/hd/enemies/D6/attack_sheet.png",
+      "columns": 16,
+      "rows": 4,
+      "cell": [
+        96,
+        128
+      ],
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "fps": 12
+    },
+    {
+      "state": "hurt",
+      "path": "assets/hd/enemies/D6/hurt_sheet.png",
+      "columns": 4,
+      "rows": 4,
+      "cell": [
+        96,
+        128
+      ],
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "fps": 10
+    },
+    {
+      "state": "death",
+      "path": "assets/hd/enemies/D6/death_sheet.png",
+      "columns": 6,
+      "rows": 4,
+      "cell": [
+        96,
+        128
+      ],
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "fps": 10
+    }
+  ]
+}

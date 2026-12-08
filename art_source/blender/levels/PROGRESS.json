@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "backgrounds": 25,
+  "native_scenes": 25,
+  "glbs": 25,
+  "newly_built": 20,
+  "unchanged_opening_sources_reused": 5,
+  "method": "independent headless Blender 4.5.17 LTS, CPU Cycles, 4 threads, 16 denoised samples for new scenes",
+  "camera_ray_checks": 918,
+  "unexpected_gameplay_center_obstructions": 0,
+  "unique_render_hashes": 25,
+  "sources_portable": true,
+  "reviewed_previews": [
+    "1-2",
+    "1-4",
+    "2-2",
+    "3-4",
+    "4-3",
+    "5-5",
+    "all-levels-contact.png"
+  ],
+  "notes": "All positions come from data/level_maps.json. Forest mechanic lanterns reduced to low bases after camera ray clearance review; runtime draws their active state. No characters or UI baked in. No external asset service used."
+}

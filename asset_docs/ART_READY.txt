@@ -1,0 +1,10 @@
+570 PNG art assets generated and verified, ~5.2 MB including animation metadata.
+Use res://assets/art/hero_A1.png / enemy_G1.png etc for all roster/enemy IDs.
+Sprite full image96x128 pivot(48,116). Display48x64 nearest in battle.
+Portrait res://assets/art/portraits/hero_A1.png192x240.
+Animation res://assets/art/characters/A1/idle_sheet.png:6 columns4 rows96x128 cells rows south/west/east/north. Enemy equivalent enemies/G1/idle_sheet.png. Idle5 fps; attack8 fps.
+Ground res://assets/art/maps/cave/ground_0.png48x48 with 48x36 logical footprint offset y-12. road_0.png / high_0.png. Theme IDs cave,marsh,forest,grave,rift.
+Decor res://assets/art/maps/cave/{tree,rock,crystal,grave,lantern,roots,fern,core}.png96x128 pivot48,112.
+Chapter background maps/cave/chapter.png960x480.
+App icon assets/art/app-icon.png1024.
+Detailed interface asset_docs/ART_INTERFACE.md.

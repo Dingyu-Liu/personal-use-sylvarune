@@ -1,0 +1,13 @@
+Original project audio asset license
+
+The score, note-event arrangements, instrument synthesis, generated stems,
+ambient sounds, sound effects and generator scripts in this audio package were
+created specifically for this project. They use no third-party recordings,
+external sample libraries or known-game melodies.
+
+Permission is granted to use, copy, modify and distribute these original assets
+and source files in this project and derivatives, including commercial builds.
+No attribution is required. This statement covers only the original contents of
+this audio package and does not replace the licenses of Python, NumPy or Godot.
+
+All sound files are provided as creative project material without a warranty.

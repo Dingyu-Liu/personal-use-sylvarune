@@ -1,0 +1,83 @@
+{
+  "hover": {
+    "file": "assets/audio/sfx/ui_hover.wav",
+    "duration": 0.055,
+    "sample_rate": 44100,
+    "peak": 0.08206427198095645,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "scroll": {
+    "file": "assets/audio/sfx/ui_scroll.wav",
+    "duration": 0.045,
+    "sample_rate": 44100,
+    "peak": 0.052461317789239174,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "pick": {
+    "file": "assets/audio/sfx/ui_pick.wav",
+    "duration": 0.18,
+    "sample_rate": 44100,
+    "peak": 0.15268410290841394,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "slot": {
+    "file": "assets/audio/sfx/ui_slot.wav",
+    "duration": 0.19,
+    "sample_rate": 44100,
+    "peak": 0.1327555162205878,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "remove": {
+    "file": "assets/audio/sfx/ui_remove.wav",
+    "duration": 0.16,
+    "sample_rate": 44100,
+    "peak": 0.14102603228858301,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "save": {
+    "file": "assets/audio/sfx/ui_save.wav",
+    "duration": 0.34,
+    "sample_rate": 44100,
+    "peak": 0.16898098696859645,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "transition": {
+    "file": "assets/audio/sfx/ui_transition.wav",
+    "duration": 0.42,
+    "sample_rate": 44100,
+    "peak": 0.09988708151493882,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "error": {
+    "file": "assets/audio/sfx/ui_error.wav",
+    "duration": 0.18,
+    "sample_rate": 44100,
+    "peak": 0.09936826685384686,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  },
+  "direction": {
+    "file": "assets/audio/sfx/ui_direction.wav",
+    "duration": 0.065,
+    "sample_rate": 44100,
+    "peak": 0.08224738303781243,
+    "start_sample": 0,
+    "end_sample": 0,
+    "clipped": false
+  }
+}

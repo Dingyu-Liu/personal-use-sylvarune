@@ -1,0 +1,12 @@
+{
+	"average_tick_ms": 7.975395,
+	"bounded_effects": 10,
+	"ending_enemies": 97,
+	"ending_heroes": 3,
+	"fixed_ticks": 400,
+	"maximum_tick_ms": 28.36,
+	"simulated_seconds": 20,
+	"starting_enemies": 120,
+	"starting_heroes": 8,
+	"wall_seconds": 3.190158
+}

@@ -1,0 +1,33 @@
+{
+  "source": "data/design.json",
+  "dictionary": "data/localization_en.json",
+  "chinese_string_occurrences": 563,
+  "unique_chinese_source_strings": 392,
+  "dictionary_entries": 474,
+  "covered_occurrences": 563,
+  "covered_unique_strings": 392,
+  "missing_strings": [],
+  "translations_containing_chinese": [],
+  "numeric_token_mismatches": [],
+  "scope": "Complete recursive design.json display-string coverage, simulation feedback, generated stage labels, content taxonomy, split hero/boss names and unlock clauses. Main UI localization is maintained separately in data/ui_en.json.",
+  "additional_source_coverage": {
+    "game/simulation/battle_sim.gd": {
+      "chinese_source_strings": 41,
+      "covered_by_content_dictionary": 41,
+      "missing_strings": []
+    },
+    "game/services/progress_store.gd": {
+      "chinese_source_strings": 7,
+      "covered_by_content_dictionary": 7,
+      "missing_strings": []
+    }
+  },
+  "split_content_coverage": {
+    "source_fragments": 49,
+    "covered_fragments": 49,
+    "missing_fragments": []
+  },
+  "numeric_value_audit": "Passed: all Arabic numeric token multisets in all 563 design source occurrences are retained exactly, including decimals, skill cooldowns, percentages, range identifiers and enemy identifiers.",
+  "mechanics_review": "Full sentences translated without summarization. Target selection, air/ground layers, same-source refresh versus stacking, boss control resistance, trigger limits, map operation costs, HP clamping, cleanse exceptions, and buff caps retained.",
+  "naming_consistency": "Uses established UI names: Goblin Caverns, Slime Marsh, Darkwood, Spirit Graveyard, Duskroot, Delver King, Vessalon. Overlapping UI/content entries match data/ui_en.json."
+}

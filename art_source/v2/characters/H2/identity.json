@@ -1,0 +1,27 @@
+{
+  "id": "H2",
+  "name": "芙铃·狐药师",
+  "visual_spec": {
+    "g": "f",
+    "age": 31,
+    "height": 165,
+    "body": "small",
+    "race": "fox",
+    "skin": "#D4AC88",
+    "hair": "#684333",
+    "coat": "#516B4B",
+    "trim": "#6B7050",
+    "glow": "#A9D5C4",
+    "weapon": "medicine",
+    "hand": "L",
+    "hairdo": "bob",
+    "fur": "#B88347",
+    "eye": "#A88A54"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

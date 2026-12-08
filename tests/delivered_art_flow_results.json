@@ -1,0 +1,37 @@
+{
+	"checks": 4291,
+	"clips": 283,
+	"combat_events": {
+		"attack": 188,
+		"death": 15,
+		"deploy": 25,
+		"enemy_attack": 51,
+		"hurt": 144,
+		"retreat": 1,
+		"skill": 37,
+		"warning": 1,
+		"wave": 7
+	},
+	"failures": [],
+	"method": "Desktop Godot GUI, source-authored manifest and metadata resolved through actual UI/presentation helpers, real simulation events and input handler. 100 DP render fixtures; no balance or Android device claim.",
+	"observed_poses": {
+		"attack": 278,
+		"hurt": 103,
+		"skill": 39
+	},
+	"sampled_direction_frames": 3396,
+	"screenshots": [
+		"res://docs/screenshots/delivered-camp-en.png",
+		"res://docs/screenshots/delivered-squad-en.png",
+		"res://docs/screenshots/delivered-codex-cave-en.png",
+		"res://docs/screenshots/delivered-codex-rift-en.png",
+		"res://docs/screenshots/delivered-contact-allies.png",
+		"res://docs/screenshots/delivered-contact-enemies.png",
+		"res://docs/screenshots/delivered-contact-actions.png",
+		"res://docs/screenshots/delivered-drag-new-sprite.png",
+		"res://docs/screenshots/delivered-battle-cave.png",
+		"res://docs/screenshots/delivered-battle-marsh.png",
+		"res://docs/screenshots/delivered-battle-forest.png"
+	],
+	"units": 53
+}

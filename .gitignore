@@ -1,0 +1,39 @@
+# Godot-generated and machine-specific state
+.godot/
+.import/
+export_credentials.cfg
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local build products and external toolchains
+/delivery/
+/build/
+/dist/
+/.toolchain/
+*.apk
+*.aab
+*.apks
+*.app/
+*.dmg
+*.exe
+*.pck
+*.zip
+
+# Credentials and private signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.pfx
+.git-credentials
+.netrc
+
+# Python cache and transient logs
+__pycache__/
+*.py[cod]
+*.log

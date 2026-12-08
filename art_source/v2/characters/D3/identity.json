@@ -1,0 +1,26 @@
+{
+  "id": "D3",
+  "name": "格罗·山魂",
+  "visual_spec": {
+    "g": "m",
+    "age": 68,
+    "height": 232,
+    "body": "giant",
+    "race": "wolf",
+    "skin": "#8B9390",
+    "hair": "#59645F",
+    "coat": "#2D4437",
+    "trim": "#626D68",
+    "glow": "#C7A16A",
+    "weapon": "stone",
+    "hand": "L",
+    "hairdo": "fur",
+    "eye": "#C7A16A"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

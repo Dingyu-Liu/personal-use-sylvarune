@@ -1,0 +1,8 @@
+{
+	"checks": 8466,
+	"distinct_layouts": 25,
+	"failures": [],
+	"integrity_rule": "each heart has stage.core_hp; any zero is defeat; legacy core is minimum remaining HP",
+	"multicore_stages": 6,
+	"three_lane_stages": 14
+}

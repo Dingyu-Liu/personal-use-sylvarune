@@ -1,0 +1,26 @@
+{
+  "id": "H1",
+  "name": "艾露·叶脉",
+  "visual_spec": {
+    "g": "f",
+    "age": 27,
+    "height": 174,
+    "body": "soft",
+    "race": "elf",
+    "skin": "#DDC09B",
+    "hair": "#B08B55",
+    "coat": "#657A51",
+    "trim": "#DADBC8",
+    "glow": "#B6D893",
+    "weapon": "leafstaff",
+    "hand": "R",
+    "hairdo": "long",
+    "eye": "#97AB71"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

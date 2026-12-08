@@ -1,0 +1,1632 @@
+[
+	{
+		"core": 12,
+		"heroes": 5,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					11,
+					7
+				],
+				"dir": 3,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 4.99999999999999,
+				"cell": [
+					10,
+					5
+				],
+				"dir": 2,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 4.99999999999999,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 6.04999999999999,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 13.0500000000001,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 19.0000000000001,
+				"cell": [
+					8,
+					6
+				],
+				"dir": 0,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 19.0000000000001,
+				"enabled": true,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 27.0500000000002,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 30.0500000000003,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 37.0,
+				"cell": [
+					9,
+					7
+				],
+				"dir": 3,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 37.0,
+				"enabled": true,
+				"uid": 10
+			},
+			{
+				"action": "skill",
+				"at": 45.0499999999996,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 46.9999999999995,
+				"uid": 10
+			},
+			{
+				"action": "deploy",
+				"at": 46.9999999999995,
+				"cell": [
+					7,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 46.9999999999995,
+				"enabled": true,
+				"uid": 12
+			},
+			{
+				"action": "skill",
+				"at": 53.0499999999991,
+				"uid": 12
+			},
+			{
+				"action": "deploy",
+				"at": 53.9999999999991,
+				"cell": [
+					10,
+					6
+				],
+				"dir": 3,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 53.9999999999991,
+				"enabled": true,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 54.0499999999991,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 57.0499999999989,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 60.0499999999987,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 76.9999999999978,
+				"uid": 10
+			},
+			{
+				"action": "skill",
+				"at": 77.0499999999978,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 78.0499999999977,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 83.0499999999974,
+				"uid": 12
+			},
+			{
+				"action": "skill",
+				"at": 86.0499999999973,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 87.0499999999972,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 102.049999999996,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 106.999999999996,
+				"uid": 10
+			},
+			{
+				"action": "skill",
+				"at": 109.049999999996,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 112.049999999996,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 113.049999999996,
+				"uid": 12
+			},
+			{
+				"action": "skill",
+				"at": 117.049999999995,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 126.049999999995,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 136.999999999997,
+				"uid": 10
+			},
+			{
+				"action": "skill",
+				"at": 138.049999999997,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 141.049999999998,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 143.049999999998,
+				"uid": 12
+			},
+			{
+				"action": "skill",
+				"at": 147.049999999999,
+				"uid": 7
+			},
+			{
+				"action": "skill",
+				"at": 150.05,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 164.050000000003,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 167.000000000004,
+				"uid": 10
+			},
+			{
+				"action": "skill",
+				"at": 173.050000000005,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 174.050000000005,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 177.050000000006,
+				"uid": 7
+			}
+		],
+		"kills": 39,
+		"leaks": 0,
+		"seconds": 180.000000000007,
+		"stage": "1-1",
+		"state": "victory"
+	},
+	{
+		"core": 10,
+		"heroes": 5,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					11,
+					7
+				],
+				"dir": 3,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 3.0,
+				"cell": [
+					10,
+					5
+				],
+				"dir": 2,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 3.0,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 6.04999999999999,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 11.05,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 17.0000000000001,
+				"cell": [
+					8,
+					6
+				],
+				"dir": 0,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 17.0000000000001,
+				"enabled": true,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 25.0500000000002,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 30.0500000000003,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 35.0000000000001,
+				"cell": [
+					9,
+					7
+				],
+				"dir": 3,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 35.0000000000001,
+				"enabled": true,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 43.0499999999997,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 44.9999999999996,
+				"uid": 16
+			},
+			{
+				"action": "deploy",
+				"at": 44.9999999999996,
+				"cell": [
+					7,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 44.9999999999996,
+				"enabled": true,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 51.0499999999992,
+				"uid": 19
+			},
+			{
+				"action": "deploy",
+				"at": 51.9999999999992,
+				"cell": [
+					10,
+					6
+				],
+				"dir": 3,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 51.9999999999992,
+				"enabled": true,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 54.0499999999991,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 55.049999999999,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 58.0499999999988,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 74.9999999999979,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 75.0499999999979,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 78.0499999999977,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 81.0499999999975,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 84.0499999999974,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 85.0499999999973,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 102.049999999996,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 104.999999999996,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 107.049999999996,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 110.049999999996,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 115.049999999996,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 126.049999999995,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 134.999999999996,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 136.049999999997,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 139.049999999997,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 143.649999999998,
+				"cell": [
+					7,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 143.649999999998,
+				"enabled": true,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 145.049999999999,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 149.7,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 150.05,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 162.050000000003,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 165.000000000003,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 171.050000000005,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 174.050000000005,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 175.050000000006,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 179.700000000007,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 188.050000000009,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 195.00000000001,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 198.050000000011,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 203.050000000012,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 205.050000000012,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 209.700000000013,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 214.050000000014,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 222.050000000016,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 225.000000000017,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 235.050000000019,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 235.050000000019,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 239.70000000002,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 240.05000000002,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 246.050000000022,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 255.000000000024,
+				"uid": 16
+			},
+			{
+				"action": "skill",
+				"at": 265.050000000026,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 266.050000000026,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 267.050000000026,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 269.700000000027,
+				"uid": 41
+			},
+			{
+				"action": "skill",
+				"at": 270.050000000027,
+				"uid": 1
+			}
+		],
+		"kills": 54,
+		"leaks": 0,
+		"seconds": 284.05000000003,
+		"stage": "1-5",
+		"state": "victory"
+	},
+	{
+		"core": 4,
+		"heroes": 4,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					12,
+					6
+				],
+				"dir": 3,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 3.0,
+				"cell": [
+					11,
+					5
+				],
+				"dir": 2,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 3.0,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 6.04999999999999,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 11.05,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 17.0000000000001,
+				"cell": [
+					11,
+					4
+				],
+				"dir": 1,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 17.0000000000001,
+				"enabled": true,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 25.0500000000002,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 30.0500000000003,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 35.0000000000001,
+				"cell": [
+					13,
+					4
+				],
+				"dir": 2,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 35.0000000000001,
+				"enabled": true,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 43.0499999999997,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 44.9999999999996,
+				"uid": 19
+			},
+			{
+				"action": "deploy",
+				"at": 44.9999999999996,
+				"cell": [
+					9,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 44.9999999999996,
+				"enabled": true,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 54.0499999999991,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 55.049999999999,
+				"uid": 11
+			},
+			{
+				"action": "deploy",
+				"at": 57.9999999999988,
+				"cell": [
+					12,
+					5
+				],
+				"dir": 2,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 57.9999999999988,
+				"enabled": true,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 64.0499999999985,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 74.9999999999979,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 75.0499999999979,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 78.0499999999977,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 85.0499999999973,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 90.049999999997,
+				"uid": 30
+			},
+			{
+				"action": "deploy",
+				"at": 94.6499999999968,
+				"cell": [
+					9,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 94.6499999999968,
+				"enabled": true,
+				"uid": 36
+			},
+			{
+				"action": "skill",
+				"at": 100.699999999996,
+				"uid": 36
+			},
+			{
+				"action": "skill",
+				"at": 102.049999999996,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 104.999999999996,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 107.049999999996,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 115.049999999996,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 116.049999999996,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 126.049999999995,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 130.699999999995,
+				"uid": 36
+			},
+			{
+				"action": "skill",
+				"at": 134.999999999996,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 139.049999999997,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 142.049999999998,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 145.049999999999,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 150.05,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 165.000000000003,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 168.050000000004,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 171.050000000005,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 174.050000000005,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 175.050000000006,
+				"uid": 11
+			},
+			{
+				"action": "deploy",
+				"at": 188.350000000009,
+				"cell": [
+					9,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 188.350000000009,
+				"enabled": true,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 194.05000000001,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 194.40000000001,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 195.00000000001,
+				"uid": 19
+			},
+			{
+				"action": "skill",
+				"at": 198.050000000011,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 203.050000000012,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 205.050000000012,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 220.050000000016,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 222.050000000016,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 224.400000000017,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 235.050000000019,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 235.050000000019,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 246.050000000022,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 246.050000000022,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 254.400000000024,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 265.050000000026,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 267.050000000026,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 270.050000000027,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 272.050000000028,
+				"uid": 30
+			},
+			{
+				"action": "deploy",
+				"at": 274.850000000028,
+				"cell": [
+					13,
+					4
+				],
+				"dir": 2,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 274.850000000028,
+				"enabled": true,
+				"uid": 65
+			},
+			{
+				"action": "skill",
+				"at": 284.40000000003,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 284.85000000003,
+				"uid": 65
+			},
+			{
+				"action": "skill",
+				"at": 295.050000000033,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 298.050000000033,
+				"uid": 30
+			},
+			{
+				"action": "skill",
+				"at": 299.050000000034,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 314.400000000037,
+				"uid": 60
+			},
+			{
+				"action": "skill",
+				"at": 314.850000000037,
+				"uid": 65
+			},
+			{
+				"action": "skill",
+				"at": 324.050000000039,
+				"uid": 30
+			},
+			{
+				"action": "deploy",
+				"at": 324.85000000004,
+				"cell": [
+					12,
+					6
+				],
+				"dir": 3,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 324.85000000004,
+				"enabled": true,
+				"uid": 68
+			},
+			{
+				"action": "skill",
+				"at": 325.05000000004,
+				"uid": 11
+			},
+			{
+				"action": "skill",
+				"at": 330.900000000041,
+				"uid": 68
+			}
+		],
+		"kills": 52,
+		"leaks": 6,
+		"seconds": 340.100000000043,
+		"stage": "2-5",
+		"state": "defeat"
+	},
+	{
+		"core": 0,
+		"heroes": 4,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					11,
+					4
+				],
+				"dir": 0,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 1.0,
+				"cell": [
+					12,
+					5
+				],
+				"dir": 1,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 1.0,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 6.04999999999999,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 9.04999999999999,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 15.0000000000001,
+				"cell": [
+					13,
+					4
+				],
+				"dir": 1,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 15.0000000000001,
+				"enabled": true,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 23.0500000000002,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 30.0500000000003,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 33.0000000000003,
+				"cell": [
+					11,
+					7
+				],
+				"dir": 0,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 33.0000000000003,
+				"enabled": true,
+				"uid": 20
+			},
+			{
+				"action": "skill",
+				"at": 41.0499999999998,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 42.9999999999997,
+				"cell": [
+					9,
+					7
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 42.9999999999997,
+				"enabled": true,
+				"uid": 22
+			},
+			{
+				"action": "device",
+				"at": 47.9999999999994,
+				"cell": [
+					12,
+					4
+				]
+			},
+			{
+				"action": "skill",
+				"at": 49.0499999999994,
+				"uid": 22
+			},
+			{
+				"action": "device",
+				"at": 49.0499999999994,
+				"cell": [
+					7,
+					8
+				]
+			},
+			{
+				"action": "skill",
+				"at": 53.0499999999991,
+				"uid": 9
+			},
+			{
+				"action": "skill",
+				"at": 54.0499999999991,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 59.9999999999987,
+				"cell": [
+					13,
+					5
+				],
+				"dir": 2,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 59.9999999999987,
+				"enabled": true,
+				"uid": 33
+			},
+			{
+				"action": "skill",
+				"at": 66.0499999999984,
+				"uid": 33
+			},
+			{
+				"action": "skill",
+				"at": 73.049999999998,
+				"uid": 2
+			}
+		],
+		"kills": 10,
+		"leaks": 10,
+		"seconds": 76.6999999999978,
+		"stage": "3-5",
+		"state": "defeat"
+	},
+	{
+		"core": 0,
+		"heroes": 0,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					10,
+					7
+				],
+				"dir": 1,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 7.99999999999998,
+				"cell": [
+					9,
+					7
+				],
+				"dir": 0,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 7.99999999999998,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 8.04999999999998,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 18.0000000000001,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 22.0000000000002,
+				"cell": [
+					12,
+					7
+				],
+				"dir": 2,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 22.0000000000002,
+				"enabled": true,
+				"uid": 14
+			},
+			{
+				"action": "skill",
+				"at": 30.0500000000003,
+				"uid": 14
+			},
+			{
+				"action": "deploy",
+				"at": 33.0000000000003,
+				"cell": [
+					12,
+					4
+				],
+				"dir": 1,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 33.0000000000003,
+				"enabled": true,
+				"uid": 20
+			},
+			{
+				"action": "skill",
+				"at": 39.0499999999999,
+				"uid": 20
+			},
+			{
+				"action": "skill",
+				"at": 40.0499999999999,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 42.9999999999997,
+				"cell": [
+					9,
+					4
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 42.9999999999997,
+				"enabled": true,
+				"uid": 22
+			},
+			{
+				"action": "device",
+				"at": 48.9999999999994,
+				"cell": [
+					9,
+					6
+				]
+			},
+			{
+				"action": "skill",
+				"at": 49.0499999999994,
+				"uid": 22
+			},
+			{
+				"action": "deploy",
+				"at": 55.999999999999,
+				"cell": [
+					10,
+					6
+				],
+				"dir": 1,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 55.999999999999,
+				"enabled": true,
+				"uid": 31
+			},
+			{
+				"action": "skill",
+				"at": 60.0499999999987,
+				"uid": 14
+			},
+			{
+				"action": "skill",
+				"at": 62.0499999999986,
+				"uid": 31
+			}
+		],
+		"kills": 4,
+		"leaks": 10,
+		"seconds": 76.1999999999978,
+		"stage": "4-5",
+		"state": "defeat"
+	},
+	{
+		"core": 0,
+		"heroes": 0,
+		"inputs": [
+			{
+				"action": "start",
+				"at": 0.0
+			},
+			{
+				"action": "deploy",
+				"at": 0.0,
+				"cell": [
+					11,
+					5
+				],
+				"dir": 3,
+				"id": "D1"
+			},
+			{
+				"action": "auto",
+				"at": 0.0,
+				"enabled": true,
+				"uid": 1
+			},
+			{
+				"action": "deploy",
+				"at": 3.99999999999999,
+				"cell": [
+					11,
+					6
+				],
+				"dir": 0,
+				"id": "H1"
+			},
+			{
+				"action": "auto",
+				"at": 3.99999999999999,
+				"enabled": true,
+				"uid": 2
+			},
+			{
+				"action": "skill",
+				"at": 8.04999999999998,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 12.05,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 22.0000000000002,
+				"cell": [
+					10,
+					4
+				],
+				"dir": 1,
+				"id": "F1"
+			},
+			{
+				"action": "auto",
+				"at": 22.0000000000002,
+				"enabled": true,
+				"uid": 15
+			},
+			{
+				"action": "deploy",
+				"at": 35.0000000000001,
+				"cell": [
+					12,
+					7
+				],
+				"dir": 1,
+				"id": "W1"
+			},
+			{
+				"action": "auto",
+				"at": 35.0000000000001,
+				"enabled": true,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 40.0499999999999,
+				"uid": 1
+			},
+			{
+				"action": "skill",
+				"at": 41.0499999999998,
+				"uid": 22
+			},
+			{
+				"action": "skill",
+				"at": 42.0499999999997,
+				"uid": 2
+			},
+			{
+				"action": "deploy",
+				"at": 45.9999999999995,
+				"cell": [
+					13,
+					4
+				],
+				"dir": 1,
+				"id": "A1"
+			},
+			{
+				"action": "auto",
+				"at": 45.9999999999995,
+				"enabled": true,
+				"uid": 23
+			},
+			{
+				"action": "skill",
+				"at": 52.0499999999992,
+				"uid": 23
+			},
+			{
+				"action": "deploy",
+				"at": 55.999999999999,
+				"cell": [
+					9,
+					7
+				],
+				"dir": 0,
+				"id": "S1"
+			},
+			{
+				"action": "auto",
+				"at": 55.999999999999,
+				"enabled": true,
+				"uid": 32
+			}
+		],
+		"kills": 3,
+		"leaks": 10,
+		"seconds": 63.5499999999985,
+		"stage": "5-5",
+		"state": "defeat"
+	}
+]

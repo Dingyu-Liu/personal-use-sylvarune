@@ -1,0 +1,5891 @@
+{
+  "bpm": 96,
+  "beats_per_bar": 4,
+  "bars": 40,
+  "duration_seconds": 100.0,
+  "tonic_midi": 62,
+  "scale": "Dorian",
+  "seed": 20261202,
+  "events": [
+    {
+      "at_beats": 0,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 0,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 0,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 0,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 2,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 0.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 0.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 1.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 1.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 2.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 2.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 3.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 3.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 0.05,
+      "duration_beats": 2.7,
+      "midi": 74,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 0,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 0.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 1.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 3,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 0,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 2,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 4,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 4,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 4,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 4,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 6,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 4.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 4.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 5.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 5.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 6.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 6.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 7.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 7.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 4,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 6,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 7,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 4,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 6,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 8,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 8,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 8,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 8,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 10,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 8.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 8.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 9.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 9.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 10.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 10.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 11.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 11.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 8.05,
+      "duration_beats": 2.7,
+      "midi": 83,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 8.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 9.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 10.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 8,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 10,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 12,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 12,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 12,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 12,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 14,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 12.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 12.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 13.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 13.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 14.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 14.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 15.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 15.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 12,
+      "duration_beats": 0.7,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 13,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 14.5,
+      "duration_beats": 1.2,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 12,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 14,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 16,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 16,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 16,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 16,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 18,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 16.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 16.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 17.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 17.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 18.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 18.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 19.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 19.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 16.05,
+      "duration_beats": 2.7,
+      "midi": 79,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 16,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 16.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 17.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 19,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 16,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 18,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 20,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 20,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 20,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 20,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 22,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 20.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 20.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 21.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 21.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 22.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 22.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 23.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 23.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 20,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 21,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 22,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 23,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 20,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 22,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 24,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 24,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 24,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 24,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 26,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 24.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 24.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 25.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 25.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 26.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 26.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 27.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 27.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 24.05,
+      "duration_beats": 2.7,
+      "midi": 81,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 24.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 25.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 26.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 24,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 26,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 28,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 28,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 28,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 28,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 30,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 28.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 28.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 29.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 29.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 30.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 30.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 31.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 31.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 28,
+      "duration_beats": 2,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 30.5,
+      "duration_beats": 1.2,
+      "midi": 59,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 28,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 30,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 32,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 32,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 32,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 32,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 34,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 32.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 32.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 33.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 33.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 34.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 34.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 35.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 35.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 32.05,
+      "duration_beats": 2.7,
+      "midi": 74,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 32,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 32.75,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 33.5,
+      "duration_beats": 0.8,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 35,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 32,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 34,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 36,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 36,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 36,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 36,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 38,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 36.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 36.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 37.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 37.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 38.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 38.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 39.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 39.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 36,
+      "duration_beats": 0.6,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 37,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 38,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 39,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 36,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 38,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 40,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 40,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 40,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 40,
+      "duration_beats": 2.8,
+      "midi": 41,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 42,
+      "duration_beats": 1.8,
+      "midi": 48,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 40.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 40.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 41.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 41.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 42.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 42.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 43.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 43.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 40.05,
+      "duration_beats": 2.7,
+      "midi": 77,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 40.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 41.5,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 42.5,
+      "duration_beats": 1,
+      "midi": 76,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 40,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 42,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 44,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 44,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 44,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 44,
+      "duration_beats": 2.8,
+      "midi": 41,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 46,
+      "duration_beats": 1.8,
+      "midi": 48,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 44.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 44.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 45.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 45.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 46.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 46.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 47.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 47.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 44,
+      "duration_beats": 0.7,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 45,
+      "duration_beats": 0.7,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 46.5,
+      "duration_beats": 1.2,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 44,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 46,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 48,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 48,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 48,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 48,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 50,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 48.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 48.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 49.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 49.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 50.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 50.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 51.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 51.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 48.05,
+      "duration_beats": 2.7,
+      "midi": 83,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 48,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 48.75,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 49.5,
+      "duration_beats": 0.8,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 51,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 48,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 50,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 52,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 52,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 52,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 52,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 54,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 52.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 52.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 53.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 53.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 54.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 54.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 55.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 55.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 52,
+      "duration_beats": 0.6,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 53,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 54,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 55,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 52,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 54,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 56,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 56,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 56,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 56,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 58,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 56.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 56.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 57.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 57.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 58.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 58.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 59.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 59.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 56.05,
+      "duration_beats": 2.7,
+      "midi": 81,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 56.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 57.5,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 58.5,
+      "duration_beats": 1,
+      "midi": 76,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 56,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 58,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 60,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 60,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 60,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 60,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 62,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 60.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 60.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 61.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 61.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 62.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 62.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 63.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 63.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 60,
+      "duration_beats": 2,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 62.5,
+      "duration_beats": 1.2,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 60,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 62,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 64,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 64,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 64,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 64,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 66,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 64.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 64.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 65.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 65.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 66.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 66.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 67.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 67.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 64.05,
+      "duration_beats": 2.7,
+      "midi": 74,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 64,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 64.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 65.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 67,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 64,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 66,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 68,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 68,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 68,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 68,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 70,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 68.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 68.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 69.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 69.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 70.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 70.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 71.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 71.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 68,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 69,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 70,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 71,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 68,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 70,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 72,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 72,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 72,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 72,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 74,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 72.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 72.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 73.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 73.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 74.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 74.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 75.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 75.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 72.05,
+      "duration_beats": 2.7,
+      "midi": 83,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 72.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 73.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 74.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 72,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 74,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 76,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 76,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 76,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 76,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 78,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 76.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 76.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 77.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 77.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 78.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 78.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 79.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 79.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 76,
+      "duration_beats": 0.7,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 77,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 78.5,
+      "duration_beats": 1.2,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 76,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 78,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 80,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 80,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 80,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 80,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 82,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 80.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 80.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 81.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 81.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 82.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 82.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 83.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 83.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 80.05,
+      "duration_beats": 2.7,
+      "midi": 79,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 80,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 80.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 81.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 83,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 80,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 82,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 84,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 84,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 84,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 84,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 86,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 84.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 84.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 85.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 85.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 86.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 86.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 87.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 87.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 84,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 85,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 86,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 87,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 84,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 86,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 88,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 88,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 88,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 88,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 90,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 88.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 88.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 89.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 89.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 90.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 90.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 91.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 91.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 88.05,
+      "duration_beats": 2.7,
+      "midi": 81,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 88.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 89.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 90.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 88,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 90,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 92,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 92,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 92,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 92,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 94,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 92.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 92.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 93.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 93.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 94.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 94.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 95.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 95.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 92,
+      "duration_beats": 2,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 94.5,
+      "duration_beats": 1.2,
+      "midi": 59,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 92,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 94,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 96,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 96,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 96,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 96,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 98,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 96.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 96.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 97.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 97.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 98.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 98.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 99.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 99.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 96.05,
+      "duration_beats": 2.7,
+      "midi": 74,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 96,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 96.75,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 97.5,
+      "duration_beats": 0.8,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 99,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 96,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 98,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 100,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 100,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 100,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 100,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 102,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 100.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 100.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 101.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 101.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 102.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 102.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 103.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 103.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 100,
+      "duration_beats": 0.6,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 101,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 102,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 103,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 100,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 102,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 104,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 104,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 104,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 104,
+      "duration_beats": 2.8,
+      "midi": 41,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 106,
+      "duration_beats": 1.8,
+      "midi": 48,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 104.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 104.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 105.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 105.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 106.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 106.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 107.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 107.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 104.05,
+      "duration_beats": 2.7,
+      "midi": 77,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 104.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 105.5,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 106.5,
+      "duration_beats": 1,
+      "midi": 76,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 104,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 106,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 108,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 108,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 108,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 108,
+      "duration_beats": 2.8,
+      "midi": 41,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 110,
+      "duration_beats": 1.8,
+      "midi": 48,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 108.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 108.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 109.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 109.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 110.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 110.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 111.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 111.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 108,
+      "duration_beats": 0.7,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 109,
+      "duration_beats": 0.7,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 110.5,
+      "duration_beats": 1.2,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 108,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 110,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 112,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 112,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 112,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 112,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 114,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 112.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 112.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 113.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 113.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 114.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 114.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 115.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 115.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 112.05,
+      "duration_beats": 2.7,
+      "midi": 83,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 112,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 112.75,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 113.5,
+      "duration_beats": 0.8,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 115,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 112,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 114,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 116,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 116,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 116,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 116,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 118,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 116.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 116.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 117.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 117.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 118.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 118.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 119.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 119.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 116,
+      "duration_beats": 0.6,
+      "midi": 74,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 117,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 118,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 119,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 116,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 118,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 120,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 120,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 120,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 120,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 122,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 120.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 120.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 121.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 121.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 122.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 122.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 123.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 123.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 120.05,
+      "duration_beats": 2.7,
+      "midi": 81,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 120.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 121.5,
+      "duration_beats": 0.6,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 122.5,
+      "duration_beats": 1,
+      "midi": 76,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 120,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 122,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 124,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 124,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 124,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 124,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 126,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 124.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 124.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 125.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 125.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 126.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 126.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 127.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 127.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 124,
+      "duration_beats": 2,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 126.5,
+      "duration_beats": 1.2,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 124,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 126,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 128,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 128,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 128,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 128,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 130,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 128.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 128.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 129.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 129.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 130.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 130.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 131.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 131.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 128.05,
+      "duration_beats": 2.7,
+      "midi": 74,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 128,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 128.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 129.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 131,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 128,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 130,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 132,
+      "duration_beats": 4.6,
+      "midi": 50,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 132,
+      "duration_beats": 4.6,
+      "midi": 53,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 132,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 132,
+      "duration_beats": 2.8,
+      "midi": 38,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 134,
+      "duration_beats": 1.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 132.0,
+      "duration_beats": 1.9,
+      "midi": 62,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 132.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 133.0,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 133.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 134.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 134.5,
+      "duration_beats": 1.9,
+      "midi": 65,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 135.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 135.5,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 132,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 133,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 134,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 135,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 132,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 134,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 136,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 136,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 136,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 136,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 138,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 136.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 136.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 137.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 137.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 138.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 138.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 139.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 139.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 136.05,
+      "duration_beats": 2.7,
+      "midi": 83,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 136.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 137.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 138.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 136,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 138,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 140,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 140,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 140,
+      "duration_beats": 4.6,
+      "midi": 65,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 140,
+      "duration_beats": 2.8,
+      "midi": 47,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 142,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 140.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 140.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 141.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 141.5,
+      "duration_beats": 1.9,
+      "midi": 83,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 142.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 142.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 143.0,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 143.5,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 140,
+      "duration_beats": 0.7,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 141,
+      "duration_beats": 0.7,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 142.5,
+      "duration_beats": 1.2,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 140,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 142,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 144,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 144,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 144,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 144,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 146,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 144.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 144.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 145.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 145.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 146.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 146.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 147.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 147.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 144.05,
+      "duration_beats": 2.7,
+      "midi": 79,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 144,
+      "duration_beats": 0.6,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 144.75,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 145.5,
+      "duration_beats": 0.8,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 147,
+      "duration_beats": 0.6,
+      "midi": 67,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 144,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 146,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 148,
+      "duration_beats": 4.6,
+      "midi": 55,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 148,
+      "duration_beats": 4.6,
+      "midi": 59,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 148,
+      "duration_beats": 4.6,
+      "midi": 62,
+      "instrument": "pad",
+      "gain": 0.045,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 148,
+      "duration_beats": 2.8,
+      "midi": 43,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 150,
+      "duration_beats": 1.8,
+      "midi": 50,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 148.0,
+      "duration_beats": 1.9,
+      "midi": 67,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 148.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 149.0,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 149.5,
+      "duration_beats": 1.9,
+      "midi": 79,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 150.0,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 150.5,
+      "duration_beats": 1.9,
+      "midi": 71,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 151.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 151.5,
+      "duration_beats": 1.9,
+      "midi": 74,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 148,
+      "duration_beats": 0.6,
+      "midi": 71,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 149,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 150,
+      "duration_beats": 0.6,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 151,
+      "duration_beats": 0.7,
+      "midi": 64,
+      "instrument": "flute",
+      "gain": 0.085,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 148,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 150,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 152,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 152,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 152,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 152,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 154,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 152.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 152.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 153.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 153.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 154.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 154.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 155.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 155.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 152.05,
+      "duration_beats": 2.7,
+      "midi": 81,
+      "instrument": "bell",
+      "gain": 0.032,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 152.5,
+      "duration_beats": 0.8,
+      "midi": 65,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 153.5,
+      "duration_beats": 0.6,
+      "midi": 69,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 154.5,
+      "duration_beats": 1,
+      "midi": 72,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 152,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 154,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 156,
+      "duration_beats": 4.6,
+      "midi": 57,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 156,
+      "duration_beats": 4.6,
+      "midi": 60,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 156,
+      "duration_beats": 4.6,
+      "midi": 64,
+      "instrument": "pad",
+      "gain": 0.036,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 156,
+      "duration_beats": 2.8,
+      "midi": 45,
+      "instrument": "bass",
+      "gain": 0.12875,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 158,
+      "duration_beats": 1.8,
+      "midi": 52,
+      "instrument": "bass",
+      "gain": 0.07,
+      "stem": "low_strings"
+    },
+    {
+      "at_beats": 156.0,
+      "duration_beats": 1.9,
+      "midi": 69,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 156.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 157.0,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 157.5,
+      "duration_beats": 1.9,
+      "midi": 81,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 158.0,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 158.5,
+      "duration_beats": 1.9,
+      "midi": 72,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 159.0,
+      "duration_beats": 1.9,
+      "midi": 77,
+      "instrument": "harp",
+      "gain": 0.083,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 159.5,
+      "duration_beats": 1.9,
+      "midi": 76,
+      "instrument": "harp",
+      "gain": 0.065,
+      "stem": "harp_and_runes"
+    },
+    {
+      "at_beats": 156,
+      "duration_beats": 2,
+      "midi": 62,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 158.5,
+      "duration_beats": 1.2,
+      "midi": 59,
+      "instrument": "flute",
+      "gain": 0.068,
+      "stem": "woodwind"
+    },
+    {
+      "at_beats": 156,
+      "instrument": "frame_drum",
+      "gain": 0.11249999999999999,
+      "stem": "drums"
+    },
+    {
+      "at_beats": 158,
+      "instrument": "frame_drum",
+      "gain": 0.07875,
+      "stem": "drums"
+    }
+  ]
+}

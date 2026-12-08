@@ -1,0 +1,26 @@
+{
+  "id": "S3",
+  "name": "维娅·星律",
+  "visual_spec": {
+    "g": "f",
+    "age": 34,
+    "height": 170,
+    "body": "tall",
+    "race": "human",
+    "skin": "#A78264",
+    "hair": "#293A45",
+    "coat": "#243E38",
+    "trim": "#315E65",
+    "glow": "#C8B77C",
+    "weapon": "compass",
+    "hand": "L",
+    "hairdo": "longbob",
+    "eye": "#687F8C"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

@@ -1,0 +1,205 @@
+{
+  "id": "Wf3",
+  "code": "Ironmane_Charger",
+  "name": "Ironmane_Charger",
+  "side": "enemy",
+  "cell": [
+    96,
+    128
+  ],
+  "pivot": [
+    48,
+    116
+  ],
+  "directions": [
+    "south",
+    "west",
+    "east",
+    "north"
+  ],
+  "directionOrder": [
+    "south",
+    "west",
+    "east",
+    "north"
+  ],
+  "fps": {
+    "idle": 4.0,
+    "walk": 10.0,
+    "attack": 24.615384615384613,
+    "hurt": 20.0,
+    "death": 8.571428571428571
+  },
+  "duration": {
+    "idle": 1.5,
+    "walk": 0.8,
+    "attack": 0.65,
+    "hurt": 0.2,
+    "death": 0.7
+  },
+  "source_fps": {
+    "idle": 4,
+    "walk": 10,
+    "attack": 15.4,
+    "hurt": 20,
+    "death": 8.6
+  },
+  "timing_policy": "duration is authoritative; source_fps retained for provenance",
+  "states": {
+    "idle": {
+      "state": "idle",
+      "frames": 6,
+      "frameCount": 24,
+      "path": "res://assets/delivered/enemies/Wf3/idle_sheet.png",
+      "file": "idle_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "duration": 1.5,
+      "fps": 4.0
+    },
+    "walk": {
+      "state": "walk",
+      "frames": 8,
+      "frameCount": 32,
+      "path": "res://assets/delivered/enemies/Wf3/walk_sheet.png",
+      "file": "walk_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 8,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "duration": 0.8,
+      "fps": 10.0
+    },
+    "attack": {
+      "state": "attack",
+      "frames": 16,
+      "frameCount": 64,
+      "path": "res://assets/delivered/enemies/Wf3/attack_sheet.png",
+      "file": "attack_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 16,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "duration": 0.65,
+      "fps": 24.615384615384613
+    },
+    "hurt": {
+      "state": "hurt",
+      "frames": 4,
+      "frameCount": 16,
+      "path": "res://assets/delivered/enemies/Wf3/hurt_sheet.png",
+      "file": "hurt_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 4,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "duration": 0.2,
+      "fps": 20.0
+    },
+    "death": {
+      "state": "death",
+      "frames": 6,
+      "frameCount": 24,
+      "path": "res://assets/delivered/enemies/Wf3/death_sheet.png",
+      "file": "death_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "duration": 0.7,
+      "fps": 8.571428571428571
+    }
+  }
+}

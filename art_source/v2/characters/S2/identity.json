@@ -1,0 +1,26 @@
+{
+  "id": "S2",
+  "name": "莫苔·符根",
+  "visual_spec": {
+    "g": "m",
+    "age": 37,
+    "height": 188,
+    "body": "thin",
+    "race": "elf",
+    "skin": "#B4AE90",
+    "hair": "#294336",
+    "coat": "#455C3E",
+    "trim": "#75664D",
+    "glow": "#A9C58D",
+    "weapon": "disc",
+    "hand": "R",
+    "hairdo": "short",
+    "eye": "#665D45"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

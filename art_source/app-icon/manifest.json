@@ -1,0 +1,19 @@
+{
+  "source": "/Users/edy/WorkBuddy/2026-12-03-01-51-18/森符秘境_看板娘与App图标_assets/cdaad86f-B_appicon_512.png",
+  "source_sha256": "5a43698dab2116fbce4d7b4b6bb33ea2e89df38f5ccd1ada0567e988be02e640",
+  "main_icon": "assets/art/app-icon.png",
+  "main_icon_identical_to_source": true,
+  "adaptive_foreground": "assets/art/app-icon-adaptive-foreground.png",
+  "adaptive_background": "assets/art/app-icon-adaptive-background.png",
+  "adaptive_canvas": [
+    432,
+    432
+  ],
+  "source_display_rect": [
+    84,
+    84,
+    264,
+    264
+  ],
+  "note": "Latest user-supplied fox portrait retained unchanged. Padded adaptive foreground keeps the entire supplied image inside common launcher masks."
+}

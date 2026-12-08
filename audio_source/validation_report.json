@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "runtime_assets": 33,
+  "format": "44100 Hz mono PCM16 WAV",
+  "true_peak_method": "4x estimate using 33-tap Hann-window sinc; all below -1 dBTP; not a certified loudness meter",
+  "loop_checks": "Endpoint step compared with 99.9 percentile of neighboring sample steps; not a substitute for listening",
+  "godot_smoke_checks": 53,
+  "platform_tested": "macOS x86_64 Godot 4.5.1 headless decoder / bus lifecycle",
+  "android_device_audio": "not tested",
+  "records": [
+    {
+      "id": "music.camp",
+      "decoded": true,
+      "duration": 96.0,
+      "true_peak_4x_db": -6.845,
+      "loop_boundary_delta": 0.0054932,
+      "loop_neighbor_delta_limit": 0.0682702
+    },
+    {
+      "id": "music.battle",
+      "decoded": true,
+      "duration": 100.0,
+      "true_peak_4x_db": -6.005,
+      "loop_boundary_delta": 0.0110474,
+      "loop_neighbor_delta_limit": 0.0741479
+    },
+    {
+      "id": "music.boss",
+      "decoded": true,
+      "duration": 92.30768707482993,
+      "true_peak_4x_db": -5.742,
+      "loop_boundary_delta": 0.0014038,
+      "loop_neighbor_delta_limit": 0.0604481
+    },
+    {
+      "id": "music.endless",
+      "decoded": true,
+      "duration": 100.0,
+      "true_peak_4x_db": -5.694,
+      "loop_boundary_delta": 0.0011292,
+      "loop_neighbor_delta_limit": 0.0641943
+    },
+    {
+      "id": "ambience.cave",
+      "decoded": true,
+      "duration": 24.0,
+      "true_peak_4x_db": -16.815,
+      "loop_boundary_delta": 0.0005188,
+      "loop_neighbor_delta_limit": 0.0021874
+    },
+    {
+      "id": "ambience.marsh",
+      "decoded": true,
+      "duration": 24.0,
+      "true_peak_4x_db": -15.954,
+      "loop_boundary_delta": 0.0039673,
+      "loop_neighbor_delta_limit": 0.0518347
+    },
+    {
+      "id": "ambience.forest",
+      "decoded": true,
+      "duration": 24.0,
+      "true_peak_4x_db": -15.242,
+      "loop_boundary_delta": 0.0014648,
+      "loop_neighbor_delta_limit": 0.0142724
+    },
+    {
+      "id": "ambience.grave",
+      "decoded": true,
+      "duration": 24.0,
+      "true_peak_4x_db": -19.57,
+      "loop_boundary_delta": 0.000885,
+      "loop_neighbor_delta_limit": 0.0022973
+    },
+    {
+      "id": "ambience.rift",
+      "decoded": true,
+      "duration": 24.0,
+      "true_peak_4x_db": -19.151,
+      "loop_boundary_delta": 0.0002136,
+      "loop_neighbor_delta_limit": 0.0026818
+    },
+    {
+      "id": "sfx.ui_confirm",
+      "decoded": true,
+      "duration": 0.42,
+      "true_peak_4x_db": -6.977
+    },
+    {
+      "id": "sfx.ui_cancel",
+      "decoded": true,
+      "duration": 0.35,
+      "true_peak_4x_db": -10.863
+    },
+    {
+      "id": "sfx.ui_page",
+      "decoded": true,
+      "duration": 0.2,
+      "true_peak_4x_db": -10.278
+    },
+    {
+      "id": "sfx.deploy",
+      "decoded": true,
+      "duration": 0.8,
+      "true_peak_4x_db": -5.702
+    },
+    {
+      "id": "sfx.insufficient",
+      "decoded": true,
+      "duration": 0.4,
+      "true_peak_4x_db": -11.546
+    },
+    {
+      "id": "sfx.retreat",
+      "decoded": true,
+      "duration": 0.65,
+      "true_peak_4x_db": -8.808
+    },
+    {
+      "id": "sfx.down",
+      "decoded": true,
+      "duration": 1.1,
+      "true_peak_4x_db": -5.85
+    },
+    {
+      "id": "sfx.bow",
+      "decoded": true,
+      "duration": 0.25,
+      "true_peak_4x_db": -2.66
+    },
+    {
+      "id": "sfx.crossbow",
+      "decoded": true,
+      "duration": 0.38,
+      "true_peak_4x_db": -2.499
+    },
+    {
+      "id": "sfx.blade",
+      "decoded": true,
+      "duration": 0.32,
+      "true_peak_4x_db": -2.961
+    },
+    {
+      "id": "sfx.shield",
+      "decoded": true,
+      "duration": 0.8,
+      "true_peak_4x_db": -4.475
+    },
+    {
+      "id": "sfx.fireball",
+      "decoded": true,
+      "duration": 0.85,
+      "true_peak_4x_db": -2.443
+    },
+    {
+      "id": "sfx.ice",
+      "decoded": true,
+      "duration": 1.0,
+      "true_peak_4x_db": -8.976
+    },
+    {
+      "id": "sfx.lightning",
+      "decoded": true,
+      "duration": 0.7,
+      "true_peak_4x_db": -2.783
+    },
+    {
+      "id": "sfx.wind_blade",
+      "decoded": true,
+      "duration": 0.5,
+      "true_peak_4x_db": -2.706
+    },
+    {
+      "id": "sfx.heal",
+      "decoded": true,
+      "duration": 1.35,
+      "true_peak_4x_db": -10.257
+    },
+    {
+      "id": "sfx.buff",
+      "decoded": true,
+      "duration": 1.25,
+      "true_peak_4x_db": -10.179
+    },
+    {
+      "id": "sfx.enemy_spawn",
+      "decoded": true,
+      "duration": 0.55,
+      "true_peak_4x_db": -5.332
+    },
+    {
+      "id": "sfx.elite_warning",
+      "decoded": true,
+      "duration": 1.4,
+      "true_peak_4x_db": -11.155
+    },
+    {
+      "id": "sfx.boss_cast",
+      "decoded": true,
+      "duration": 1.7,
+      "true_peak_4x_db": -6.608
+    },
+    {
+      "id": "sfx.core_damage",
+      "decoded": true,
+      "duration": 1.1,
+      "true_peak_4x_db": -6.806
+    },
+    {
+      "id": "sfx.victory",
+      "decoded": true,
+      "duration": 2.5,
+      "true_peak_4x_db": -7.764
+    },
+    {
+      "id": "sfx.defeat",
+      "decoded": true,
+      "duration": 2.6,
+      "true_peak_4x_db": -8.527
+    },
+    {
+      "id": "sfx.unlock",
+      "decoded": true,
+      "duration": 1.75,
+      "true_peak_4x_db": -6.921
+    }
+  ]
+}

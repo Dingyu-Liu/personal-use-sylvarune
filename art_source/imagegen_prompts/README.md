@@ -1,0 +1,1 @@
+Prepared prompts only; no image generation has been performed. Character identities are fixed by the supplied 522-line specification. Preferred built-in image tool is absent. API fallback is not invoked. Current runtime art is an independently authored procedural draft, not a GPT Image product.

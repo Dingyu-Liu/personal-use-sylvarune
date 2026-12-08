@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创38岁男性人类寒冰射手霜哨·北枝，184cm精瘦宽肩，冷米肤色、方长脸、灰蓝眼睛、深灰短发与霜白鬓角、整洁短胡茬，深绿双目护目镜推至额头。灰绿高领内衫、深森林绿轻夹甲、灰白及臀上短披风、工具胸带、深灰裤和雪松扣长靴。右手握柄左手托前端，双手持银蓝木钢机械长弩，弩脊三块冰纹晶格，实体弩臂绳弦清楚；神态沉稳、弩口斜下。原创精细像素幻想全身立绘，平视三分之四、冷柔光、钢木皮革分明，单人透明背景，完整武器双脚。不要现代枪械、科幻屏幕、大片暴雪、文字、UI或水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

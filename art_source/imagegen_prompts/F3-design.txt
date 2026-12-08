@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创成年男性矮人雷法师赫兹·雷枝，137cm约5头身、宽胸厚臂，铜棕肤色、宽鼻、浓眉、短黑发，黑大胡须分三短束系铜环，蓝灰护目镜架额头。炭灰厚衬衣、深森林绿工作短袍、铆钉皮护片、工具腰带、灰褐裤和铜包头厚靴。右手持缠铜线的分叉树枝雷杖，左后肩只有一个小型陶铜蓄电符匣，绝缘线沿背与腰连接；左手木夹调整铜片，专注严谨。原创精细像素幻想全身立绘，平视三分之四，木铜陶布材质分明，少量细青雷和冷柔光，单人透明背景、完整全身与杖。无机甲、无大背包、无幼童比例、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

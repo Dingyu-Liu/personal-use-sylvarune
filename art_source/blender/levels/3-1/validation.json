@@ -1,0 +1,20 @@
+{
+  "layout_id": "3-1",
+  "theme": "forest",
+  "reused_exact_first_stage": true,
+  "layout_matches_base": true,
+  "size": [
+    960,
+    550
+  ],
+  "source": "art_source/blender/forest",
+  "cores": [
+    {
+      "id": "I",
+      "cell": [
+        14,
+        5
+      ]
+    }
+  ]
+}

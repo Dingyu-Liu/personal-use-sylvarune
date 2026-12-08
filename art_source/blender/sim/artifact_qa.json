@@ -1,0 +1,87 @@
+{
+  "maps": {
+    "cave": {
+      "image": [
+        960,
+        550,
+        "RGBA"
+      ],
+      "camera_error_px": 0.00015641876026603488,
+      "scene_objects": 1021,
+      "glb_meshes": 1013,
+      "high_platform_count": 9,
+      "files": {
+        "assets/hd/maps/cave/background.png": {
+          "bytes": 770958,
+          "sha256": "1c5fe426666bb269167f68a228b680bc4390a0321e2939736267535227247ee4"
+        },
+        "art_source/blender/sim/cave.glb": {
+          "bytes": 2216272,
+          "sha256": "943aade29cf8526c42ac80196b4e89fc2438c2c8d7ec4767e677356ac6d4960a"
+        },
+        "art_source/blender/sim/cave.blend": {
+          "bytes": 6211855,
+          "sha256": "34fa08a0ed2612e9eb6d55a7987bfd151d8ca435228035b4c4bcd5373d684c56"
+        }
+      }
+    },
+    "grave": {
+      "image": [
+        960,
+        550,
+        "RGBA"
+      ],
+      "camera_error_px": 0.00015641876026603488,
+      "scene_objects": 1122,
+      "glb_meshes": 1112,
+      "high_platform_count": 9,
+      "files": {
+        "assets/hd/maps/grave/background.png": {
+          "bytes": 769775,
+          "sha256": "cafe0c2e44652392ca9d911c877115aec9ec04d71a15137875663800df7e53dc"
+        },
+        "art_source/blender/sim/grave.glb": {
+          "bytes": 2884688,
+          "sha256": "62c6a565d1e9b399d5304849d852221134406474ece199eccf34d993232f2f49"
+        },
+        "art_source/blender/sim/grave.blend": {
+          "bytes": 6725365,
+          "sha256": "0fd91b9522f5ba98ae2e929c31be0f72086dea77ae4d2a88d47704e49d04d214"
+        }
+      }
+    },
+    "rift": {
+      "image": [
+        960,
+        550,
+        "RGBA"
+      ],
+      "camera_error_px": 0.00015641876026603488,
+      "scene_objects": 803,
+      "glb_meshes": 794,
+      "high_platform_count": 9,
+      "files": {
+        "assets/hd/maps/rift/background.png": {
+          "bytes": 766021,
+          "sha256": "341b732cbbf83cf5648e76ff5f9a45ffa003aa431bc7cf86cd17d1e076356fbb"
+        },
+        "art_source/blender/sim/rift.glb": {
+          "bytes": 2030732,
+          "sha256": "f2a6a8940b6c39c1969e99319955b8f8d84eaaa83785419311bfad4ba1041ed6"
+        },
+        "art_source/blender/sim/rift.blend": {
+          "bytes": 4683397,
+          "sha256": "a92a573cfdba497a658abbb87ad442198be99cbe66796a7464cfbaa6179b7f69"
+        }
+      }
+    }
+  },
+  "translation": {
+    "dictionary_entries": 474,
+    "source_occurrences": 563,
+    "unique_source_strings": 392,
+    "missing": [],
+    "numeric_mismatches": [],
+    "target_chinese": []
+  }
+}

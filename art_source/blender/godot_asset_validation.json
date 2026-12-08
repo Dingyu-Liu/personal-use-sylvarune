@@ -1,0 +1,20 @@
+{
+  "engine": "Godot 4.5.1",
+  "mode": "isolated headless import and resource loading; no GPU rendering benchmark",
+  "results": [
+    {
+      "height": 550,
+      "map": "forest",
+      "passed": true,
+      "root_children": 52,
+      "width": 960
+    },
+    {
+      "height": 550,
+      "map": "marsh",
+      "passed": true,
+      "root_children": 65,
+      "width": 960
+    }
+  ]
+}

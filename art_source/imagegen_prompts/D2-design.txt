@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创42岁女性人类盾卫洛桑·青誓，179cm健壮披甲战士，浅棕肤色、长方脸、灰绿眼、自然年龄纹，右眉上细白旧疤，银白发低束短马尾。灰白高领软甲、骨白窄边深森林绿板甲、正常平整胸甲、分片裙甲、长裤护甲平底靴，左肩灰白短誓带。左臂持墨绿白边圆角长方符文盾，右手垂持圆钝短战锤，稳站而庄重温和，盾边一点淡金护光。原创精细像素幻想全身立绘，平视三分之四、金属磨损细腻、冷柔主光，单人透明背景、全身盾锤完整。禁止乳杯甲、高跟鞋、少女脸、现实宗教符号、文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

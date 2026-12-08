@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创34岁女性人类辅助维娅·星律，170cm修长稳健，中棕肤色、菱形脸、灰蓝眼、右眼外小痣，墨蓝黑锁骨直发，左侧耳后哑银半月发饰。浅灰高领内衫、深墨绿及髋外衣、蓝绿及腰短斗篷、稀疏银灰星轨绣线、双工具腰带、炭灰长裤和棕远行靴。左手托旧银双倾角机械环星砂罗盘，中央暗青晶碗含少量金砂；右手细木符杖双叉头围小几何晶片。理性坚定，克制星轨微光。原创精细像素幻想全身立绘，平视三分之四、布皮银晶精细明暗，单人透明背景、杖罗盘双脚完整。无巨型法阵、无露腰舞衣、无科幻服、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

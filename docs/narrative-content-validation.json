@@ -1,0 +1,26 @@
+{
+  "source_files": 78,
+  "original_and_archived_sha256_match": true,
+  "locales": {
+    "zh": {
+      "characters": 18,
+      "chapters": 5,
+      "stages": 25,
+      "sha256": "934f9537e0d2d763c70f91ed719c8c54f38e2086463d21c602ca069a092da8dc",
+      "bytes": 137624,
+      "full_character_story_characters": 13925
+    },
+    "en": {
+      "characters": 18,
+      "chapters": 5,
+      "stages": 25,
+      "sha256": "81f01297ff221f644da4cbea0ceaa43e1c0ea2ac87ef61928d804502d05471be",
+      "bytes": 176444,
+      "full_character_story_characters": 57262
+    }
+  },
+  "chinese_full_personal_stories_chapters_and_stage_records_match_source_import": true,
+  "english_no_CJK": true,
+  "offline_runtime": true,
+  "source_note": "Reader adaptations and translation provenance in NARRATIVE_CONTENT.md"
+}

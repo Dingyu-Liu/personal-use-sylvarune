@@ -1,0 +1,27 @@
+{
+  "id": "W3",
+  "name": "瑟芙·长空誓",
+  "visual_spec": {
+    "g": "f",
+    "age": 29,
+    "height": 181,
+    "body": "athlete",
+    "race": "wing",
+    "skin": "#B38C69",
+    "hair": "#4F4338",
+    "coat": "#24483B",
+    "trim": "#B6A16F",
+    "glow": "#91B9C5",
+    "weapon": "spear",
+    "hand": "both",
+    "hairdo": "bob",
+    "wings": "#D9D6C8",
+    "eye": "#A49C75"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

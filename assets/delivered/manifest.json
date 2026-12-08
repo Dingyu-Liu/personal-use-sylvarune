@@ -1,0 +1,1505 @@
+{
+  "schema_version": 1,
+  "source_label": "用户最终交付包（2026-12-04）",
+  "cell": [
+    96,
+    128
+  ],
+  "pivot": [
+    48,
+    116
+  ],
+  "directions": [
+    "south",
+    "west",
+    "east",
+    "north"
+  ],
+  "timing_policy": "duration is authoritative; fps = frames / duration",
+  "characters": {
+    "A1": {
+      "id": "A1",
+      "code": "Gale",
+      "name": "岚翎·逐风羽",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/A1/",
+      "portrait": "res://assets/delivered/characters/A1/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        176,
+        16,
+        1237,
+        1499
+      ],
+      "card_region": [
+        405,
+        16,
+        779,
+        779
+      ],
+      "preview": "res://assets/delivered/characters/A1/preview.png",
+      "card": "res://assets/delivered/characters/A1/card.png",
+      "animations": "res://assets/delivered/characters/A1/animations.json",
+      "shadow": "res://assets/delivered/characters/A1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "A2": {
+      "id": "A2",
+      "code": "Cinder",
+      "name": "烬弦·赤栎",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/A2/",
+      "portrait": "res://assets/delivered/characters/A2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        50,
+        11,
+        927,
+        1499
+      ],
+      "card_region": [
+        124,
+        11,
+        779,
+        779
+      ],
+      "preview": "res://assets/delivered/characters/A2/preview.png",
+      "card": "res://assets/delivered/characters/A2/card.png",
+      "animations": "res://assets/delivered/characters/A2/animations.json",
+      "shadow": "res://assets/delivered/characters/A2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "A3": {
+      "id": "A3",
+      "code": "Frost",
+      "name": "霜哨·北枝",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/A3/",
+      "portrait": "res://assets/delivered/characters/A3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        100,
+        30,
+        918,
+        1469
+      ],
+      "card_region": [
+        177,
+        30,
+        764,
+        764
+      ],
+      "preview": "res://assets/delivered/characters/A3/preview.png",
+      "card": "res://assets/delivered/characters/A3/card.png",
+      "animations": "res://assets/delivered/characters/A3/animations.json",
+      "shadow": "res://assets/delivered/characters/A3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "F1": {
+      "id": "F1",
+      "code": "Ember",
+      "name": "绯榛·余烬灯",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/F1/",
+      "portrait": "res://assets/delivered/characters/F1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        21,
+        42,
+        996,
+        1440
+      ],
+      "card_region": [
+        144,
+        42,
+        749,
+        749
+      ],
+      "preview": "res://assets/delivered/characters/F1/preview.png",
+      "card": "res://assets/delivered/characters/F1/card.png",
+      "animations": "res://assets/delivered/characters/F1/animations.json",
+      "shadow": "res://assets/delivered/characters/F1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "F2": {
+      "id": "F2",
+      "code": "Rain",
+      "name": "伊澜·雨织",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/F2/",
+      "portrait": "res://assets/delivered/characters/F2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        92,
+        53,
+        870,
+        1425
+      ],
+      "card_region": [
+        156,
+        53,
+        741,
+        741
+      ],
+      "preview": "res://assets/delivered/characters/F2/preview.png",
+      "card": "res://assets/delivered/characters/F2/card.png",
+      "animations": "res://assets/delivered/characters/F2/animations.json",
+      "shadow": "res://assets/delivered/characters/F2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "F3": {
+      "id": "F3",
+      "code": "Volt",
+      "name": "赫兹·雷枝",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/F3/",
+      "portrait": "res://assets/delivered/characters/F3/portrait.png",
+      "portrait_size": [
+        1152,
+        1536
+      ],
+      "portrait_bounds": [
+        70,
+        88,
+        934,
+        1356
+      ],
+      "card_region": [
+        184,
+        88,
+        705,
+        705
+      ],
+      "preview": "res://assets/delivered/characters/F3/preview.png",
+      "card": "res://assets/delivered/characters/F3/card.png",
+      "animations": "res://assets/delivered/characters/F3/animations.json",
+      "shadow": "res://assets/delivered/characters/F3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "D1": {
+      "id": "D1",
+      "code": "Flint",
+      "name": "柏盾·铜根",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/D1/",
+      "portrait": "res://assets/delivered/characters/D1/portrait.png",
+      "portrait_size": [
+        1152,
+        1536
+      ],
+      "portrait_bounds": [
+        29,
+        68,
+        1105,
+        1410
+      ],
+      "card_region": [
+        215,
+        68,
+        733,
+        733
+      ],
+      "preview": "res://assets/delivered/characters/D1/preview.png",
+      "card": "res://assets/delivered/characters/D1/card.png",
+      "animations": "res://assets/delivered/characters/D1/animations.json",
+      "shadow": "res://assets/delivered/characters/D1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "D2": {
+      "id": "D2",
+      "code": "Aegis",
+      "name": "洛桑·青誓",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/D2/",
+      "portrait": "res://assets/delivered/characters/D2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        46,
+        42,
+        927,
+        1454
+      ],
+      "card_region": [
+        132,
+        42,
+        756,
+        756
+      ],
+      "preview": "res://assets/delivered/characters/D2/preview.png",
+      "card": "res://assets/delivered/characters/D2/card.png",
+      "animations": "res://assets/delivered/characters/D2/animations.json",
+      "shadow": "res://assets/delivered/characters/D2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "D3": {
+      "id": "D3",
+      "code": "Cairn",
+      "name": "格罗·山魂",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/D3/",
+      "portrait": "res://assets/delivered/characters/D3/portrait.png",
+      "portrait_size": [
+        1152,
+        1536
+      ],
+      "portrait_bounds": [
+        56,
+        34,
+        1057,
+        1462
+      ],
+      "card_region": [
+        204,
+        34,
+        760,
+        760
+      ],
+      "preview": "res://assets/delivered/characters/D3/preview.png",
+      "card": "res://assets/delivered/characters/D3/card.png",
+      "animations": "res://assets/delivered/characters/D3/animations.json",
+      "shadow": "res://assets/delivered/characters/D3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "W1": {
+      "id": "W1",
+      "code": "Fang",
+      "name": "芬牙·林行",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/W1/",
+      "portrait": "res://assets/delivered/characters/W1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        31,
+        32,
+        977,
+        1448
+      ],
+      "card_region": [
+        143,
+        32,
+        753,
+        753
+      ],
+      "preview": "res://assets/delivered/characters/W1/preview.png",
+      "card": "res://assets/delivered/characters/W1/card.png",
+      "animations": "res://assets/delivered/characters/W1/animations.json",
+      "shadow": "res://assets/delivered/characters/W1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "W2": {
+      "id": "W2",
+      "code": "Forge",
+      "name": "焰斧·赤砧",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/W2/",
+      "portrait": "res://assets/delivered/characters/W2/portrait.png",
+      "portrait_size": [
+        1152,
+        1536
+      ],
+      "portrait_bounds": [
+        5,
+        71,
+        1118,
+        1431
+      ],
+      "card_region": [
+        192,
+        71,
+        744,
+        744
+      ],
+      "preview": "res://assets/delivered/characters/W2/preview.png",
+      "card": "res://assets/delivered/characters/W2/card.png",
+      "animations": "res://assets/delivered/characters/W2/animations.json",
+      "shadow": "res://assets/delivered/characters/W2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "W3": {
+      "id": "W3",
+      "code": "Kestrel",
+      "name": "瑟芙·长空誓",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/W3/",
+      "portrait": "res://assets/delivered/characters/W3/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        144,
+        28,
+        1313,
+        1480
+      ],
+      "card_region": [
+        416,
+        28,
+        770,
+        770
+      ],
+      "preview": "res://assets/delivered/characters/W3/preview.png",
+      "card": "res://assets/delivered/characters/W3/card.png",
+      "animations": "res://assets/delivered/characters/W3/animations.json",
+      "shadow": "res://assets/delivered/characters/W3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "H1": {
+      "id": "H1",
+      "code": "Willow",
+      "name": "艾露·叶脉",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/H1/",
+      "portrait": "res://assets/delivered/characters/H1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        91,
+        28,
+        888,
+        1461
+      ],
+      "card_region": [
+        155,
+        28,
+        760,
+        760
+      ],
+      "preview": "res://assets/delivered/characters/H1/preview.png",
+      "card": "res://assets/delivered/characters/H1/card.png",
+      "animations": "res://assets/delivered/characters/H1/animations.json",
+      "shadow": "res://assets/delivered/characters/H1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "H2": {
+      "id": "H2",
+      "code": "Clover",
+      "name": "芙铃·狐药师",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/H2/",
+      "portrait": "res://assets/delivered/characters/H2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        3,
+        20,
+        962,
+        1484
+      ],
+      "card_region": [
+        98,
+        20,
+        772,
+        772
+      ],
+      "preview": "res://assets/delivered/characters/H2/preview.png",
+      "card": "res://assets/delivered/characters/H2/card.png",
+      "animations": "res://assets/delivered/characters/H2/animations.json",
+      "shadow": "res://assets/delivered/characters/H2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "H3": {
+      "id": "H3",
+      "code": "Beacon",
+      "name": "奥林·晨烛",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/H3/",
+      "portrait": "res://assets/delivered/characters/H3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        38,
+        19,
+        946,
+        1478
+      ],
+      "card_region": [
+        126,
+        19,
+        769,
+        769
+      ],
+      "preview": "res://assets/delivered/characters/H3/preview.png",
+      "card": "res://assets/delivered/characters/H3/card.png",
+      "animations": "res://assets/delivered/characters/H3/animations.json",
+      "shadow": "res://assets/delivered/characters/H3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "S1": {
+      "id": "S1",
+      "code": "Chime",
+      "name": "绮萝·风语",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/S1/",
+      "portrait": "res://assets/delivered/characters/S1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        8,
+        39,
+        987,
+        1482
+      ],
+      "card_region": [
+        116,
+        39,
+        771,
+        771
+      ],
+      "preview": "res://assets/delivered/characters/S1/preview.png",
+      "card": "res://assets/delivered/characters/S1/card.png",
+      "animations": "res://assets/delivered/characters/S1/animations.json",
+      "shadow": "res://assets/delivered/characters/S1/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "S2": {
+      "id": "S2",
+      "code": "Rowan",
+      "name": "莫苔·符根",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/S2/",
+      "portrait": "res://assets/delivered/characters/S2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        29,
+        36,
+        936,
+        1453
+      ],
+      "card_region": [
+        119,
+        36,
+        756,
+        756
+      ],
+      "preview": "res://assets/delivered/characters/S2/preview.png",
+      "card": "res://assets/delivered/characters/S2/card.png",
+      "animations": "res://assets/delivered/characters/S2/animations.json",
+      "shadow": "res://assets/delivered/characters/S2/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    },
+    "S3": {
+      "id": "S3",
+      "code": "Astra",
+      "name": "维娅·星律",
+      "side": "ally",
+      "base": "res://assets/delivered/characters/S3/",
+      "portrait": "res://assets/delivered/characters/S3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        1,
+        52,
+        967,
+        1440
+      ],
+      "card_region": [
+        110,
+        52,
+        749,
+        749
+      ],
+      "preview": "res://assets/delivered/characters/S3/preview.png",
+      "card": "res://assets/delivered/characters/S3/card.png",
+      "animations": "res://assets/delivered/characters/S3/animations.json",
+      "shadow": "res://assets/delivered/characters/S3/shadow.png",
+      "shadow_uses_portrait_canvas": true
+    }
+  },
+  "enemies": {
+    "G1": {
+      "id": "G1",
+      "code": "Cave_Knifeman",
+      "name": "洞穴短刀兵",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G1/",
+      "portrait": "res://assets/delivered/enemies/G1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        46,
+        104,
+        936,
+        1341
+      ],
+      "card_region": [
+        166,
+        104,
+        697,
+        697
+      ],
+      "preview": "res://assets/delivered/enemies/G1/preview.png",
+      "card": "res://assets/delivered/enemies/G1/card.png",
+      "animations": "res://assets/delivered/enemies/G1/animations.json"
+    },
+    "G2": {
+      "id": "G2",
+      "code": "Sling_Hunter",
+      "name": "投石猎手",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G2/",
+      "portrait": "res://assets/delivered/enemies/G2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        93,
+        72,
+        877,
+        1415
+      ],
+      "card_region": [
+        164,
+        72,
+        736,
+        736
+      ],
+      "preview": "res://assets/delivered/enemies/G2/preview.png",
+      "card": "res://assets/delivered/enemies/G2/card.png",
+      "animations": "res://assets/delivered/enemies/G2/animations.json"
+    },
+    "G3": {
+      "id": "G3",
+      "code": "Ironplate_Heavy",
+      "name": "铁板重兵",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G3/",
+      "portrait": "res://assets/delivered/enemies/G3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        46,
+        82,
+        918,
+        1398
+      ],
+      "card_region": [
+        142,
+        82,
+        727,
+        727
+      ],
+      "preview": "res://assets/delivered/enemies/G3/preview.png",
+      "card": "res://assets/delivered/enemies/G3/card.png",
+      "animations": "res://assets/delivered/enemies/G3/animations.json"
+    },
+    "G4": {
+      "id": "G4",
+      "code": "Kite_Raider",
+      "name": "风筝袭兵",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G4/",
+      "portrait": "res://assets/delivered/enemies/G4/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        172,
+        13,
+        1108,
+        1481
+      ],
+      "card_region": [
+        480,
+        330,
+        770,
+        770
+      ],
+      "preview": "res://assets/delivered/enemies/G4/preview.png",
+      "card": "res://assets/delivered/enemies/G4/card.png",
+      "animations": "res://assets/delivered/enemies/G4/animations.json"
+    },
+    "G5": {
+      "id": "G5",
+      "code": "Rocksplit_Demolitionist",
+      "name": "裂岩爆破手",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G5/",
+      "portrait": "res://assets/delivered/enemies/G5/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        91,
+        72,
+        839,
+        1388
+      ],
+      "card_region": [
+        150,
+        72,
+        722,
+        722
+      ],
+      "preview": "res://assets/delivered/enemies/G5/preview.png",
+      "card": "res://assets/delivered/enemies/G5/card.png",
+      "animations": "res://assets/delivered/enemies/G5/animations.json"
+    },
+    "G6": {
+      "id": "G6",
+      "code": "Mine_Banner_Captain",
+      "name": "矿道军旗长",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G6/",
+      "portrait": "res://assets/delivered/enemies/G6/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        112,
+        4,
+        861,
+        1477
+      ],
+      "card_region": [
+        158,
+        4,
+        768,
+        768
+      ],
+      "preview": "res://assets/delivered/enemies/G6/preview.png",
+      "card": "res://assets/delivered/enemies/G6/card.png",
+      "animations": "res://assets/delivered/enemies/G6/animations.json"
+    },
+    "G7": {
+      "id": "G7",
+      "code": "Grum_Delver_King",
+      "name": "格鲁姆·掘王",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/G7/",
+      "portrait": "res://assets/delivered/enemies/G7/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        44,
+        35,
+        940,
+        1464
+      ],
+      "card_region": [
+        134,
+        35,
+        761,
+        761
+      ],
+      "preview": "res://assets/delivered/enemies/G7/preview.png",
+      "card": "res://assets/delivered/enemies/G7/card.png",
+      "animations": "res://assets/delivered/enemies/G7/animations.json"
+    },
+    "L1": {
+      "id": "L1",
+      "code": "Mossmud_Slime",
+      "name": "苔泥史莱姆",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L1/",
+      "portrait": "res://assets/delivered/enemies/L1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        56,
+        346,
+        920,
+        904
+      ],
+      "card_region": [
+        56,
+        346,
+        920,
+        904
+      ],
+      "preview": "res://assets/delivered/enemies/L1/preview.png",
+      "card": "res://assets/delivered/enemies/L1/card.png",
+      "animations": "res://assets/delivered/enemies/L1/animations.json"
+    },
+    "L2": {
+      "id": "L2",
+      "code": "Acid_Spitter",
+      "name": "酸液喷吐者",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L2/",
+      "portrait": "res://assets/delivered/enemies/L2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        41,
+        174,
+        928,
+        1146
+      ],
+      "card_region": [
+        41,
+        174,
+        928,
+        1146
+      ],
+      "preview": "res://assets/delivered/enemies/L2/preview.png",
+      "card": "res://assets/delivered/enemies/L2/card.png",
+      "animations": "res://assets/delivered/enemies/L2/animations.json"
+    },
+    "L3": {
+      "id": "L3",
+      "code": "Crystal_Shell",
+      "name": "结晶厚壳体",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L3/",
+      "portrait": "res://assets/delivered/enemies/L3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        45,
+        373,
+        938,
+        857
+      ],
+      "card_region": [
+        45,
+        373,
+        938,
+        857
+      ],
+      "preview": "res://assets/delivered/enemies/L3/preview.png",
+      "card": "res://assets/delivered/enemies/L3/card.png",
+      "animations": "res://assets/delivered/enemies/L3/animations.json"
+    },
+    "L4": {
+      "id": "L4",
+      "code": "Floating_Bubble",
+      "name": "浮泡游体",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L4/",
+      "portrait": "res://assets/delivered/enemies/L4/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        82,
+        206,
+        892,
+        1053
+      ],
+      "card_region": [
+        82,
+        206,
+        892,
+        1053
+      ],
+      "preview": "res://assets/delivered/enemies/L4/preview.png",
+      "card": "res://assets/delivered/enemies/L4/card.png",
+      "animations": "res://assets/delivered/enemies/L4/animations.json"
+    },
+    "L5": {
+      "id": "L5",
+      "code": "Rot_Tide_Amalgam",
+      "name": "腐潮聚合体",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L5/",
+      "portrait": "res://assets/delivered/enemies/L5/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        51,
+        192,
+        936,
+        1114
+      ],
+      "card_region": [
+        51,
+        192,
+        936,
+        1114
+      ],
+      "preview": "res://assets/delivered/enemies/L5/preview.png",
+      "card": "res://assets/delivered/enemies/L5/card.png",
+      "animations": "res://assets/delivered/enemies/L5/animations.json"
+    },
+    "L6": {
+      "id": "L6",
+      "code": "Prism_Matriarch",
+      "name": "棱镜母体",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L6/",
+      "portrait": "res://assets/delivered/enemies/L6/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        39,
+        237,
+        946,
+        1022
+      ],
+      "card_region": [
+        39,
+        237,
+        946,
+        1022
+      ],
+      "preview": "res://assets/delivered/enemies/L6/preview.png",
+      "card": "res://assets/delivered/enemies/L6/card.png",
+      "animations": "res://assets/delivered/enemies/L6/animations.json"
+    },
+    "L7": {
+      "id": "L7",
+      "code": "Marshcrown_Mother_of_a_Thousand_Drops",
+      "name": "沼冠·千滴之母",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/L7/",
+      "portrait": "res://assets/delivered/enemies/L7/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        24,
+        61,
+        985,
+        1347
+      ],
+      "card_region": [
+        24,
+        61,
+        985,
+        1347
+      ],
+      "preview": "res://assets/delivered/enemies/L7/preview.png",
+      "card": "res://assets/delivered/enemies/L7/card.png",
+      "animations": "res://assets/delivered/enemies/L7/animations.json"
+    },
+    "Wf1": {
+      "id": "Wf1",
+      "code": "Miasmafang_Wolf",
+      "name": "瘴牙森狼",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf1/",
+      "portrait": "res://assets/delivered/enemies/Wf1/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        80,
+        224,
+        1423,
+        1105
+      ],
+      "card_region": [
+        80,
+        224,
+        1423,
+        1105
+      ],
+      "preview": "res://assets/delivered/enemies/Wf1/preview.png",
+      "card": "res://assets/delivered/enemies/Wf1/card.png",
+      "animations": "res://assets/delivered/enemies/Wf1/animations.json"
+    },
+    "Wf2": {
+      "id": "Wf2",
+      "code": "Thornspear_Hunter",
+      "name": "棘矛狼猎",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf2/",
+      "portrait": "res://assets/delivered/enemies/Wf2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        51,
+        32,
+        930,
+        1464
+      ],
+      "card_region": [
+        136,
+        32,
+        761,
+        761
+      ],
+      "preview": "res://assets/delivered/enemies/Wf2/preview.png",
+      "card": "res://assets/delivered/enemies/Wf2/card.png",
+      "animations": "res://assets/delivered/enemies/Wf2/animations.json"
+    },
+    "Wf3": {
+      "id": "Wf3",
+      "code": "Ironmane_Charger",
+      "name": "铁鬃突击狼",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf3/",
+      "portrait": "res://assets/delivered/enemies/Wf3/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        58,
+        53,
+        1461,
+        1395
+      ],
+      "card_region": [
+        58,
+        53,
+        1461,
+        1395
+      ],
+      "preview": "res://assets/delivered/enemies/Wf3/preview.png",
+      "card": "res://assets/delivered/enemies/Wf3/card.png",
+      "animations": "res://assets/delivered/enemies/Wf3/animations.json"
+    },
+    "Wf4": {
+      "id": "Wf4",
+      "code": "Nightwing_Owlwolf",
+      "name": "夜翼鸮狼",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf4/",
+      "portrait": "res://assets/delivered/enemies/Wf4/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        45,
+        63,
+        1466,
+        1347
+      ],
+      "card_region": [
+        45,
+        63,
+        1466,
+        1347
+      ],
+      "preview": "res://assets/delivered/enemies/Wf4/preview.png",
+      "card": "res://assets/delivered/enemies/Wf4/card.png",
+      "animations": "res://assets/delivered/enemies/Wf4/animations.json"
+    },
+    "Wf5": {
+      "id": "Wf5",
+      "code": "Shadowstep_Headhunter",
+      "name": "影步猎首",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf5/",
+      "portrait": "res://assets/delivered/enemies/Wf5/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        17,
+        40,
+        970,
+        1442
+      ],
+      "card_region": [
+        127,
+        40,
+        750,
+        750
+      ],
+      "preview": "res://assets/delivered/enemies/Wf5/preview.png",
+      "card": "res://assets/delivered/enemies/Wf5/card.png",
+      "animations": "res://assets/delivered/enemies/Wf5/animations.json"
+    },
+    "Wf6": {
+      "id": "Wf6",
+      "code": "Moonhowl_Shaman",
+      "name": "月嗥祭猎",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf6/",
+      "portrait": "res://assets/delivered/enemies/Wf6/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        50,
+        31,
+        923,
+        1417
+      ],
+      "card_region": [
+        143,
+        31,
+        737,
+        737
+      ],
+      "preview": "res://assets/delivered/enemies/Wf6/preview.png",
+      "card": "res://assets/delivered/enemies/Wf6/card.png",
+      "animations": "res://assets/delivered/enemies/Wf6/animations.json"
+    },
+    "Wf7": {
+      "id": "Wf7",
+      "code": "Fenrik_Eclipse_King",
+      "name": "芬里克·蚀月王",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/Wf7/",
+      "portrait": "res://assets/delivered/enemies/Wf7/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        86,
+        51,
+        902,
+        1415
+      ],
+      "card_region": [
+        169,
+        51,
+        736,
+        736
+      ],
+      "preview": "res://assets/delivered/enemies/Wf7/preview.png",
+      "card": "res://assets/delivered/enemies/Wf7/card.png",
+      "animations": "res://assets/delivered/enemies/Wf7/animations.json"
+    },
+    "P1": {
+      "id": "P1",
+      "code": "Wandering_Wraith",
+      "name": "游荡怨魂",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P1/",
+      "portrait": "res://assets/delivered/enemies/P1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        72,
+        80,
+        931,
+        1359
+      ],
+      "card_region": [
+        184,
+        80,
+        707,
+        707
+      ],
+      "preview": "res://assets/delivered/enemies/P1/preview.png",
+      "card": "res://assets/delivered/enemies/P1/card.png",
+      "animations": "res://assets/delivered/enemies/P1/animations.json"
+    },
+    "P2": {
+      "id": "P2",
+      "code": "Gravelamp_Soulguide",
+      "name": "墓灯引魂者",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P2/",
+      "portrait": "res://assets/delivered/enemies/P2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        56,
+        89,
+        928,
+        1325
+      ],
+      "card_region": [
+        176,
+        89,
+        689,
+        689
+      ],
+      "preview": "res://assets/delivered/enemies/P2/preview.png",
+      "card": "res://assets/delivered/enemies/P2/card.png",
+      "animations": "res://assets/delivered/enemies/P2/animations.json"
+    },
+    "P3": {
+      "id": "P3",
+      "code": "Armored_Tombguard",
+      "name": "铠墓守卫",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P3/",
+      "portrait": "res://assets/delivered/enemies/P3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        37,
+        31,
+        955,
+        1437
+      ],
+      "card_region": [
+        141,
+        31,
+        747,
+        747
+      ],
+      "preview": "res://assets/delivered/enemies/P3/preview.png",
+      "card": "res://assets/delivered/enemies/P3/card.png",
+      "animations": "res://assets/delivered/enemies/P3/animations.json"
+    },
+    "P4": {
+      "id": "P4",
+      "code": "Soulferry_Raven",
+      "name": "渡魂夜鸦",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P4/",
+      "portrait": "res://assets/delivered/enemies/P4/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        96,
+        63,
+        1344,
+        1412
+      ],
+      "card_region": [
+        96,
+        63,
+        1344,
+        1412
+      ],
+      "preview": "res://assets/delivered/enemies/P4/preview.png",
+      "card": "res://assets/delivered/enemies/P4/card.png",
+      "animations": "res://assets/delivered/enemies/P4/animations.json"
+    },
+    "P5": {
+      "id": "P5",
+      "code": "Silent_Lamplord",
+      "name": "缄默执灯官",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P5/",
+      "portrait": "res://assets/delivered/enemies/P5/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        70,
+        64,
+        906,
+        1401
+      ],
+      "card_region": [
+        158,
+        64,
+        729,
+        729
+      ],
+      "preview": "res://assets/delivered/enemies/P5/preview.png",
+      "card": "res://assets/delivered/enemies/P5/card.png",
+      "animations": "res://assets/delivered/enemies/P5/animations.json"
+    },
+    "P6": {
+      "id": "P6",
+      "code": "Brokenstone_Reaper",
+      "name": "断碑收割者",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P6/",
+      "portrait": "res://assets/delivered/enemies/P6/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        34,
+        58,
+        975,
+        1403
+      ],
+      "card_region": [
+        156,
+        58,
+        730,
+        730
+      ],
+      "preview": "res://assets/delivered/enemies/P6/preview.png",
+      "card": "res://assets/delivered/enemies/P6/card.png",
+      "animations": "res://assets/delivered/enemies/P6/animations.json"
+    },
+    "P7": {
+      "id": "P7",
+      "code": "Morvina_Cemetery_Queen",
+      "name": "莫尔维娜·墓园女王",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/P7/",
+      "portrait": "res://assets/delivered/enemies/P7/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        86,
+        52,
+        893,
+        1386
+      ],
+      "card_region": [
+        172,
+        52,
+        721,
+        721
+      ],
+      "preview": "res://assets/delivered/enemies/P7/preview.png",
+      "card": "res://assets/delivered/enemies/P7/card.png",
+      "animations": "res://assets/delivered/enemies/P7/animations.json"
+    },
+    "D1": {
+      "id": "D1",
+      "code": "Riftblade_Soldier",
+      "name": "魔界裂刃兵",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D1/",
+      "portrait": "res://assets/delivered/enemies/D1/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        81,
+        31,
+        873,
+        1444
+      ],
+      "card_region": [
+        142,
+        31,
+        751,
+        751
+      ],
+      "preview": "res://assets/delivered/enemies/D1/preview.png",
+      "card": "res://assets/delivered/enemies/D1/card.png",
+      "animations": "res://assets/delivered/enemies/D1/animations.json"
+    },
+    "D2": {
+      "id": "D2",
+      "code": "Ember_Chanter",
+      "name": "烬术咏者",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D2/",
+      "portrait": "res://assets/delivered/enemies/D2/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        66,
+        42,
+        891,
+        1438
+      ],
+      "card_region": [
+        138,
+        42,
+        748,
+        748
+      ],
+      "preview": "res://assets/delivered/enemies/D2/preview.png",
+      "card": "res://assets/delivered/enemies/D2/card.png",
+      "animations": "res://assets/delivered/enemies/D2/animations.json"
+    },
+    "D3": {
+      "id": "D3",
+      "code": "Obsidian_Sentinel",
+      "name": "黑曜禁卫",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D3/",
+      "portrait": "res://assets/delivered/enemies/D3/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        37,
+        51,
+        963,
+        1405
+      ],
+      "card_region": [
+        153,
+        51,
+        731,
+        731
+      ],
+      "preview": "res://assets/delivered/enemies/D3/preview.png",
+      "card": "res://assets/delivered/enemies/D3/card.png",
+      "animations": "res://assets/delivered/enemies/D3/animations.json"
+    },
+    "D4": {
+      "id": "D4",
+      "code": "Riftsky_Fiend",
+      "name": "裂空翼魔",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D4/",
+      "portrait": "res://assets/delivered/enemies/D4/portrait.png",
+      "portrait_size": [
+        1536,
+        1536
+      ],
+      "portrait_bounds": [
+        79,
+        64,
+        1424,
+        1403
+      ],
+      "card_region": [
+        426,
+        64,
+        730,
+        730
+      ],
+      "preview": "res://assets/delivered/enemies/D4/preview.png",
+      "card": "res://assets/delivered/enemies/D4/card.png",
+      "animations": "res://assets/delivered/enemies/D4/animations.json"
+    },
+    "D5": {
+      "id": "D5",
+      "code": "Calamityflame_Warlord",
+      "name": "灾火督军",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D5/",
+      "portrait": "res://assets/delivered/enemies/D5/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        44,
+        40,
+        964,
+        1407
+      ],
+      "card_region": [
+        160,
+        40,
+        732,
+        732
+      ],
+      "preview": "res://assets/delivered/enemies/D5/preview.png",
+      "card": "res://assets/delivered/enemies/D5/card.png",
+      "animations": "res://assets/delivered/enemies/D5/animations.json"
+    },
+    "D6": {
+      "id": "D6",
+      "code": "Voidrealm_Priest",
+      "name": "虚界祷师",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D6/",
+      "portrait": "res://assets/delivered/enemies/D6/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        84,
+        33,
+        903,
+        1430
+      ],
+      "card_region": [
+        164,
+        33,
+        744,
+        744
+      ],
+      "preview": "res://assets/delivered/enemies/D6/preview.png",
+      "card": "res://assets/delivered/enemies/D6/card.png",
+      "animations": "res://assets/delivered/enemies/D6/animations.json"
+    },
+    "D7": {
+      "id": "D7",
+      "code": "Vessalon_Duskroot_Demon_King",
+      "name": "维萨隆·黯根魔王",
+      "side": "enemy",
+      "base": "res://assets/delivered/enemies/D7/",
+      "portrait": "res://assets/delivered/enemies/D7/portrait.png",
+      "portrait_size": [
+        1024,
+        1536
+      ],
+      "portrait_bounds": [
+        23,
+        24,
+        977,
+        1423
+      ],
+      "card_region": [
+        142,
+        24,
+        740,
+        740
+      ],
+      "preview": "res://assets/delivered/enemies/D7/preview.png",
+      "card": "res://assets/delivered/enemies/D7/card.png",
+      "animations": "res://assets/delivered/enemies/D7/animations.json"
+    }
+  },
+  "counts": {
+    "characters_source_frame_pngs": 3744,
+    "characters_key_pose_pngs_not_imported": 216,
+    "characters_portraits": 18,
+    "character_shadows": 18,
+    "characters_sheets": 108,
+    "characters_referenced_frames": 3744,
+    "characters_unreferenced_frames": 0,
+    "enemies_source_frame_pngs": 5600,
+    "enemies_key_pose_pngs_not_imported": 420,
+    "enemies_portraits": 35,
+    "enemies_sheets": 175,
+    "enemies_referenced_frames": 5600,
+    "enemies_unreferenced_frames": 0
+  }
+}

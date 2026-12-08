@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创29岁女性翼人战士瑟芙·长空誓，181cm成熟运动身形，暖褐肤色、金灰眼、深棕下颌短发、左侧细辫暗金环。两条人形手臂，背部一对白褐羽翼，骨白主羽深褐羽端、右翼一根短伤羽，收成后侧V形。深绿轻胸甲、灰米内衣、轻金护腕、分片短甲裙内穿长裤、平底绑带靴。双脚落地，右手后左手前斜持深绿实体长枪，银钢叶形枪头、青紫小枪穗，神情自律坚定。原创精细像素幻想全身立绘，平视三分之四、羽毛金属层次、少量羽尖紫青雷光，单人透明背景，枪翼脚完整。无悬浮、无多翼、无弓、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

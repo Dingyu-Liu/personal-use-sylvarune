@@ -1,0 +1,15 @@
+{
+  "phase": "art export complete; procedural demo quality",
+  "heroes": 18,
+  "enemies": 35,
+  "sheets": 283,
+  "frames": 9344,
+  "png_assets": 533,
+  "edge_touch_frames": 0,
+  "qa_errors": [],
+  "qa_warnings": [],
+  "interface": "art_source/v2/ART_V2_INTERFACE.md",
+  "sprite": "96x128, pivot 48,116",
+  "legacy_preserved": true,
+  "imagegen_used": false
+}

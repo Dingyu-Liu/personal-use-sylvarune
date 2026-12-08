@@ -1,0 +1,26 @@
+{
+  "id": "A3",
+  "name": "霜哨·北枝",
+  "visual_spec": {
+    "g": "m",
+    "age": 38,
+    "height": 184,
+    "body": "broad",
+    "race": "human",
+    "skin": "#C5B19A",
+    "hair": "#454C49",
+    "coat": "#27453E",
+    "trim": "#C3CCC8",
+    "glow": "#A9DEDF",
+    "weapon": "crossbow",
+    "hand": "R",
+    "hairdo": "short",
+    "eye": "#8BA9AC"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

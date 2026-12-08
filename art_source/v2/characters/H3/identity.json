@@ -1,0 +1,27 @@
+{
+  "id": "H3",
+  "name": "奥林·晨烛",
+  "visual_spec": {
+    "g": "m",
+    "age": 51,
+    "height": 188,
+    "body": "thin",
+    "race": "human",
+    "skin": "#C1AA8F",
+    "hair": "#A79B78",
+    "coat": "#263F36",
+    "trim": "#707872",
+    "glow": "#D9BF83",
+    "weapon": "candle",
+    "hand": "both",
+    "hairdo": "curl",
+    "beard": "stubble",
+    "eye": "#665D45"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

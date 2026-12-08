@@ -1,0 +1,102 @@
+[
+  {
+    "layout_id": "1-1",
+    "relative_render_path": "//../../../../assets/hd/levels/1-1/background.png"
+  },
+  {
+    "layout_id": "1-2",
+    "relative_render_path": "//../../../../assets/hd/levels/1-2/background.png"
+  },
+  {
+    "layout_id": "1-3",
+    "relative_render_path": "//../../../../assets/hd/levels/1-3/background.png"
+  },
+  {
+    "layout_id": "1-4",
+    "relative_render_path": "//../../../../assets/hd/levels/1-4/background.png"
+  },
+  {
+    "layout_id": "1-5",
+    "relative_render_path": "//../../../../assets/hd/levels/1-5/background.png"
+  },
+  {
+    "layout_id": "2-1",
+    "relative_render_path": "//../../../../assets/hd/levels/2-1/background.png"
+  },
+  {
+    "layout_id": "2-2",
+    "relative_render_path": "//../../../../assets/hd/levels/2-2/background.png"
+  },
+  {
+    "layout_id": "2-3",
+    "relative_render_path": "//../../../../assets/hd/levels/2-3/background.png"
+  },
+  {
+    "layout_id": "2-4",
+    "relative_render_path": "//../../../../assets/hd/levels/2-4/background.png"
+  },
+  {
+    "layout_id": "2-5",
+    "relative_render_path": "//../../../../assets/hd/levels/2-5/background.png"
+  },
+  {
+    "layout_id": "3-1",
+    "relative_render_path": "//../../../../assets/hd/levels/3-1/background.png"
+  },
+  {
+    "layout_id": "3-2",
+    "relative_render_path": "//../../../../assets/hd/levels/3-2/background.png"
+  },
+  {
+    "layout_id": "3-3",
+    "relative_render_path": "//../../../../assets/hd/levels/3-3/background.png"
+  },
+  {
+    "layout_id": "3-4",
+    "relative_render_path": "//../../../../assets/hd/levels/3-4/background.png"
+  },
+  {
+    "layout_id": "3-5",
+    "relative_render_path": "//../../../../assets/hd/levels/3-5/background.png"
+  },
+  {
+    "layout_id": "4-1",
+    "relative_render_path": "//../../../../assets/hd/levels/4-1/background.png"
+  },
+  {
+    "layout_id": "4-2",
+    "relative_render_path": "//../../../../assets/hd/levels/4-2/background.png"
+  },
+  {
+    "layout_id": "4-3",
+    "relative_render_path": "//../../../../assets/hd/levels/4-3/background.png"
+  },
+  {
+    "layout_id": "4-4",
+    "relative_render_path": "//../../../../assets/hd/levels/4-4/background.png"
+  },
+  {
+    "layout_id": "4-5",
+    "relative_render_path": "//../../../../assets/hd/levels/4-5/background.png"
+  },
+  {
+    "layout_id": "5-1",
+    "relative_render_path": "//../../../../assets/hd/levels/5-1/background.png"
+  },
+  {
+    "layout_id": "5-2",
+    "relative_render_path": "//../../../../assets/hd/levels/5-2/background.png"
+  },
+  {
+    "layout_id": "5-3",
+    "relative_render_path": "//../../../../assets/hd/levels/5-3/background.png"
+  },
+  {
+    "layout_id": "5-4",
+    "relative_render_path": "//../../../../assets/hd/levels/5-4/background.png"
+  },
+  {
+    "layout_id": "5-5",
+    "relative_render_path": "//../../../../assets/hd/levels/5-5/background.png"
+  }
+]

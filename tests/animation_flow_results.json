@@ -1,0 +1,15 @@
+{
+	"checks": 17,
+	"combat_events": {
+		"attack": 74,
+		"death": 14,
+		"deploy": 7,
+		"enemy_attack": 35,
+		"hurt": 112,
+		"skill": 19,
+		"warning": 1,
+		"wave": 4
+	},
+	"failures": [],
+	"method": "Actual simulation and Godot GUI frames; 100 DP presentation fixture, not a balance test"
+}

@@ -1,0 +1,268 @@
+{
+  "version": "1.4.0-test.1",
+  "version_code": 1004000,
+  "source_png_sha256": "5a43698dab2116fbce4d7b4b6bb33ea2e89df38f5ccd1ada0567e988be02e640",
+  "main_source_byte_identical_user_png": true,
+  "apk_sha256": "2b8a7860d4f0101d25bbd7eb54024bee725673cccc845d03769a8ebb93f19780",
+  "icon_png_variants_checked": 18,
+  "items": [
+    {
+      "path": "res/mipmap-hdpi-v4/icon.png",
+      "size": [
+        72,
+        72
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.32414750198255354,
+        0.4224821570182395,
+        0.35884218873909596
+      ],
+      "alpha_mean_error_0_to_255": 0.08487654320987655,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/icon_background.png",
+      "size": [
+        162,
+        162
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap-hdpi-v4/icon_foreground.png",
+      "size": [
+        162,
+        162
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        1.3341384863123993,
+        2.0698470209339774,
+        1.7175925925925926
+      ],
+      "alpha_mean_error_0_to_255": 0.02709190672153635,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon.png",
+      "size": [
+        48,
+        48
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.327708703374778,
+        0.4515985790408526,
+        0.3494671403197158
+      ],
+      "alpha_mean_error_0_to_255": 0.14583333333333334,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon_background.png",
+      "size": [
+        108,
+        108
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap-mdpi-v4/icon_foreground.png",
+      "size": [
+        108,
+        108
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        1.4428757602085143,
+        1.3553431798436142,
+        0.6568201563857515
+      ],
+      "alpha_mean_error_0_to_255": 0.03789437585733882,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon.png",
+      "size": [
+        96,
+        96
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.2934198746642793,
+        0.36257833482542523,
+        0.33359444941808414
+      ],
+      "alpha_mean_error_0_to_255": 0.059027777777777776,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon_background.png",
+      "size": [
+        216,
+        216
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap-xhdpi-v4/icon_foreground.png",
+      "size": [
+        216,
+        216
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.5646489661924783,
+        0.6522490353049588,
+        0.5742671197373725
+      ],
+      "alpha_mean_error_0_to_255": 0.02689900548696845,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon.png",
+      "size": [
+        144,
+        144
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.26426216405235287,
+        0.307473274053352,
+        0.2815965630932161
+      ],
+      "alpha_mean_error_0_to_255": 0.04224537037037037,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon_background.png",
+      "size": [
+        324,
+        324
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap-xxhdpi-v4/icon_foreground.png",
+      "size": [
+        324,
+        324
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.5222462879361186,
+        0.5904595391560763,
+        0.48957490670911513
+      ],
+      "alpha_mean_error_0_to_255": 0.009335467154397195,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon.png",
+      "size": [
+        192,
+        192
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.25405086080792166,
+        0.29267469337234164,
+        0.274051986047035
+      ],
+      "alpha_mean_error_0_to_255": 0.033393012152777776,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon_background.png",
+      "size": [
+        432,
+        432
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap-xxxhdpi-v4/icon_foreground.png",
+      "size": [
+        432,
+        432
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.12144006196377502,
+        0.17384115824594853,
+        0.1501280981887512
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap/icon.png",
+      "size": [
+        192,
+        192
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.25405086080792166,
+        0.29267469337234164,
+        0.274051986047035
+      ],
+      "alpha_mean_error_0_to_255": 0.033393012152777776,
+      "pixels_identical": false
+    },
+    {
+      "path": "res/mipmap/icon_background.png",
+      "size": [
+        432,
+        432
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": true
+    },
+    {
+      "path": "res/mipmap/icon_foreground.png",
+      "size": [
+        432,
+        432
+      ],
+      "visible_rgb_mean_error_0_to_255": [
+        0.12144006196377502,
+        0.17384115824594853,
+        0.1501280981887512
+      ],
+      "alpha_mean_error_0_to_255": 0.0,
+      "pixels_identical": false
+    }
+  ],
+  "adaptive_icon_xml": "N: android=http://schemas.android.com/apk/res/android\n  E: adaptive-icon (line=5)\n    E: background (line=6)\n      A: android:drawable(0x01010199)=@0x7f0a0001\n    E: foreground (line=7)\n      A: android:drawable(0x01010199)=@0x7f0a0002\n",
+  "active_monochrome_reference": false,
+  "comparison_method": "Actual APK images versus supplied source or adaptive layer resized with Pillow Lanczos. RGB mean error uses a visibility mask; alpha error covers all pixels. RGB stays below 3/255 (1.2 percent), alpha below 1/255; this permits resampling and transparent-edge repair differences between Godot and Pillow. Fully transparent RGB is excluded.",
+  "previews": "Circle and rounded square masks visually inspected; face remains visible.",
+  "physical_android_launcher_tested": false,
+  "passed": true
+}

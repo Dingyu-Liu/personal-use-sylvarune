@@ -1,0 +1,444 @@
+{
+  "id": "D3",
+  "code": "Cairn",
+  "name": "格罗·山魂",
+  "side": "ally",
+  "cell": [
+    96,
+    128
+  ],
+  "pivot": [
+    48,
+    116
+  ],
+  "directions": [
+    "south",
+    "west",
+    "east",
+    "north"
+  ],
+  "directionOrder": [
+    "south",
+    "west",
+    "east",
+    "north"
+  ],
+  "fps": {
+    "idle": 4,
+    "walk": 10,
+    "attack": 15.4,
+    "skill": 12,
+    "hurt": 20,
+    "death": 8.6
+  },
+  "duration": {
+    "idle": 1.5,
+    "walk": 0.8,
+    "attack": 0.65,
+    "skill": 1.0,
+    "hurt": 0.2,
+    "death": 0.7
+  },
+  "states": {
+    "idle": {
+      "state": "idle",
+      "frames": 6,
+      "frameCount": 24,
+      "path": "03_角色动画/D3/idle_sheet.png",
+      "file": "idle_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/idle",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/idle/south/01.png",
+        "02_角色战斗小人/D3/帧/idle/south/02.png",
+        "02_角色战斗小人/D3/帧/idle/south/03.png",
+        "02_角色战斗小人/D3/帧/idle/south/04.png",
+        "02_角色战斗小人/D3/帧/idle/south/05.png",
+        "02_角色战斗小人/D3/帧/idle/south/06.png",
+        "02_角色战斗小人/D3/帧/idle/west/01.png",
+        "02_角色战斗小人/D3/帧/idle/west/02.png",
+        "02_角色战斗小人/D3/帧/idle/west/03.png",
+        "02_角色战斗小人/D3/帧/idle/west/04.png",
+        "02_角色战斗小人/D3/帧/idle/west/05.png",
+        "02_角色战斗小人/D3/帧/idle/west/06.png",
+        "02_角色战斗小人/D3/帧/idle/east/01.png",
+        "02_角色战斗小人/D3/帧/idle/east/02.png",
+        "02_角色战斗小人/D3/帧/idle/east/03.png",
+        "02_角色战斗小人/D3/帧/idle/east/04.png",
+        "02_角色战斗小人/D3/帧/idle/east/05.png",
+        "02_角色战斗小人/D3/帧/idle/east/06.png",
+        "02_角色战斗小人/D3/帧/idle/north/01.png",
+        "02_角色战斗小人/D3/帧/idle/north/02.png",
+        "02_角色战斗小人/D3/帧/idle/north/03.png",
+        "02_角色战斗小人/D3/帧/idle/north/04.png",
+        "02_角色战斗小人/D3/帧/idle/north/05.png",
+        "02_角色战斗小人/D3/帧/idle/north/06.png"
+      ]
+    },
+    "walk": {
+      "state": "walk",
+      "frames": 8,
+      "frameCount": 32,
+      "path": "03_角色动画/D3/walk_sheet.png",
+      "file": "walk_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 8,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/walk",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/walk/south/01.png",
+        "02_角色战斗小人/D3/帧/walk/south/02.png",
+        "02_角色战斗小人/D3/帧/walk/south/03.png",
+        "02_角色战斗小人/D3/帧/walk/south/04.png",
+        "02_角色战斗小人/D3/帧/walk/south/05.png",
+        "02_角色战斗小人/D3/帧/walk/south/06.png",
+        "02_角色战斗小人/D3/帧/walk/south/07.png",
+        "02_角色战斗小人/D3/帧/walk/south/08.png",
+        "02_角色战斗小人/D3/帧/walk/west/01.png",
+        "02_角色战斗小人/D3/帧/walk/west/02.png",
+        "02_角色战斗小人/D3/帧/walk/west/03.png",
+        "02_角色战斗小人/D3/帧/walk/west/04.png",
+        "02_角色战斗小人/D3/帧/walk/west/05.png",
+        "02_角色战斗小人/D3/帧/walk/west/06.png",
+        "02_角色战斗小人/D3/帧/walk/west/07.png",
+        "02_角色战斗小人/D3/帧/walk/west/08.png",
+        "02_角色战斗小人/D3/帧/walk/east/01.png",
+        "02_角色战斗小人/D3/帧/walk/east/02.png",
+        "02_角色战斗小人/D3/帧/walk/east/03.png",
+        "02_角色战斗小人/D3/帧/walk/east/04.png",
+        "02_角色战斗小人/D3/帧/walk/east/05.png",
+        "02_角色战斗小人/D3/帧/walk/east/06.png",
+        "02_角色战斗小人/D3/帧/walk/east/07.png",
+        "02_角色战斗小人/D3/帧/walk/east/08.png",
+        "02_角色战斗小人/D3/帧/walk/north/01.png",
+        "02_角色战斗小人/D3/帧/walk/north/02.png",
+        "02_角色战斗小人/D3/帧/walk/north/03.png",
+        "02_角色战斗小人/D3/帧/walk/north/04.png",
+        "02_角色战斗小人/D3/帧/walk/north/05.png",
+        "02_角色战斗小人/D3/帧/walk/north/06.png",
+        "02_角色战斗小人/D3/帧/walk/north/07.png",
+        "02_角色战斗小人/D3/帧/walk/north/08.png"
+      ]
+    },
+    "attack": {
+      "state": "attack",
+      "frames": 16,
+      "frameCount": 64,
+      "path": "03_角色动画/D3/attack_sheet.png",
+      "file": "attack_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 16,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/attack",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/attack/south/01.png",
+        "02_角色战斗小人/D3/帧/attack/south/02.png",
+        "02_角色战斗小人/D3/帧/attack/south/03.png",
+        "02_角色战斗小人/D3/帧/attack/south/04.png",
+        "02_角色战斗小人/D3/帧/attack/south/05.png",
+        "02_角色战斗小人/D3/帧/attack/south/06.png",
+        "02_角色战斗小人/D3/帧/attack/south/07.png",
+        "02_角色战斗小人/D3/帧/attack/south/08.png",
+        "02_角色战斗小人/D3/帧/attack/south/09.png",
+        "02_角色战斗小人/D3/帧/attack/south/10.png",
+        "02_角色战斗小人/D3/帧/attack/south/11.png",
+        "02_角色战斗小人/D3/帧/attack/south/12.png",
+        "02_角色战斗小人/D3/帧/attack/south/13.png",
+        "02_角色战斗小人/D3/帧/attack/south/14.png",
+        "02_角色战斗小人/D3/帧/attack/south/15.png",
+        "02_角色战斗小人/D3/帧/attack/south/16.png",
+        "02_角色战斗小人/D3/帧/attack/west/01.png",
+        "02_角色战斗小人/D3/帧/attack/west/02.png",
+        "02_角色战斗小人/D3/帧/attack/west/03.png",
+        "02_角色战斗小人/D3/帧/attack/west/04.png",
+        "02_角色战斗小人/D3/帧/attack/west/05.png",
+        "02_角色战斗小人/D3/帧/attack/west/06.png",
+        "02_角色战斗小人/D3/帧/attack/west/07.png",
+        "02_角色战斗小人/D3/帧/attack/west/08.png",
+        "02_角色战斗小人/D3/帧/attack/west/09.png",
+        "02_角色战斗小人/D3/帧/attack/west/10.png",
+        "02_角色战斗小人/D3/帧/attack/west/11.png",
+        "02_角色战斗小人/D3/帧/attack/west/12.png",
+        "02_角色战斗小人/D3/帧/attack/west/13.png",
+        "02_角色战斗小人/D3/帧/attack/west/14.png",
+        "02_角色战斗小人/D3/帧/attack/west/15.png",
+        "02_角色战斗小人/D3/帧/attack/west/16.png",
+        "02_角色战斗小人/D3/帧/attack/east/01.png",
+        "02_角色战斗小人/D3/帧/attack/east/02.png",
+        "02_角色战斗小人/D3/帧/attack/east/03.png",
+        "02_角色战斗小人/D3/帧/attack/east/04.png",
+        "02_角色战斗小人/D3/帧/attack/east/05.png",
+        "02_角色战斗小人/D3/帧/attack/east/06.png",
+        "02_角色战斗小人/D3/帧/attack/east/07.png",
+        "02_角色战斗小人/D3/帧/attack/east/08.png",
+        "02_角色战斗小人/D3/帧/attack/east/09.png",
+        "02_角色战斗小人/D3/帧/attack/east/10.png",
+        "02_角色战斗小人/D3/帧/attack/east/11.png",
+        "02_角色战斗小人/D3/帧/attack/east/12.png",
+        "02_角色战斗小人/D3/帧/attack/east/13.png",
+        "02_角色战斗小人/D3/帧/attack/east/14.png",
+        "02_角色战斗小人/D3/帧/attack/east/15.png",
+        "02_角色战斗小人/D3/帧/attack/east/16.png",
+        "02_角色战斗小人/D3/帧/attack/north/01.png",
+        "02_角色战斗小人/D3/帧/attack/north/02.png",
+        "02_角色战斗小人/D3/帧/attack/north/03.png",
+        "02_角色战斗小人/D3/帧/attack/north/04.png",
+        "02_角色战斗小人/D3/帧/attack/north/05.png",
+        "02_角色战斗小人/D3/帧/attack/north/06.png",
+        "02_角色战斗小人/D3/帧/attack/north/07.png",
+        "02_角色战斗小人/D3/帧/attack/north/08.png",
+        "02_角色战斗小人/D3/帧/attack/north/09.png",
+        "02_角色战斗小人/D3/帧/attack/north/10.png",
+        "02_角色战斗小人/D3/帧/attack/north/11.png",
+        "02_角色战斗小人/D3/帧/attack/north/12.png",
+        "02_角色战斗小人/D3/帧/attack/north/13.png",
+        "02_角色战斗小人/D3/帧/attack/north/14.png",
+        "02_角色战斗小人/D3/帧/attack/north/15.png",
+        "02_角色战斗小人/D3/帧/attack/north/16.png"
+      ]
+    },
+    "skill": {
+      "state": "skill",
+      "frames": 12,
+      "frameCount": 48,
+      "path": "03_角色动画/D3/skill_sheet.png",
+      "file": "skill_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 12,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/skill",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/skill/south/01.png",
+        "02_角色战斗小人/D3/帧/skill/south/02.png",
+        "02_角色战斗小人/D3/帧/skill/south/03.png",
+        "02_角色战斗小人/D3/帧/skill/south/04.png",
+        "02_角色战斗小人/D3/帧/skill/south/05.png",
+        "02_角色战斗小人/D3/帧/skill/south/06.png",
+        "02_角色战斗小人/D3/帧/skill/south/07.png",
+        "02_角色战斗小人/D3/帧/skill/south/08.png",
+        "02_角色战斗小人/D3/帧/skill/south/09.png",
+        "02_角色战斗小人/D3/帧/skill/south/10.png",
+        "02_角色战斗小人/D3/帧/skill/south/11.png",
+        "02_角色战斗小人/D3/帧/skill/south/12.png",
+        "02_角色战斗小人/D3/帧/skill/west/01.png",
+        "02_角色战斗小人/D3/帧/skill/west/02.png",
+        "02_角色战斗小人/D3/帧/skill/west/03.png",
+        "02_角色战斗小人/D3/帧/skill/west/04.png",
+        "02_角色战斗小人/D3/帧/skill/west/05.png",
+        "02_角色战斗小人/D3/帧/skill/west/06.png",
+        "02_角色战斗小人/D3/帧/skill/west/07.png",
+        "02_角色战斗小人/D3/帧/skill/west/08.png",
+        "02_角色战斗小人/D3/帧/skill/west/09.png",
+        "02_角色战斗小人/D3/帧/skill/west/10.png",
+        "02_角色战斗小人/D3/帧/skill/west/11.png",
+        "02_角色战斗小人/D3/帧/skill/west/12.png",
+        "02_角色战斗小人/D3/帧/skill/east/01.png",
+        "02_角色战斗小人/D3/帧/skill/east/02.png",
+        "02_角色战斗小人/D3/帧/skill/east/03.png",
+        "02_角色战斗小人/D3/帧/skill/east/04.png",
+        "02_角色战斗小人/D3/帧/skill/east/05.png",
+        "02_角色战斗小人/D3/帧/skill/east/06.png",
+        "02_角色战斗小人/D3/帧/skill/east/07.png",
+        "02_角色战斗小人/D3/帧/skill/east/08.png",
+        "02_角色战斗小人/D3/帧/skill/east/09.png",
+        "02_角色战斗小人/D3/帧/skill/east/10.png",
+        "02_角色战斗小人/D3/帧/skill/east/11.png",
+        "02_角色战斗小人/D3/帧/skill/east/12.png",
+        "02_角色战斗小人/D3/帧/skill/north/01.png",
+        "02_角色战斗小人/D3/帧/skill/north/02.png",
+        "02_角色战斗小人/D3/帧/skill/north/03.png",
+        "02_角色战斗小人/D3/帧/skill/north/04.png",
+        "02_角色战斗小人/D3/帧/skill/north/05.png",
+        "02_角色战斗小人/D3/帧/skill/north/06.png",
+        "02_角色战斗小人/D3/帧/skill/north/07.png",
+        "02_角色战斗小人/D3/帧/skill/north/08.png",
+        "02_角色战斗小人/D3/帧/skill/north/09.png",
+        "02_角色战斗小人/D3/帧/skill/north/10.png",
+        "02_角色战斗小人/D3/帧/skill/north/11.png",
+        "02_角色战斗小人/D3/帧/skill/north/12.png"
+      ]
+    },
+    "hurt": {
+      "state": "hurt",
+      "frames": 4,
+      "frameCount": 16,
+      "path": "03_角色动画/D3/hurt_sheet.png",
+      "file": "hurt_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 4,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/hurt",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/hurt/south/01.png",
+        "02_角色战斗小人/D3/帧/hurt/south/02.png",
+        "02_角色战斗小人/D3/帧/hurt/south/03.png",
+        "02_角色战斗小人/D3/帧/hurt/south/04.png",
+        "02_角色战斗小人/D3/帧/hurt/west/01.png",
+        "02_角色战斗小人/D3/帧/hurt/west/02.png",
+        "02_角色战斗小人/D3/帧/hurt/west/03.png",
+        "02_角色战斗小人/D3/帧/hurt/west/04.png",
+        "02_角色战斗小人/D3/帧/hurt/east/01.png",
+        "02_角色战斗小人/D3/帧/hurt/east/02.png",
+        "02_角色战斗小人/D3/帧/hurt/east/03.png",
+        "02_角色战斗小人/D3/帧/hurt/east/04.png",
+        "02_角色战斗小人/D3/帧/hurt/north/01.png",
+        "02_角色战斗小人/D3/帧/hurt/north/02.png",
+        "02_角色战斗小人/D3/帧/hurt/north/03.png",
+        "02_角色战斗小人/D3/帧/hurt/north/04.png"
+      ]
+    },
+    "death": {
+      "state": "death",
+      "frames": 6,
+      "frameCount": 24,
+      "path": "03_角色动画/D3/death_sheet.png",
+      "file": "death_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "directionOrder": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ],
+      "frames_dir": "02_角色战斗小人/D3/帧/death",
+      "frameFiles": [
+        "02_角色战斗小人/D3/帧/death/south/01.png",
+        "02_角色战斗小人/D3/帧/death/south/02.png",
+        "02_角色战斗小人/D3/帧/death/south/03.png",
+        "02_角色战斗小人/D3/帧/death/south/04.png",
+        "02_角色战斗小人/D3/帧/death/south/05.png",
+        "02_角色战斗小人/D3/帧/death/south/06.png",
+        "02_角色战斗小人/D3/帧/death/west/01.png",
+        "02_角色战斗小人/D3/帧/death/west/02.png",
+        "02_角色战斗小人/D3/帧/death/west/03.png",
+        "02_角色战斗小人/D3/帧/death/west/04.png",
+        "02_角色战斗小人/D3/帧/death/west/05.png",
+        "02_角色战斗小人/D3/帧/death/west/06.png",
+        "02_角色战斗小人/D3/帧/death/east/01.png",
+        "02_角色战斗小人/D3/帧/death/east/02.png",
+        "02_角色战斗小人/D3/帧/death/east/03.png",
+        "02_角色战斗小人/D3/帧/death/east/04.png",
+        "02_角色战斗小人/D3/帧/death/east/05.png",
+        "02_角色战斗小人/D3/帧/death/east/06.png",
+        "02_角色战斗小人/D3/帧/death/north/01.png",
+        "02_角色战斗小人/D3/帧/death/north/02.png",
+        "02_角色战斗小人/D3/帧/death/north/03.png",
+        "02_角色战斗小人/D3/帧/death/north/04.png",
+        "02_角色战斗小人/D3/帧/death/north/05.png",
+        "02_角色战斗小人/D3/帧/death/north/06.png"
+      ]
+    }
+  }
+}

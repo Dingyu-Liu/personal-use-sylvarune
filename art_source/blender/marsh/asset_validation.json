@@ -1,0 +1,501 @@
+{
+  "map": "marsh",
+  "render_dimensions": [
+    960,
+    550
+  ],
+  "channels": 4,
+  "camera_max_error_px": 0.0001537799835205078,
+  "route_and_high_centers_checked": 48,
+  "occluded_centers": [],
+  "visibility_checks": [
+    {
+      "kind": "route",
+      "tile": [
+        0,
+        2
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09714126586914062,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        0,
+        9
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09168243408203125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        1,
+        2
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09348678588867188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        1,
+        9
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09751129150390625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        2,
+        2
+      ],
+      "first_object": "Timber_route__wood2",
+      "hit_z": 0.0972442626953125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        2,
+        9
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09931564331054688,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        2
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09844589233398438,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        3
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09284591674804688,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        4
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09167861938476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        5
+      ],
+      "first_object": "Bog_tile__water_deep",
+      "hit_z": 0.0265045166015625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        6
+      ],
+      "first_object": "Timber_route__wood2",
+      "hit_z": 0.10205459594726562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        7
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.1009521484375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        9
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09981918334960938,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        7
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09168243408203125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        9
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.09637069702148438,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        3
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.0916900634765625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        4
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.10230255126953125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        5
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.09850311279296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        6
+      ],
+      "first_object": "Bog_tile__water_deep",
+      "hit_z": 0.026500701904296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        7
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09167861938476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        8
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09586715698242188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        9
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09283065795898438,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        6,
+        3
+      ],
+      "first_object": "Timber_route__wood2",
+      "hit_z": 0.09447097778320312,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        6,
+        7
+      ],
+      "first_object": "Bog_tile__water_deep",
+      "hit_z": 0.026500701904296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        7,
+        3
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.09658050537109375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        7,
+        7
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.092803955078125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        3
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09543609619140625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        5
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.10038375854492188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        6
+      ],
+      "first_object": "Bog_tile__water_deep",
+      "hit_z": 0.026500701904296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        7
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09412384033203125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        9,
+        3
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.0977325439453125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        9,
+        5
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09453582763671875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        10,
+        3
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09167861938476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        10,
+        4
+      ],
+      "first_object": "Bog_tile__water_deep",
+      "hit_z": 0.026500701904296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        10,
+        5
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09167861938476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        11,
+        5
+      ],
+      "first_object": "Timber_route__wood1",
+      "hit_z": 0.09883880615234375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        12,
+        5
+      ],
+      "first_object": "Timber_route__wood0",
+      "hit_z": 0.09410858154296875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        13,
+        5
+      ],
+      "first_object": "Woodgrain__wood0",
+      "hit_z": 0.09167861938476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        14,
+        5
+      ],
+      "first_object": "Timber_route__wood2",
+      "hit_z": 0.10166168212890625,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        2,
+        3
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499130249023438,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        4,
+        4
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        4,
+        6
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        6,
+        2
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.2449951171875,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        7,
+        6
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.2449951171875,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        9,
+        4
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        11,
+        4
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        12,
+        6
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        13,
+        4
+      ],
+      "first_object": "Platform_top__wood1",
+      "hit_z": 0.24499893188476562,
+      "visible": true
+    }
+  ],
+  "glb_header": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 3670188,
+    "actual_bytes": 3670188
+  },
+  "glb_imported_mesh_objects": 65,
+  "passed": true
+}

@@ -1,0 +1,11 @@
+当前交付：SylvaRune TD 1.4.0-test.1（versionCode 1004000）
+APK：delivery/android/SylvaRune-TD-1.4.0-Android.apk
+同包名、同签名，可覆盖安装 1.3.1 并保留存档，不要先卸载。
+应用图标再次替换为用户最新指定的图片，安卓自适应图标保留安全留边。
+新增角色总览、剧情总览和战斗中的本关剧情，18位角色、五章和25关正文全部支持中英文、离线阅读；无需解锁即可预览。
+保留35种怪物的新美术、横屏适配、完整战场和可关闭简报。
+签名、16 KB ZIP 对齐、ZIP CRC、ABI、版本及与旧版签名一致性通过。
+本版未进行实体安卓手机验收。
+大小：210572489 bytes
+SHA256：2b8a7860d4f0101d25bbd7eb54024bee725673cccc845d03769a8ebb93f19780
+详情：docs/ANDROID_TEST.md、docs/PATCH_1_4_0.md、delivery/android/build-report.json

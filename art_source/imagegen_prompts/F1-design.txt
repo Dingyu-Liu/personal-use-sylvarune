@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创森林火法师绯榛·余烬灯，23岁成年女性人类，164cm匀称身形，暖浅肤色、栗棕眼睛、浅雀斑、栗红肩长卷发，右侧两枚短铜发夹。浅麻内衫、苔绿及膝下厚法袍、深绿短肩衣、棕皮腰带、长裤短靴，右腰隔热手套。左手持深木灯杖，铜色L形挂架悬六角铜框琥珀玻璃提灯，灯内小符火；右掌托一簇小火，表情热心而谨慎，站稳略前倾照路。原创精细像素幻想全身立绘，平视三分之四、清楚织物木铜玻璃材质，冷柔主光和克制暖灯光；单人透明背景、完整全身和灯杖。不要幼童比例、魔女帽、火海、文字、UI、水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

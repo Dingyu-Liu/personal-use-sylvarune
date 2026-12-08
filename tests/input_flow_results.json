@@ -1,0 +1,5 @@
+{
+	"checks": 57,
+	"failures": [],
+	"method": "Godot GUI rendering with InputEvent objects passed to the actual input handler; no hardware mouse claim"
+}

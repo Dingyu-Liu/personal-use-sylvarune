@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创28岁男性狼人战士芬牙·林行，190cm敏捷瘦健，灰褐毛与浅米胸毛，短狼口鼻、青灰眼睛、立耳、黑鼻、左眼下两道浅抓痕，一条深尾尖狼尾。暗绿轻猎装、灰麻内衫、短绿斗篷在左胸用青色风结固定，右肩整洁米灰绷带、开指护手、棕色尾口长裤和趾形软护足。双手各持一把实体灰钢弯刀，右长左短，右刀斜垂左刀护身，微屈膝，警觉而带自信笑。原创精细像素幻想全身立绘，平视三分之四，毛皮布钢细致，短青风弧、冷柔光；单人透明背景、双刀尾脚完整。无人脸兽耳替代、无血污、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

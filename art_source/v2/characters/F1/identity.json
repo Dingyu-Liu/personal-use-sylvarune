@@ -1,0 +1,26 @@
+{
+  "id": "F1",
+  "name": "绯榛·余烬灯",
+  "visual_spec": {
+    "g": "f",
+    "age": 23,
+    "height": 164,
+    "body": "round",
+    "race": "human",
+    "skin": "#E0B58F",
+    "hair": "#8C4638",
+    "coat": "#536B45",
+    "trim": "#AE8050",
+    "glow": "#F0B967",
+    "weapon": "lantern",
+    "hand": "L",
+    "hairdo": "curl",
+    "eye": "#895D44"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

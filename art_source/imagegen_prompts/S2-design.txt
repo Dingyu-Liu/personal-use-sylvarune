@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创成年男性精灵辅助莫苔·符根，外貌约37岁、188cm细长，灰橄榄肤色、窄长脸、深褐眼、尖耳、墨绿层次短发，左颊三枝棕绿根须符印。浅麻高领内衣、深苔绿交叠长袍、炭褐无袖短背心、右肩短树皮护片、长裤平底靴。浅木半脸面具挂左肩外侧，绝不戴在脸上；右手托四枚叶片环绕木石圆心的四叶符盘，左手作清楚回应手势，平静有神。原创精细像素幻想全身立绘，平视三分之四、木布石材质细致、脚边少量淡绿根纹，单人透明背景，全脸双脚符盘完整。无树人、无触手、无额外头、无文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

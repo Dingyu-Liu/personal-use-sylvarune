@@ -1,0 +1,26 @@
+{
+  "id": "W1",
+  "name": "芬牙·林行",
+  "visual_spec": {
+    "g": "m",
+    "age": 28,
+    "height": 190,
+    "body": "lean",
+    "race": "wolf",
+    "skin": "#7D7565",
+    "hair": "#615E54",
+    "coat": "#345B42",
+    "trim": "#C2BEA8",
+    "glow": "#72B8A0",
+    "weapon": "dual",
+    "hand": "both",
+    "hairdo": "fur",
+    "eye": "#9ABCB3"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

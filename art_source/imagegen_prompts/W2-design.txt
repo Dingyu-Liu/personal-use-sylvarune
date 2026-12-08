@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创成年女性矮人战士焰斧·赤砧，140cm约5头身、宽肩厚臂强壮腰腿，暖古铜肤色、宽圆脸、金棕眼、浓眉，赤褐发分两条粗辫并用铁箍束尾，成熟约38岁。灰麻内衣、墨绿厚上衣、暗铁护胸肩甲，外罩有中央开衩与补缝的深褐锻工重皮围裙，长裤护膝厚靴。双手持1.45m长柄单宽刃符文斧，斧背短平衡锤，铜槽细纹、刃口一条暗橙火线；宽站、真诚爽朗笑容。原创精细像素幻想全身立绘，平视三分之四，皮铁布发清晰分层，单人透明背景、完整斧与双脚。不要幼童、巨胸露甲、双面巨斧、熔岩身体、文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

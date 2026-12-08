@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创68岁男性灰狼人盾卫格罗·山魂，232cm巨型宽肩长老，明显灰狼中长口鼻、黑鼻、琥珀眼、银灰颊胸毛、深灰短鬃，左狼耳旧缺口，双手短爪、一条浓灰尾、粗壮趾行足。深绿粗织内甲、暗铁包边玄武岩重甲、关节皮带、右肩小古树图腾、带尾口的短皮裙甲和贴趾护板。左臂持近身高的缺角石塔盾，盾顶右角缺口，右手扶盾背，稳重慈严闭口站立。原创精细像素幻想全身立绘，平视三分之四、石皮毛材质清楚、极少根光，单人透明背景，完整盾尾脚。不要人脸狼耳、熊脸、狼皮披风、尸骨、文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

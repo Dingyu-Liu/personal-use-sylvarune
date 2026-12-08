@@ -1,0 +1,26 @@
+{
+  "id": "F2",
+  "name": "伊澜·雨织",
+  "visual_spec": {
+    "g": "f",
+    "age": 30,
+    "height": 176,
+    "body": "tall",
+    "race": "elf",
+    "skin": "#BAA38F",
+    "hair": "#B1C9D2",
+    "coat": "#244C46",
+    "trim": "#779C9E",
+    "glow": "#B7E5E2",
+    "weapon": "rainstaff",
+    "hand": "R",
+    "hairdo": "braidR",
+    "eye": "#779DAA"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

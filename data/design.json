@@ -1,0 +1,4959 @@
+{
+  "design_revision": "tower_defense_2026_12_02",
+  "title": "SylvaRune: Forest Defense",
+  "package_name": "com.sylvarune.puzzles",
+  "fixed_step_seconds": 0.05,
+  "roster": [
+    {
+      "id": "A1",
+      "name": "岚翎·逐风羽",
+      "role": "射手",
+      "race": "翼人",
+      "element": "风",
+      "hp": 1180,
+      "defense": 120,
+      "resistance": 10,
+      "attack": 330,
+      "attack_interval": 1.0,
+      "block": 0,
+      "deploy_cost": 11,
+      "redeploy_seconds": 45,
+      "range": "R3",
+      "damage_type": "物理",
+      "skill_cd": 24,
+      "initial_cd": 6,
+      "skill_duration": 10,
+      "appearance": "灰绿短发、栗色羽翼、单侧风镜、轻皮甲与折叠长弓；攻击时翼缘有青绿风纹，飞行外貌不改变其高台部署属性。",
+      "story": "旧风哨塔的年轻信使，失去巡林队后仍坚持为各族传递求援；性格直率，口头禅是“路还没断”。定位为廉价对空与首发输出。",
+      "passive": "鹰眼：对空单位最终伤害×1.25；不改变默认索敌规则。",
+      "active": "风羽齐射：10秒内ATK×1.20、攻速+30，攻击可同时选2个不同目标，各造成100%当前ATK物理伤害；同屏只有1个目标时不额外打第二箭。范围不变，可对空。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "A2",
+      "name": "烬弦·赤栎",
+      "role": "射手",
+      "race": "精灵",
+      "element": "火",
+      "hp": 1260,
+      "defense": 145,
+      "resistance": 10,
+      "attack": 500,
+      "attack_interval": 1.8,
+      "block": 0,
+      "deploy_cost": 17,
+      "redeploy_seconds": 55,
+      "range": "R4",
+      "damage_type": "物理",
+      "skill_cd": 32,
+      "initial_cd": 12,
+      "skill_duration": 12,
+      "appearance": "深铜长辫、焦边红叶披肩、木质复合弓，箭壶内是琥珀火种；细长轮廓与初始射手清楚区分。",
+      "story": "守护古树种子的灰烬守林者，克制而固执，认为火也能让森林再生。定位长距离单体破盾与灼烧。",
+      "passive": "炭纹箭：普攻施加灼烧，每秒50法术伤害、持续4秒；本角色只刷新自身灼烧。",
+      "active": "日灼贯心：12秒内ATK×1.45，每箭无视目标35%DEF（仅此箭），灼烧改为每秒90、4秒；范围R4不变，仍为单目标并可对空。",
+      "unlock": "通关1-3"
+    },
+    {
+      "id": "A3",
+      "name": "霜哨·北枝",
+      "role": "射手",
+      "race": "人类",
+      "element": "冰",
+      "hp": 1380,
+      "defense": 170,
+      "resistance": 15,
+      "attack": 610,
+      "attack_interval": 2.2,
+      "block": 0,
+      "deploy_cost": 21,
+      "redeploy_seconds": 60,
+      "range": "R4",
+      "damage_type": "物理",
+      "skill_cd": 38,
+      "initial_cd": 14,
+      "skill_duration": 0,
+      "appearance": "白灰短披风、深绿护目镜、银蓝长弩，靴侧带雪松扣；蓄力前弩身亮起三格冰纹。",
+      "story": "北境关隘的工兵射手，习惯提前标记危险目标。定位高护甲目标软化与可视化远程爆发。",
+      "passive": "测距：目标位于R4最远一列时，本角色对其最终伤害×1.20。",
+      "active": "寒星钉射：锁定当前默认优先目标，0.6秒瞄准后发射3枚弹，各220%ATK物理伤害、无视40%DEF；命中施加冻结2秒及DEF−20%持续8秒。仅同一目标受3枚，目标死亡后剩余弹按原索敌重新选；冻结按Boss抗控缩短。",
+      "unlock": "通关3-2"
+    },
+    {
+      "id": "F1",
+      "name": "绯榛·余烬灯",
+      "role": "法师",
+      "race": "人类",
+      "element": "火",
+      "hp": 1050,
+      "defense": 95,
+      "resistance": 20,
+      "attack": 440,
+      "attack_interval": 1.8,
+      "block": 0,
+      "deploy_cost": 18,
+      "redeploy_seconds": 55,
+      "range": "R3",
+      "damage_type": "法术",
+      "skill_cd": 30,
+      "initial_cd": 10,
+      "skill_duration": 12,
+      "appearance": "栗红卷发、苔绿色法袍、铜框提灯法杖，施法是小范围金橙符火，不用满屏火海遮住单位。",
+      "story": "森林边镇的灯塔学徒，借来的古老灯焰最终成为联盟信号。热心但会谨慎保护树根。定位基础法术与成群敌人处理。",
+      "passive": "余火：普攻造成目标周围半径0.65格的100%ATK法术溅射，所有命中目标同额；可对空，空地伤害分别只作用于主目标同层。",
+      "active": "灯火回廊：12秒内ATK×1.35、溅射半径变1.10格；每次命中附灼烧每秒60持续3秒，范围R3不变。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "F2",
+      "name": "伊澜·雨织",
+      "role": "法师",
+      "race": "精灵",
+      "element": "冰/雨",
+      "hp": 1160,
+      "defense": 110,
+      "resistance": 25,
+      "attack": 380,
+      "attack_interval": 1.5,
+      "block": 0,
+      "deploy_cost": 19,
+      "redeploy_seconds": 55,
+      "range": "R3",
+      "damage_type": "法术",
+      "skill_cd": 34,
+      "initial_cd": 12,
+      "skill_duration": 10,
+      "appearance": "长银蓝辫、雨叶肩甲、透明晶杖，脚边只保留细雨圈；施法用冰蓝几何晶片。",
+      "story": "沼泽结界的雨祭司，在被魔瘴腐蚀前护送流民离开。温柔但不轻信预言。定位群体减速和短冻结。",
+      "passive": "润寒：普攻施加移动速度−20%持续2秒，同名减速取最大值。",
+      "active": "雨镜结界：10秒内每2秒在范围内默认优先目标处引发半径1.2格的140%ATK法术脉冲，地空均受伤并减速40%持续2秒；每个目标本次技能首次命中额外冻结1.5秒；普攻照常。",
+      "unlock": "通关2-2"
+    },
+    {
+      "id": "F3",
+      "name": "赫兹·雷枝",
+      "role": "法师",
+      "race": "矮人",
+      "element": "雷",
+      "hp": 1300,
+      "defense": 150,
+      "resistance": 20,
+      "attack": 460,
+      "attack_interval": 1.9,
+      "block": 0,
+      "deploy_cost": 23,
+      "redeploy_seconds": 60,
+      "range": "R3",
+      "damage_type": "法术",
+      "skill_cd": 40,
+      "initial_cd": 16,
+      "skill_duration": 12,
+      "appearance": "黑胡须系铜环、蓝灰护目镜、树枝与铜线构成的雷杖，肩背小型蓄电符匣。",
+      "story": "拒绝把森林当燃料的符文匠，用落雷为流民城供能。说话短促，定位多目标雷链爆发。",
+      "passive": "导流：普攻最多弹跳3个不同敌人，跳距1.5格，伤害倍率100%/70%/50%ATK法术；可跨空地层，不能回跳已命中的目标。",
+      "active": "暴风电网：12秒内ATK×1.25、弹跳上限5，倍率100/85/70/55/40%；每第3次普攻的主目标额外眩晕1秒；仅主目标计数，范围不变。",
+      "unlock": "通关4-2"
+    },
+    {
+      "id": "D1",
+      "name": "柏盾·铜根",
+      "role": "盾卫",
+      "race": "矮人",
+      "element": "岩/木",
+      "hp": 3300,
+      "defense": 640,
+      "resistance": 10,
+      "attack": 220,
+      "attack_interval": 1.6,
+      "block": 3,
+      "deploy_cost": 16,
+      "redeploy_seconds": 65,
+      "range": "M1",
+      "damage_type": "物理",
+      "skill_cd": 32,
+      "initial_cd": 8,
+      "skill_duration": 14,
+      "appearance": "宽肩矮身、苔铜塔盾、古树根纹重甲、暖棕胡须，盾面能清楚读到技能保护符文。",
+      "story": "曾是哥布林矿道的押运护卫，揭发采掘魔晶后加入联盟。固执可靠，定位初始承伤和多阻挡。",
+      "passive": "扎根：连续站立6秒后DEF+12%；撤退、位移后重新计时，受控不重置。",
+      "active": "根壁誓约：14秒内DEF×1.70、RES+15、阻挡+1；自身每秒恢复最大HP的1%，不恢复护盾；仍可普攻。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "D2",
+      "name": "洛桑·青誓",
+      "role": "盾卫",
+      "race": "人类",
+      "element": "圣/自然",
+      "hp": 2850,
+      "defense": 520,
+      "resistance": 25,
+      "attack": 260,
+      "attack_interval": 1.7,
+      "block": 3,
+      "deploy_cost": 20,
+      "redeploy_seconds": 65,
+      "range": "M1",
+      "damage_type": "物理",
+      "skill_cd": 36,
+      "initial_cd": 12,
+      "skill_duration": 12,
+      "appearance": "银白发束、深绿白边板甲、圆角符文盾与短锤；护盾视觉偏淡金而非纯白爆光。",
+      "story": "墓园守誓者，曾目送战友变成怨灵，决定为活人和亡者都留出归途。定位法术承伤与临时团队盾。",
+      "passive": "坚誓：自身获得的所有治疗×1.15，不能使治疗变成护盾。",
+      "active": "守林圣幕：12秒内RES+25；启动时自身与曼哈顿距离≤2的友军获得各自最大HP20%的护盾，持续12秒；护盾数值在施加时快照，同来源只刷新不累加。",
+      "unlock": "通关2-4，或在已通关2-1后累计承受30000点有效伤害"
+    },
+    {
+      "id": "D3",
+      "name": "格罗·山魂",
+      "role": "盾卫",
+      "race": "兽人（狼人）",
+      "element": "岩",
+      "hp": 4200,
+      "defense": 760,
+      "resistance": 0,
+      "attack": 300,
+      "attack_interval": 1.9,
+      "block": 4,
+      "deploy_cost": 25,
+      "redeploy_seconds": 75,
+      "range": "M1",
+      "damage_type": "物理",
+      "skill_cd": 42,
+      "initial_cd": 18,
+      "skill_duration": 16,
+      "appearance": "巨型灰狼族、玄武岩重甲、缺口石塔盾、肩部古树图腾；体型大但仅占一个部署格。",
+      "story": "被诅咒森狼的同族长老，拒绝把狂化者视作天生恶徒。沉默，定位高重量敌人的可靠路障。",
+      "passive": "山岳：阻挡重量承载上限4；受到物理伤害×0.90，移动速度无意义，不可被友方推拉。",
+      "active": "不移峰：16秒内最大HP与当前HP各增加原基础HP35%，DEF×1.40、阻挡+1，免疫敌方强制撤退；技能结束最大HP恢复并将当前HP钳制到新上限，不额外扣去增加量。",
+      "unlock": "通关3-4"
+    },
+    {
+      "id": "W1",
+      "name": "芬牙·林行",
+      "role": "战士",
+      "race": "兽人（狼人）",
+      "element": "风",
+      "hp": 2200,
+      "defense": 330,
+      "resistance": 10,
+      "attack": 460,
+      "attack_interval": 1.15,
+      "block": 2,
+      "deploy_cost": 13,
+      "redeploy_seconds": 45,
+      "range": "M1",
+      "damage_type": "物理",
+      "skill_cd": 26,
+      "initial_cd": 6,
+      "skill_duration": 10,
+      "appearance": "灰褐狼耳、短绿斗篷、双弯刀，肩部包扎与青色风结；攻击动作敏捷但刀弧不遮格。",
+      "story": "森狼游猎队的幸存侦察兵，与Lumi最先发现魔瘴来源。外热内谨慎，定位初期清线与自续航。",
+      "passive": "追猎：每击败一个敌人恢复自身最大HP6%，每秒最多触发一次。",
+      "active": "疾林双刃：10秒内ATK×1.35、攻速+30，每次普攻同时打击自身阻挡的最多2个敌人；未阻挡时仅打默认范围内1个地面目标。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "W2",
+      "name": "焰斧·赤砧",
+      "role": "战士",
+      "race": "矮人",
+      "element": "火",
+      "hp": 2750,
+      "defense": 420,
+      "resistance": 5,
+      "attack": 650,
+      "attack_interval": 1.8,
+      "block": 2,
+      "deploy_cost": 22,
+      "redeploy_seconds": 60,
+      "range": "M1",
+      "damage_type": "物理",
+      "skill_cd": 36,
+      "initial_cd": 12,
+      "skill_duration": 12,
+      "appearance": "赤褐双辫、重皮围裙与铁甲、宽刃符文斧；刀口火线明显，普通状态不常燃整个人。",
+      "story": "失去工坊后仍替各族修装备的匠战士。粗犷而慷慨，定位近战群攻和护甲打击。",
+      "passive": "裂甲：普攻使目标DEF−10%持续5秒，同来源刷新，属于破甲大类且不与其他同类相加。",
+      "active": "赤砧回旋：12秒内范围改为以自身为中心曼哈顿距离≤1的地面格；每次攻击最多3个敌人、各140%ATK物理伤害，并附每秒75法术灼烧4秒；不能对空。",
+      "unlock": "通关1-5"
+    },
+    {
+      "id": "W3",
+      "name": "瑟芙·长空誓",
+      "role": "战士",
+      "race": "兽人（翼人）",
+      "element": "风/雷",
+      "hp": 1900,
+      "defense": 290,
+      "resistance": 20,
+      "attack": 520,
+      "attack_interval": 1.25,
+      "block": 1,
+      "deploy_cost": 18,
+      "redeploy_seconds": 35,
+      "range": "M2",
+      "damage_type": "物理",
+      "skill_cd": 30,
+      "initial_cd": 10,
+      "skill_duration": 10,
+      "appearance": "白褐羽翼、深绿长枪、轻金护腕，羽尖有紫青雷纹；落地作战、翅膀不占相邻格。",
+      "story": "被折断航路的空骑见习者，选择守护地面同伴。自律，定位快速重部署与应急对空。",
+      "passive": "疾援：部署后前5秒ATK×1.20；不提供无敌，重部署按统一费用规则。",
+      "active": "贯空风枪：10秒内范围改R3、可对空，ATK×1.30且攻击可穿透主目标后同一直线最多2个敌人，各70%当前ATK；主目标100%，未同线不触发穿透。",
+      "unlock": "通关3-5"
+    },
+    {
+      "id": "H1",
+      "name": "艾露·叶脉",
+      "role": "医疗",
+      "race": "精灵",
+      "element": "自然",
+      "hp": 1450,
+      "defense": 140,
+      "resistance": 20,
+      "attack": 330,
+      "attack_interval": 2.0,
+      "block": 0,
+      "deploy_cost": 14,
+      "redeploy_seconds": 55,
+      "range": "H3",
+      "damage_type": "治疗",
+      "skill_cd": 30,
+      "initial_cd": 8,
+      "skill_duration": 12,
+      "appearance": "栗金长发、苔白医袍、叶脉水晶杖、腰侧草药包；治疗用清晰细绿丝与叶片脉冲。",
+      "story": "古树医者的最后一位学生，相信救治也包括被诅咒的敌人。温和坚定，定位初始单体治疗。",
+      "passive": "复苏叶：治疗目标生命低于40%时本次治疗×1.20，基于命中时HP判定。",
+      "active": "林泉续生：12秒内ATK×1.35，每次治疗额外给同一目标每秒40HP、持续3秒的再生；同来源不叠层只刷新。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "H2",
+      "name": "芙铃·狐药师",
+      "role": "医疗",
+      "race": "兽人（狐人）",
+      "element": "水/自然",
+      "hp": 1320,
+      "defense": 120,
+      "resistance": 25,
+      "attack": 245,
+      "attack_interval": 2.3,
+      "block": 0,
+      "deploy_cost": 19,
+      "redeploy_seconds": 55,
+      "range": "H3",
+      "damage_type": "治疗",
+      "skill_cd": 34,
+      "initial_cd": 12,
+      "skill_duration": 10,
+      "appearance": "琥珀狐耳、棕绿雨披、铃铛草药箱、双尾披饰；不画过度性感服饰，剪影以背包和狐耳区分。",
+      "story": "流亡药师，曾被怀疑传播沼毒，后以解药重获信任。爱开玩笑，定位多目标治疗与异常清除。",
+      "passive": "药雾：每次普攻治疗范围内HP比例最低的最多3名不同友军，各100%ATK，不能重复奶同一人。",
+      "active": "澄雨药域：立即清除范围内友军灼烧、中毒、减速、致盲和封声；10秒内攻速+35，被其治疗者获得同类负面持续时间×0.5的抗性3秒，不能清除Boss不可净化地图标记。",
+      "unlock": "通关2-5"
+    },
+    {
+      "id": "H3",
+      "name": "奥林·晨烛",
+      "role": "医疗",
+      "race": "人类",
+      "element": "光",
+      "hp": 1680,
+      "defense": 180,
+      "resistance": 30,
+      "attack": 395,
+      "attack_interval": 2.2,
+      "block": 0,
+      "deploy_cost": 22,
+      "redeploy_seconds": 65,
+      "range": "H3",
+      "damage_type": "治疗",
+      "skill_cd": 44,
+      "initial_cd": 16,
+      "skill_duration": 10,
+      "appearance": "灰金卷发、深绿长袍覆旧胸甲、双手持枝形烛灯杖，光线为低饱和暖金。",
+      "story": "墓场最后的守夜人，帮助亡者解除魔王契约。寡言，定位高压保命与抑制治疗削减。",
+      "passive": "不灭灯：本人治疗效果受到的削减减半；例如−40%治疗只对其治疗量减20%。",
+      "active": "晨曦护持：启动时范围内友军各恢复200%ATK；10秒内其承受最终伤害×0.80，且本角色正常治疗可同时治疗2名；对同目标不重复首轮治疗。",
+      "unlock": "通关4-4，或通关4-1后累计净化40次负面状态"
+    },
+    {
+      "id": "S1",
+      "name": "绮萝·风语",
+      "role": "辅助",
+      "race": "兽人（狐人）",
+      "element": "风",
+      "hp": 1250,
+      "defense": 110,
+      "resistance": 20,
+      "attack": 220,
+      "attack_interval": 1.4,
+      "block": 0,
+      "deploy_cost": 10,
+      "redeploy_seconds": 45,
+      "range": "R3",
+      "damage_type": "法术",
+      "skill_cd": 30,
+      "initial_cd": 6,
+      "skill_duration": 10,
+      "appearance": "深青狐耳、浅绿流苏短袍、细木风铃杖，发尾系雨色珠；演奏姿势构成职业辨识。",
+      "story": "行旅说书人，把分裂种族的故事编成共同战歌。敏锐开朗，定位廉价减速与费用支援。",
+      "passive": "顺风标：普攻造成法伤并减速25%持续1秒；减速按同类最大值。",
+      "active": "回风赞歌：立即获得6部署点；10秒内自身及曼哈顿距离≤2友军攻速+20，不同绮萝来源不叠加；费用获得为本技能一次性事件，重部署重置初始CD。",
+      "unlock": "初始角色"
+    },
+    {
+      "id": "S2",
+      "name": "莫苔·符根",
+      "role": "辅助",
+      "race": "精灵",
+      "element": "木/土",
+      "hp": 1500,
+      "defense": 180,
+      "resistance": 30,
+      "attack": 275,
+      "attack_interval": 1.7,
+      "block": 0,
+      "deploy_cost": 17,
+      "redeploy_seconds": 55,
+      "range": "R3",
+      "damage_type": "法术",
+      "skill_cd": 36,
+      "initial_cd": 12,
+      "skill_duration": 10,
+      "appearance": "墨绿短发、面颊根须纹、木质面具挂肩、四叶符盘；施法地纹沿格边亮起，不挡路径。",
+      "story": "失去语言的树语者，用符文与Lumi交谈。沉静，定位易伤与停顿控制。",
+      "passive": "根印：普攻施加易伤+12%持续3秒；增加目标所受物理与法术伤害，不增加真实伤害。",
+      "active": "缠根封径：10秒内每2秒对范围内默认优先的最多3个地面敌人造成120%ATK法伤、定身1.5秒、易伤+20%持续2秒；不能对空定身，普攻继续且可对空。",
+      "unlock": "通关3-4，或通关3-1后累计使敌人减速总计300敌人秒"
+    },
+    {
+      "id": "S3",
+      "name": "维娅·星律",
+      "role": "辅助",
+      "race": "人类",
+      "element": "星/自然",
+      "hp": 1420,
+      "defense": 160,
+      "resistance": 25,
+      "attack": 300,
+      "attack_interval": 1.8,
+      "block": 0,
+      "deploy_cost": 24,
+      "redeploy_seconds": 65,
+      "range": "C2",
+      "damage_type": "法术",
+      "skill_cd": 48,
+      "initial_cd": 18,
+      "skill_duration": 12,
+      "appearance": "蓝绿短斗篷、星砂罗盘、半月发饰与细符杖，符纹是原创几何，不用既有游戏法阵。",
+      "story": "曾为魔界测绘的学者，带着悔意指出魔王王座的破绽。理性而勇敢，定位终章团队增益。",
+      "passive": "星轨：自身周围曼哈顿≤2的友军技能冷却速度+10%，同类冷却加速取最高，不作用自身。",
+      "active": "共鸣星环：12秒内自身周围曼哈顿≤2友军ATK+20%、RES+10、技能冷却速度+35%（取代10%）；自身仍普通攻击。作用范围固定C2，离开范围立即移除光环。",
+      "unlock": "通关5-3"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "G1",
+      "name": "洞穴短刀兵",
+      "faction": "哥布林",
+      "tier": "普通",
+      "hp": 1100,
+      "defense": 90,
+      "resistance": 0,
+      "attack": 180,
+      "attack_interval": 1.5,
+      "speed_tiles_per_second": 0.72,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "无；仅被阻挡时近战。",
+      "passive": "无。",
+      "appearance": "苔黄皮、破皮甲、石短刀。"
+    },
+    {
+      "id": "G2",
+      "name": "投石猎手",
+      "faction": "哥布林",
+      "tier": "普通",
+      "hp": 850,
+      "defense": 60,
+      "resistance": 0,
+      "attack": 155,
+      "attack_interval": 2.2,
+      "speed_tiles_per_second": 0.65,
+      "range_tiles": 3.0,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "无；进入射程后停步攻击。",
+      "passive": "投石飞行0.35秒，可被伤害护盾吸收。",
+      "appearance": "皮帽、投石索、背篓。"
+    },
+    {
+      "id": "G3",
+      "name": "铁板重兵",
+      "faction": "哥布林",
+      "tier": "进阶",
+      "hp": 2300,
+      "defense": 430,
+      "resistance": 10,
+      "attack": 285,
+      "attack_interval": 1.8,
+      "speed_tiles_per_second": 0.48,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "盾击：CD12秒，首次6秒，对阻挡者造成140%ATK物伤并眩晕0.8秒。",
+      "passive": "坚甲：仅表中高DEF，无额外隐藏减伤。",
+      "appearance": "钉板盾、厚铁帽。"
+    },
+    {
+      "id": "G4",
+      "name": "风筝袭兵",
+      "faction": "哥布林",
+      "tier": "空中",
+      "hp": 1050,
+      "defense": 80,
+      "resistance": 5,
+      "attack": 140,
+      "attack_interval": 2.4,
+      "speed_tiles_per_second": 1.0,
+      "range_tiles": 2.8,
+      "damage_type": "物理",
+      "block_weight": 0,
+      "air": true,
+      "active": "无；飞行远程，停射遵守远程规则。",
+      "passive": "飞行，不可地面阻挡。",
+      "appearance": "树皮风筝、绿色帆翼。"
+    },
+    {
+      "id": "G5",
+      "name": "裂岩爆破手",
+      "faction": "哥布林",
+      "tier": "精英",
+      "hp": 4000,
+      "defense": 260,
+      "resistance": 15,
+      "attack": 360,
+      "attack_interval": 3.5,
+      "speed_tiles_per_second": 0.42,
+      "range_tiles": 3.5,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "炸药投掷：CD14、首次8秒，标记最近友军脚下半径1格，1.5秒后造成180%ATK物伤；友军可撤退躲开。",
+      "passive": "普通攻击无溅射；同一炸药只结算一次。",
+      "appearance": "粗铜炸药筒、火绳。"
+    },
+    {
+      "id": "G6",
+      "name": "矿道军旗长",
+      "faction": "哥布林",
+      "tier": "精英",
+      "hp": 5600,
+      "defense": 600,
+      "resistance": 20,
+      "attack": 420,
+      "attack_interval": 2.0,
+      "speed_tiles_per_second": 0.4,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "集结：CD18、首次9秒，半径2.5格非Boss敌人ATK+20%、移速+15%持续8秒。",
+      "passive": "军旗：半径2.5格非BossDEF+15%，多个军旗取最高，不作用自身。",
+      "appearance": "大军旗、完整甲片、锯齿长刃。"
+    },
+    {
+      "id": "G7",
+      "name": "格鲁姆·掘王",
+      "faction": "哥布林",
+      "tier": "Boss",
+      "hp": 26000,
+      "defense": 650,
+      "resistance": 25,
+      "attack": 650,
+      "attack_interval": 2.4,
+      "speed_tiles_per_second": 0.28,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 3,
+      "air": false,
+      "active": "①震矿：CD18/首次10秒，1.8秒预警，对自身半径2所有友军造成160%ATK物伤并眩晕1秒。②召矿卫：CD26/首次16秒，在自身路径进度处召2个G1和1个G2，整场最多3次。",
+      "passive": "HP≤50%进入狂怒一次：ATK+25%、攻速+20；不回血。抗控系数0.25。",
+      "appearance": "巨大矿镐、魔晶肩甲、矿王面盔。"
+    },
+    {
+      "id": "L1",
+      "name": "苔泥史莱姆",
+      "faction": "史莱姆",
+      "tier": "普通",
+      "hp": 1250,
+      "defense": 50,
+      "resistance": 20,
+      "attack": 165,
+      "attack_interval": 1.7,
+      "speed_tiles_per_second": 0.6,
+      "range_tiles": 0,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "无；近战。",
+      "passive": "水体：不受本地图沼泽减速影响，其他减速有效。",
+      "appearance": "绿透明泥团、清楚的核心。"
+    },
+    {
+      "id": "L2",
+      "name": "酸液喷吐者",
+      "faction": "史莱姆",
+      "tier": "普通",
+      "hp": 1050,
+      "defense": 70,
+      "resistance": 25,
+      "attack": 200,
+      "attack_interval": 2.5,
+      "speed_tiles_per_second": 0.52,
+      "range_tiles": 3.0,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "酸斑：CD12/首次7秒，下次攻击额外施中毒每秒35、持续5秒。",
+      "passive": "无额外减伤。",
+      "appearance": "长颈泥团、亮绿腺体。"
+    },
+    {
+      "id": "L3",
+      "name": "结晶厚壳体",
+      "faction": "史莱姆",
+      "tier": "进阶",
+      "hp": 2700,
+      "defense": 500,
+      "resistance": 35,
+      "attack": 290,
+      "attack_interval": 2.1,
+      "speed_tiles_per_second": 0.4,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "硬化：CD18/首次10秒，自身DEF+35%持续6秒。",
+      "passive": "无爆裂死亡伤害。",
+      "appearance": "蓝绿晶壳、重轮廓。"
+    },
+    {
+      "id": "L4",
+      "name": "浮泡游体",
+      "faction": "史莱姆",
+      "tier": "空中",
+      "hp": 1150,
+      "defense": 80,
+      "resistance": 25,
+      "attack": 160,
+      "attack_interval": 2.5,
+      "speed_tiles_per_second": 0.82,
+      "range_tiles": 2.8,
+      "damage_type": "法术",
+      "block_weight": 0,
+      "air": true,
+      "active": "无。",
+      "passive": "飞行，死亡不分裂。",
+      "appearance": "上浮泡囊、青色触须。"
+    },
+    {
+      "id": "L5",
+      "name": "腐潮聚合体",
+      "faction": "史莱姆",
+      "tier": "精英",
+      "hp": 5200,
+      "defense": 240,
+      "resistance": 40,
+      "attack": 330,
+      "attack_interval": 2.2,
+      "speed_tiles_per_second": 0.4,
+      "range_tiles": 0,
+      "damage_type": "法术",
+      "block_weight": 2,
+      "air": false,
+      "active": "腐潮：CD16/首次8秒，自身半径2友军中毒每秒55、5秒。",
+      "passive": "死亡分裂成2个L1；分裂只在死亡触发，漏入核心不触发；子体HP50%但其他属性照L1。",
+      "appearance": "多核深绿巨泥、毒泡。"
+    },
+    {
+      "id": "L6",
+      "name": "棱镜母体",
+      "faction": "史莱姆",
+      "tier": "精英",
+      "hp": 4600,
+      "defense": 300,
+      "resistance": 50,
+      "attack": 320,
+      "attack_interval": 2.8,
+      "speed_tiles_per_second": 0.35,
+      "range_tiles": 3.2,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "折光盾：CD20/首次10秒，给半径2内最多3个非Boss敌人各最大HP15%护盾，持续8秒，同来源不叠加。",
+      "passive": "不反射玩家伤害。",
+      "appearance": "多面晶核、紫青边缘。"
+    },
+    {
+      "id": "L7",
+      "name": "沼冠·千滴之母",
+      "faction": "史莱姆",
+      "tier": "Boss",
+      "hp": 33000,
+      "defense": 400,
+      "resistance": 40,
+      "attack": 610,
+      "attack_interval": 2.6,
+      "speed_tiles_per_second": 0.24,
+      "range_tiles": 0,
+      "damage_type": "法术",
+      "block_weight": 3,
+      "air": false,
+      "active": "①泥雨：CD20/首次10秒，选场上ATK最高2名友军脚下，各半径1格预警1.8秒后造成130%ATK法伤并攻速−25持续6秒。②吐泡：CD28/首次18秒，在空中路线起点召2个L4，最多3次。",
+      "passive": "HP≤50%一次性生成2个L3在自身路线进度；抗控0.25，不免疫法伤。",
+      "appearance": "王冠状藤根、大型透明多核水体。"
+    },
+    {
+      "id": "Wf1",
+      "name": "瘴牙森狼",
+      "faction": "森狼",
+      "tier": "普通",
+      "hp": 1150,
+      "defense": 120,
+      "resistance": 5,
+      "attack": 250,
+      "attack_interval": 1.1,
+      "speed_tiles_per_second": 1.05,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "无。",
+      "passive": "疾走：仅表内高移速，不额外隐匿。",
+      "appearance": "黑绿皮毛、淡红瘴眼。"
+    },
+    {
+      "id": "Wf2",
+      "name": "棘矛狼猎",
+      "faction": "森狼",
+      "tier": "普通",
+      "hp": 1350,
+      "defense": 150,
+      "resistance": 10,
+      "attack": 245,
+      "attack_interval": 2.1,
+      "speed_tiles_per_second": 0.68,
+      "range_tiles": 3.2,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "标猎：CD14/首次7秒，当前攻击目标所受物伤+15%持续5秒，属易伤类。",
+      "passive": "狼族为魔瘴控制敌对部落，不等同于所有狼人盟友。",
+      "appearance": "狼耳直立猎手、骨矛、树皮甲。"
+    },
+    {
+      "id": "Wf3",
+      "name": "铁鬃突击狼",
+      "faction": "森狼",
+      "tier": "进阶",
+      "hp": 3000,
+      "defense": 390,
+      "resistance": 10,
+      "attack": 390,
+      "attack_interval": 1.5,
+      "speed_tiles_per_second": 0.78,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "冲撞：首次被阻挡时触发一次，对阻挡者180%ATK物伤；已被阻挡后不重复。",
+      "passive": "不能冲过足够阻挡量的角色。",
+      "appearance": "铁叶鬃毛、重胸甲。"
+    },
+    {
+      "id": "Wf4",
+      "name": "夜翼鸮狼",
+      "faction": "森狼",
+      "tier": "空中",
+      "hp": 1400,
+      "defense": 150,
+      "resistance": 15,
+      "attack": 210,
+      "attack_interval": 2.4,
+      "speed_tiles_per_second": 0.9,
+      "range_tiles": 3.0,
+      "damage_type": "物理",
+      "block_weight": 0,
+      "air": true,
+      "active": "尖啸：CD16/首次9秒，当前目标攻速−15持续4秒。",
+      "passive": "飞行，非隐形；暗森林视野规则依地图。",
+      "appearance": "翼膜、狼首、鸮羽尾。"
+    },
+    {
+      "id": "Wf5",
+      "name": "影步猎首",
+      "faction": "森狼",
+      "tier": "精英",
+      "hp": 4600,
+      "defense": 280,
+      "resistance": 20,
+      "attack": 470,
+      "attack_interval": 1.6,
+      "speed_tiles_per_second": 0.7,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "跃影：CD18/首次10秒，若被阻挡，1.2秒预警后对阻挡者200%ATK物伤；不越过友军、不跳路径。",
+      "passive": "在暗雾内隐匿；被阻挡、照明或受伤后显形3秒。隐匿不免伤。",
+      "appearance": "单眼骨面、双短刃、黑绿狼毛。"
+    },
+    {
+      "id": "Wf6",
+      "name": "月嗥祭猎",
+      "faction": "森狼",
+      "tier": "精英",
+      "hp": 4400,
+      "defense": 220,
+      "resistance": 35,
+      "attack": 340,
+      "attack_interval": 2.5,
+      "speed_tiles_per_second": 0.42,
+      "range_tiles": 3.5,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "血月嚎：CD20/首次10秒，半径3非Boss敌人攻速+25、持续7秒。",
+      "passive": "狼群共鸣：自身半径2内至少2个其他森狼单位时RES+10；技能已施加状态在施法者死亡后按剩余时长结束。",
+      "appearance": "鹿角木冠、月纹法杖。"
+    },
+    {
+      "id": "Wf7",
+      "name": "芬里克·蚀月王",
+      "faction": "森狼",
+      "tier": "Boss",
+      "hp": 39000,
+      "defense": 550,
+      "resistance": 30,
+      "attack": 720,
+      "attack_interval": 1.8,
+      "speed_tiles_per_second": 0.45,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 3,
+      "air": false,
+      "active": "①月裂：CD18/首次10秒，前方沿当前道路2格预警1.3秒，造成170%ATK物伤。②猎夜：CD26/首次16秒，全图视野圈半径−1持续8秒，下限1；期间在起点召2个Wf1，最多3次。",
+      "passive": "HP≤40%一次性攻速+35、移速+20%；不穿透阻挡；抗控0.25，Boss自身始终可见。",
+      "appearance": "高大狼王、残月双刃、破碎树冠披甲。"
+    },
+    {
+      "id": "P1",
+      "name": "游荡怨魂",
+      "faction": "幽灵",
+      "tier": "普通",
+      "hp": 1400,
+      "defense": 60,
+      "resistance": 35,
+      "attack": 220,
+      "attack_interval": 1.8,
+      "speed_tiles_per_second": 0.65,
+      "range_tiles": 0,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "无。",
+      "passive": "实体化幽灵，可被阻挡，受到物伤×0.85。",
+      "appearance": "青白斗篷影、绿魂核。"
+    },
+    {
+      "id": "P2",
+      "name": "墓灯引魂者",
+      "faction": "幽灵",
+      "tier": "普通",
+      "hp": 1250,
+      "defense": 80,
+      "resistance": 40,
+      "attack": 250,
+      "attack_interval": 2.6,
+      "speed_tiles_per_second": 0.5,
+      "range_tiles": 3.2,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "暗灯：CD14/首次8秒，当前目标受治疗量−25%持续6秒。",
+      "passive": "可阻挡；不具备物理闪避。",
+      "appearance": "提灯、长袍、漂浮但标为地面单位。"
+    },
+    {
+      "id": "P3",
+      "name": "铠墓守卫",
+      "faction": "幽灵",
+      "tier": "进阶",
+      "hp": 3400,
+      "defense": 620,
+      "resistance": 30,
+      "attack": 370,
+      "attack_interval": 2.0,
+      "speed_tiles_per_second": 0.38,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "魂刃：CD16/首次8秒，下次攻击改为160%ATK法伤。",
+      "passive": "可被物理 / 法术攻击，不具有无敌阶段。",
+      "appearance": "空铠甲、墓石盾、绿火眼。"
+    },
+    {
+      "id": "P4",
+      "name": "渡魂夜鸦",
+      "faction": "幽灵",
+      "tier": "空中",
+      "hp": 1550,
+      "defense": 100,
+      "resistance": 40,
+      "attack": 220,
+      "attack_interval": 2.2,
+      "speed_tiles_per_second": 0.9,
+      "range_tiles": 3.0,
+      "damage_type": "法术",
+      "block_weight": 0,
+      "air": true,
+      "active": "无。",
+      "passive": "飞行，受到物伤×0.85。",
+      "appearance": "幽绿乌鸦与符纸尾羽。"
+    },
+    {
+      "id": "P5",
+      "name": "缄默执灯官",
+      "faction": "幽灵",
+      "tier": "精英",
+      "hp": 5200,
+      "defense": 300,
+      "resistance": 45,
+      "attack": 390,
+      "attack_interval": 2.4,
+      "speed_tiles_per_second": 0.4,
+      "range_tiles": 3.5,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "封声印：CD20/首次10秒，标记最近友军1.5秒后令其主动技能不可释放5秒，冷却继续；不取消已在持续的技能，可净化。",
+      "passive": "自身不能封锁全图，只有一个目标。",
+      "appearance": "面具、双灯、缄默符。"
+    },
+    {
+      "id": "P6",
+      "name": "断碑收割者",
+      "faction": "幽灵",
+      "tier": "精英",
+      "hp": 6600,
+      "defense": 700,
+      "resistance": 25,
+      "attack": 540,
+      "attack_interval": 2.1,
+      "speed_tiles_per_second": 0.35,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "灵割：CD18/首次9秒，自身半径1.2内最多2名友军受150%ATK物伤。",
+      "passive": "HP首次低于30%获得最大HP15%护盾8秒；不会复活。",
+      "appearance": "断碑巨镰、厚甲魂卫。"
+    },
+    {
+      "id": "P7",
+      "name": "莫尔维娜·墓园女王",
+      "faction": "幽灵",
+      "tier": "Boss",
+      "hp": 45000,
+      "defense": 500,
+      "resistance": 45,
+      "attack": 700,
+      "attack_interval": 2.5,
+      "speed_tiles_per_second": 0.24,
+      "range_tiles": 3.0,
+      "damage_type": "法术",
+      "block_weight": 3,
+      "air": false,
+      "active": "①追魂烛：CD20/首次11秒，部署时间最久的2名友军被标记，2秒后各受160%ATK法伤并受治疗−30%持续6秒。②归墓令：CD30/首次20秒，召2个P1和1个P2在自身路线进度，最多3次。",
+      "passive": "HP≤50%展开魂幕12秒，仅一次：受物理和法术伤害×0.65，仍可攻击与阻挡；抗控0.25。",
+      "appearance": "苔银冠、破损礼袍、浮空墓灯阵。"
+    },
+    {
+      "id": "D1",
+      "name": "魔界裂刃兵",
+      "faction": "魔族",
+      "tier": "普通",
+      "hp": 1900,
+      "defense": 240,
+      "resistance": 15,
+      "attack": 330,
+      "attack_interval": 1.5,
+      "speed_tiles_per_second": 0.7,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 1,
+      "air": false,
+      "active": "无。",
+      "passive": "不随时间无上限叠攻。",
+      "appearance": "黑铁轻甲、暗绿魔纹。"
+    },
+    {
+      "id": "D2",
+      "name": "烬术咏者",
+      "faction": "魔族",
+      "tier": "普通",
+      "hp": 1550,
+      "defense": 150,
+      "resistance": 35,
+      "attack": 310,
+      "attack_interval": 2.6,
+      "speed_tiles_per_second": 0.5,
+      "range_tiles": 3.3,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "余烬矢：CD15/首次8秒，当前目标受120%ATK法伤并灼烧每秒45持续4秒。",
+      "passive": "无。",
+      "appearance": "破边长袍、角形施法冠。"
+    },
+    {
+      "id": "D3",
+      "name": "黑曜禁卫",
+      "faction": "魔族",
+      "tier": "进阶",
+      "hp": 4500,
+      "defense": 850,
+      "resistance": 30,
+      "attack": 490,
+      "attack_interval": 2.0,
+      "speed_tiles_per_second": 0.38,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "壁垒：CD20/首次10秒，DEF+30%且RES+10持续6秒。",
+      "passive": "高甲但低速，普通攻击可被治疗链应对。",
+      "appearance": "黑曜重甲、大盾、双刃枪。"
+    },
+    {
+      "id": "D4",
+      "name": "裂空翼魔",
+      "faction": "魔族",
+      "tier": "空中",
+      "hp": 2100,
+      "defense": 250,
+      "resistance": 25,
+      "attack": 290,
+      "attack_interval": 2.1,
+      "speed_tiles_per_second": 1.0,
+      "range_tiles": 3.2,
+      "damage_type": "法术",
+      "block_weight": 0,
+      "air": true,
+      "active": "俯雷：CD18/首次9秒，当前目标受140%ATK法伤，命中1秒后恢复前进。",
+      "passive": "飞行，不直接轰炸核心。",
+      "appearance": "黑绿膜翼、细角、雷矛。"
+    },
+    {
+      "id": "D5",
+      "name": "灾火督军",
+      "faction": "魔族",
+      "tier": "精英",
+      "hp": 7600,
+      "defense": 600,
+      "resistance": 35,
+      "attack": 580,
+      "attack_interval": 2.0,
+      "speed_tiles_per_second": 0.4,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 2,
+      "air": false,
+      "active": "裂焰：CD18/首次9秒，自身半径1.5预警1.5秒后造成130%ATK法伤并灼烧每秒60持续4秒。",
+      "passive": "半径2非Boss敌人ATK+15%，同类光环取最大。",
+      "appearance": "熔金裂纹重甲、符火大剑。"
+    },
+    {
+      "id": "D6",
+      "name": "虚界祷师",
+      "faction": "魔族",
+      "tier": "精英",
+      "hp": 6200,
+      "defense": 350,
+      "resistance": 50,
+      "attack": 430,
+      "attack_interval": 2.7,
+      "speed_tiles_per_second": 0.38,
+      "range_tiles": 3.8,
+      "damage_type": "法术",
+      "block_weight": 1,
+      "air": false,
+      "active": "虚壳：CD20/首次11秒，给自身路线进度最靠近核心的1个其他非Boss敌人25%最大HP护盾10秒。",
+      "passive": "半径2.5非Boss敌人RES+10，不作用自身，多个取最高。",
+      "appearance": "悬浮书页、深绿裂隙法袍。"
+    },
+    {
+      "id": "D7",
+      "name": "维萨隆·黯根魔王",
+      "faction": "魔族",
+      "tier": "Boss",
+      "hp": 72000,
+      "defense": 950,
+      "resistance": 50,
+      "attack": 950,
+      "attack_interval": 2.4,
+      "speed_tiles_per_second": 0.2,
+      "range_tiles": 0,
+      "damage_type": "物理",
+      "block_weight": 3,
+      "air": false,
+      "active": "①断誓斩：CD18/首次10秒，阻挡者及同格目标1.8秒预警后受180%ATK物伤，附受治疗−30%6秒。②黯雨：CD24/首次14秒，ATK最高的2名友军脚下半径1格2秒预警，受140%ATK法伤。③王令：CD30/首次20秒，在起点召2个D1，最多4次。",
+      "passive": "HP≤65%进入二阶段：ATK+15%、技能CD×0.90，生成2个D2于起点；HP≤30%三阶段：另加攻速+25、20%最大HP护盾持续15秒，只触发一次。技能共享最短4秒施法间隔，不能同时爆发。抗控0.20，最高基础HP/ATK/DEF/RES Boss但非无限免疫。",
+      "appearance": "鹿角状黑曜冠、根须披风、双手裂刃；三阶段符文由绿转金红。"
+    }
+  ],
+  "maps": [
+    {
+      "id": "cave",
+      "name": "哥布林洞穴",
+      "size": [
+        15,
+        11
+      ],
+      "core": [
+        14,
+        8
+      ],
+      "routes": {
+        "A": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            14,
+            8
+          ]
+        ],
+        "B": [
+          [
+            0,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            14,
+            8
+          ]
+        ]
+      },
+      "air": [
+        [
+          0,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "high": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "special": {
+        "veins": [
+          [
+            3,
+            3
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "lamps": []
+      },
+      "mechanic": "矿尘：每45秒预警3秒后，两处矿脉高台上的单位攻速−20持续8秒；其他格不受影响。"
+    },
+    {
+      "id": "marsh",
+      "name": "史莱姆沼泽",
+      "size": [
+        15,
+        11
+      ],
+      "core": [
+        14,
+        5
+      ],
+      "routes": {
+        "A": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ],
+        "B": [
+          [
+            0,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ]
+      },
+      "air": [
+        [
+          0,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "high": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          4
+        ]
+      ],
+      "special": {
+        "bog": [
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "lamps": []
+      },
+      "mechanic": "泥沼格：部署在标记格的友军攻速−20；非史莱姆地面敌人在此移速−15%；本图至少保留两处干燥阻挡点。"
+    },
+    {
+      "id": "forest",
+      "name": "黑暗森林",
+      "size": [
+        15,
+        11
+      ],
+      "core": [
+        14,
+        5
+      ],
+      "routes": {
+        "A": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ],
+        "B": [
+          [
+            0,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ]
+      },
+      "air": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "high": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          13,
+          4
+        ]
+      ],
+      "special": {
+        "lamps": [
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            12,
+            4
+          ]
+        ]
+      },
+      "mechanic": "暮雾：地图外观仍可见；敌人仅在核心半径3、部署角色半径2或已点亮灯柱半径3内可被选中。灯柱费用5DP，瞬时点亮至本关结束，可暂停时操作。"
+    },
+    {
+      "id": "grave",
+      "name": "幽灵墓场",
+      "size": [
+        15,
+        11
+      ],
+      "core": [
+        14,
+        8
+      ],
+      "routes": {
+        "A": [
+          [
+            0,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ]
+        ],
+        "B": [
+          [
+            0,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ]
+        ]
+      },
+      "air": [
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "high": [
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "special": {
+        "totems": [
+          [
+            5,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ]
+      },
+      "mechanic": "哀歌：墓碑装置存活时自身半径2内友军受到的治疗−20%；装置可花6DP关闭至本关结束，或仍以硬扛策略完成；不产生持续扣血。"
+    },
+    {
+      "id": "rift",
+      "name": "魔界·黯根王座",
+      "size": [
+        15,
+        11
+      ],
+      "core": [
+        14,
+        5
+      ],
+      "routes": {
+        "A": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ],
+        "B": [
+          [
+            0,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ]
+      },
+      "air": [
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "high": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          13,
+          4
+        ]
+      ],
+      "special": {
+        "fissures": [
+          [
+            4,
+            3
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      "mechanic": "裂隙脉冲：每35秒预警3秒后，标记格上的友军每秒受70法伤持续5秒；可在脉冲前花4DP封印一处本次脉冲，下一周期重新出现；法伤按RES减免。"
+    }
+  ],
+  "stages": [
+    {
+      "id": "1-1",
+      "chapter": 1,
+      "map_id": "cave",
+      "name": "洞口急报",
+      "core_hp": 12,
+      "initial_dp": 22,
+      "deploy_limit": 7,
+      "enemy_hp_multiplier": 1.0,
+      "enemy_atk_multiplier": 1.0,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 6,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 7,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 6,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 2,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 7,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 2,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 6,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 3,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 39
+    },
+    {
+      "id": "1-2",
+      "chapter": 1,
+      "map_id": "cave",
+      "name": "矿道岔影",
+      "core_hp": 12,
+      "initial_dp": 22,
+      "deploy_limit": 7,
+      "enemy_hp_multiplier": 1.03,
+      "enemy_atk_multiplier": 1.02,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 7,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 2,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 3,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 2,
+              "interval": 3.68,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 4,
+              "interval": 2.53,
+              "route": "A",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 50
+    },
+    {
+      "id": "1-3",
+      "chapter": 1,
+      "map_id": "cave",
+      "name": "铁甲与风筝",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 7,
+      "enemy_hp_multiplier": 1.06,
+      "enemy_atk_multiplier": 1.04,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 2,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 2,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 3,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G4",
+              "count": 2,
+              "interval": 3.68,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 3,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 4,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G4",
+              "count": 3,
+              "interval": 3.68,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 59
+    },
+    {
+      "id": "1-4",
+      "chapter": 1,
+      "map_id": "cave",
+      "name": "军旗深处",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 7,
+      "enemy_hp_multiplier": 1.08,
+      "enemy_atk_multiplier": 1.06,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 2,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "G2",
+              "count": 5,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G4",
+              "count": 3,
+              "interval": 3.68,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G5",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G6",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G5",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G6",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 42
+    },
+    {
+      "id": "1-5",
+      "chapter": 1,
+      "map_id": "cave",
+      "name": "掘王之座",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 7,
+      "enemy_hp_multiplier": 1.1,
+      "enemy_atk_multiplier": 1.08,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 4,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G4",
+              "count": 4,
+              "interval": 3.68,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 8,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G5",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.68,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G6",
+              "count": 1,
+              "interval": 8.05,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "G1",
+              "count": 6,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 4,
+              "interval": 2.53,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G7",
+              "count": 1,
+              "interval": 8.05,
+              "route": "A",
+              "spawn_delay": 18
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 45
+    },
+    {
+      "id": "2-1",
+      "chapter": 2,
+      "map_id": "marsh",
+      "name": "泥潭来客",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.0,
+      "enemy_atk_multiplier": 1.0,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 2,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 52
+    },
+    {
+      "id": "2-2",
+      "chapter": 2,
+      "map_id": "marsh",
+      "name": "酸雨围路",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.03,
+      "enemy_atk_multiplier": 1.02,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 2,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "L2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L4",
+              "count": 3,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 2,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 57
+    },
+    {
+      "id": "2-3",
+      "chapter": 2,
+      "map_id": "marsh",
+      "name": "结晶回流",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.06,
+      "enemy_atk_multiplier": 1.04,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "L3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L4",
+              "count": 3,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "L2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 63
+    },
+    {
+      "id": "2-4",
+      "chapter": 2,
+      "map_id": "marsh",
+      "name": "腐潮双卫",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.08,
+      "enemy_atk_multiplier": 1.06,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "L2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "L3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "L2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 45
+    },
+    {
+      "id": "2-5",
+      "chapter": 2,
+      "map_id": "marsh",
+      "name": "千滴沼冠",
+      "core_hp": 10,
+      "initial_dp": 24,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.1,
+      "enemy_atk_multiplier": 1.08,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "L3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "L2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "L1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L7",
+              "count": 1,
+              "interval": 7.0,
+              "route": "A",
+              "spawn_delay": 18
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 48
+    },
+    {
+      "id": "3-1",
+      "chapter": 3,
+      "map_id": "forest",
+      "name": "失落风哨",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.0,
+      "enemy_atk_multiplier": 1.0,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 9,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 62
+    },
+    {
+      "id": "3-2",
+      "chapter": 3,
+      "map_id": "forest",
+      "name": "双径狼影",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.03,
+      "enemy_atk_multiplier": 1.02,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 3,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "Wf2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 61
+    },
+    {
+      "id": "3-3",
+      "chapter": 3,
+      "map_id": "forest",
+      "name": "夜翼越林",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.06,
+      "enemy_atk_multiplier": 1.04,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "Wf3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "Wf2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 73
+    },
+    {
+      "id": "3-4",
+      "chapter": 3,
+      "map_id": "forest",
+      "name": "血月猎团",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.08,
+      "enemy_atk_multiplier": 1.06,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "Wf2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "Wf3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "Wf2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 53
+    },
+    {
+      "id": "3-5",
+      "chapter": 3,
+      "map_id": "forest",
+      "name": "蚀月之誓",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.1,
+      "enemy_atk_multiplier": 1.08,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "Wf3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "Wf3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "Wf1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf7",
+              "count": 1,
+              "interval": 7.0,
+              "route": "A",
+              "spawn_delay": 18
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 58
+    },
+    {
+      "id": "4-1",
+      "chapter": 4,
+      "map_id": "grave",
+      "name": "无名碑路",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.0,
+      "enemy_atk_multiplier": 1.0,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 3,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 69
+    },
+    {
+      "id": "4-2",
+      "chapter": 4,
+      "map_id": "grave",
+      "name": "灵灯两岸",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.03,
+      "enemy_atk_multiplier": 1.02,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "P3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "L2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "P2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 69
+    },
+    {
+      "id": "4-3",
+      "chapter": 4,
+      "map_id": "grave",
+      "name": "铠影回廊",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.06,
+      "enemy_atk_multiplier": 1.04,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "P2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 77
+    },
+    {
+      "id": "4-4",
+      "chapter": 4,
+      "map_id": "grave",
+      "name": "缄默收割",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.08,
+      "enemy_atk_multiplier": 1.06,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "P2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "P2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 54
+    },
+    {
+      "id": "4-5",
+      "chapter": 4,
+      "map_id": "grave",
+      "name": "墓园女王",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.1,
+      "enemy_atk_multiplier": 1.08,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "P3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "P1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P7",
+              "count": 1,
+              "interval": 7.0,
+              "route": "A",
+              "spawn_delay": 18
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 58
+    },
+    {
+      "id": "5-1",
+      "chapter": 5,
+      "map_id": "rift",
+      "name": "裂隙前线",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.0,
+      "enemy_atk_multiplier": 1.0,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 3,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 3,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "D2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 4,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "G3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 74
+    },
+    {
+      "id": "5-2",
+      "chapter": 5,
+      "map_id": "rift",
+      "name": "黑曜封锁",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.03,
+      "enemy_atk_multiplier": 1.02,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 4,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "Wf3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "D2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 75
+    },
+    {
+      "id": "5-3",
+      "chapter": 5,
+      "map_id": "rift",
+      "name": "雷雨王道",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.06,
+      "enemy_atk_multiplier": 1.04,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "P3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "D2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 6,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 78
+    },
+    {
+      "id": "5-4",
+      "chapter": 5,
+      "map_id": "rift",
+      "name": "灾火双使",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.08,
+      "enemy_atk_multiplier": 1.06,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D3",
+              "count": 4,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "D2",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 6,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "D2",
+              "count": 7,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 56
+    },
+    {
+      "id": "5-5",
+      "chapter": 5,
+      "map_id": "rift",
+      "name": "黯根终战",
+      "core_hp": 10,
+      "initial_dp": 26,
+      "deploy_limit": 8,
+      "enemy_hp_multiplier": 1.1,
+      "enemy_atk_multiplier": 1.08,
+      "waves": [
+        {
+          "index": 1,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 12,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 6,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "groups": [
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D4",
+              "count": 5,
+              "interval": 3.2,
+              "route": "AIR",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 10,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D5",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "groups": [
+            {
+              "enemy_id": "D3",
+              "count": 5,
+              "interval": 3.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D6",
+              "count": 1,
+              "interval": 7.0,
+              "route": "ALT",
+              "spawn_delay": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "groups": [
+            {
+              "enemy_id": "D1",
+              "count": 8,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D2",
+              "count": 5,
+              "interval": 2.2,
+              "route": "ALT",
+              "spawn_delay": 0
+            },
+            {
+              "enemy_id": "D7",
+              "count": 1,
+              "interval": 7.0,
+              "route": "A",
+              "spawn_delay": 18
+            }
+          ]
+        }
+      ],
+      "scheduled_enemy_count": 59
+    }
+  ],
+  "endless_buffs": [
+    {
+      "id": "B01",
+      "name": "树心丰盈",
+      "category": "属性",
+      "effect": "全员最大HP+8%，并按新增HP量补当前HP",
+      "max_stacks": null
+    },
+    {
+      "id": "B02",
+      "name": "符刃研磨",
+      "category": "属性",
+      "effect": "全员ATK+6%",
+      "max_stacks": null
+    },
+    {
+      "id": "B03",
+      "name": "苔甲加固",
+      "category": "属性",
+      "effect": "全员DEF+8%",
+      "max_stacks": null
+    },
+    {
+      "id": "B04",
+      "name": "雨晶护符",
+      "category": "属性",
+      "effect": "全员RES+3；无尽获得的RES最多+30",
+      "max_stacks": 10
+    },
+    {
+      "id": "B05",
+      "name": "风息节拍",
+      "category": "属性",
+      "effect": "全员攻速+5；无尽该项最多+100",
+      "max_stacks": 20
+    },
+    {
+      "id": "B06",
+      "name": "回响符纹",
+      "category": "属性",
+      "effect": "技能冷却速度+5%；无尽该项最多+50%",
+      "max_stacks": 10
+    },
+    {
+      "id": "B07",
+      "name": "速返林径",
+      "category": "部署",
+      "effect": "重部署时间−3%，此项累加最多−45%",
+      "max_stacks": 15
+    },
+    {
+      "id": "B08",
+      "name": "轻装印记",
+      "category": "部署",
+      "effect": "所有角色基础部署费用−1，最低5DP",
+      "max_stacks": 8
+    },
+    {
+      "id": "B09",
+      "name": "泉涌战资",
+      "category": "经济",
+      "effect": "每秒DP回复+0.08，额外最多+0.8",
+      "max_stacks": 10
+    },
+    {
+      "id": "B10",
+      "name": "先遣补给",
+      "category": "经济",
+      "effect": "每小关初始DP+3，初始DP上限70",
+      "max_stacks": 15
+    },
+    {
+      "id": "B11",
+      "name": "灵泉长流",
+      "category": "续航",
+      "effect": "全员每秒恢复最大HP0.15%，此项上限1.5%/秒",
+      "max_stacks": 10
+    },
+    {
+      "id": "B12",
+      "name": "叶药精研",
+      "category": "续航",
+      "effect": "全员造成的治疗量+8%",
+      "max_stacks": null
+    },
+    {
+      "id": "B13",
+      "name": "白露清心",
+      "category": "续航",
+      "effect": "负面状态持续时间−5%，此项最多−50%",
+      "max_stacks": 10
+    },
+    {
+      "id": "B14",
+      "name": "翠壁余响",
+      "category": "续航",
+      "effect": "每次部署获得最大HP5%护盾12秒，此项最多40%",
+      "max_stacks": 8
+    },
+    {
+      "id": "B15",
+      "name": "鹰羽淬锋",
+      "category": "职业",
+      "effect": "射手ATK+10%",
+      "max_stacks": null
+    },
+    {
+      "id": "B16",
+      "name": "群星导流",
+      "category": "职业",
+      "effect": "法师ATK+10%",
+      "max_stacks": null
+    },
+    {
+      "id": "B17",
+      "name": "根盾共誓",
+      "category": "职业",
+      "effect": "盾卫HP+12%、DEF+6%",
+      "max_stacks": null
+    },
+    {
+      "id": "B18",
+      "name": "林牙狂歌",
+      "category": "职业",
+      "effect": "战士ATK+8%、攻速+4",
+      "max_stacks": null
+    },
+    {
+      "id": "B19",
+      "name": "甘露圣泉",
+      "category": "职业",
+      "effect": "医疗ATK+10%、治疗量+5%",
+      "max_stacks": null
+    },
+    {
+      "id": "B20",
+      "name": "符印增幅",
+      "category": "职业",
+      "effect": "辅助ATK+8%、HP+8%",
+      "max_stacks": null
+    },
+    {
+      "id": "B21",
+      "name": "猎空之眼",
+      "category": "机制",
+      "effect": "可对空角色对空最终伤害+8%，此项最多+80%",
+      "max_stacks": 10
+    },
+    {
+      "id": "B22",
+      "name": "裂岩锋芒",
+      "category": "机制",
+      "effect": "物理攻击无视目标DEF+3个百分点，此项最多30%",
+      "max_stacks": 10
+    },
+    {
+      "id": "B23",
+      "name": "破雾咒纹",
+      "category": "机制",
+      "effect": "法伤无视目标RES+2点，此项最多20点",
+      "max_stacks": 10
+    },
+    {
+      "id": "B24",
+      "name": "荆根攫取",
+      "category": "机制",
+      "effect": "移动减速效果强度增加2个百分点，全来源移速最低原速30%；此项最多+10点",
+      "max_stacks": 5
+    },
+    {
+      "id": "B25",
+      "name": "炽叶余温",
+      "category": "机制",
+      "effect": "我方灼烧每跳伤害+12%，不改持续时间或跳数",
+      "max_stacks": null
+    },
+    {
+      "id": "B26",
+      "name": "初雪延时",
+      "category": "机制",
+      "effect": "我方冻结/定身基础时长+8%，此项最多+40%；再应用Boss抗控",
+      "max_stacks": 5
+    },
+    {
+      "id": "B27",
+      "name": "雷羽连歌",
+      "category": "机制",
+      "effect": "雷元素角色造成伤害+10%",
+      "max_stacks": null
+    },
+    {
+      "id": "B28",
+      "name": "共生叶脉",
+      "category": "机制",
+      "effect": "医疗治疗时额外给目标最大HP1%护盾3秒，此项最多5%；同来源刷新不堆",
+      "max_stacks": 5
+    },
+    {
+      "id": "B29",
+      "name": "守门古誓",
+      "category": "防线",
+      "effect": "盾卫与战士阻挡承载+1，此项最多+2；不让高台可阻挡",
+      "max_stacks": 2
+    },
+    {
+      "id": "B30",
+      "name": "松针急袭",
+      "category": "机制",
+      "effect": "角色部署后前8秒ATK+10%，此项最多+50%",
+      "max_stacks": 5
+    },
+    {
+      "id": "B31",
+      "name": "净土灵灯",
+      "category": "环境",
+      "effect": "暗森林基础视野圈半径+1格，此项最多+2",
+      "max_stacks": 2
+    },
+    {
+      "id": "B32",
+      "name": "行雨木履",
+      "category": "环境",
+      "effect": "地图施加的减攻速/治疗削减数值减少20%，此项加算最多100%；不减Boss状态",
+      "max_stacks": 5
+    },
+    {
+      "id": "B33",
+      "name": "裂隙耐性",
+      "category": "环境",
+      "effect": "地图环境伤害×(1−0.1×层数)，最多减50%，不减敌方技能伤害",
+      "max_stacks": 5
+    },
+    {
+      "id": "B34",
+      "name": "核心修复",
+      "category": "防线",
+      "effect": "核心最大HP+1并永久补当前HP1；无尽本局最多+10HP",
+      "max_stacks": 10
+    },
+    {
+      "id": "B35",
+      "name": "核心甘霖",
+      "category": "防线",
+      "effect": "当前核心恢复2HP；已满时改下一小关初始DP+2一次性，不积累永久属性",
+      "max_stacks": null
+    },
+    {
+      "id": "B36",
+      "name": "基础研习",
+      "category": "保底",
+      "effect": "全员ATK+2%、最大HP+2%；保底成长，无上限",
+      "max_stacks": null
+    }
+  ]
+}

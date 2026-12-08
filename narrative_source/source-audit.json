@@ -1,0 +1,318 @@
+{
+  "source": "User supplied manuscript, 2026-12-04",
+  "files": {
+    "00_阅读说明与目录.md": {
+      "sha256": "90841af33727bc3dadef07766dc9d95535f830ef9208f593453aa74b55a4f1b6",
+      "characters": 4198
+    },
+    "Aegis_洛桑·青誓/Aegis_01_人设.md": {
+      "sha256": "50371406679fcdd74c34179deeab57334aefd509daac7f31bc649c2fa28a0873",
+      "characters": 1240
+    },
+    "Aegis_洛桑·青誓/Aegis_02_角色简介.md": {
+      "sha256": "f23fa39ae11964768376c83c852b7beb539154639c10d0d49eea0715a3eab7f0",
+      "characters": 309
+    },
+    "Aegis_洛桑·青誓/Aegis_03_主要经历.md": {
+      "sha256": "ed1b7891c8a50facb3cbf59c17382f023c81946a82acbb71a4972a86a0a62e0c",
+      "characters": 518
+    },
+    "Aegis_洛桑·青誓/Aegis_04_个人故事.md": {
+      "sha256": "426c102f9147214569af08220aff841686ad92c60cb90ffcb0b4fe46ecc339b7",
+      "characters": 890
+    },
+    "Astra_维娅·星律/Astra_01_人设.md": {
+      "sha256": "fe44b0372d0a342771d8f30fec22512165dd3912926320b99c8957f41a311f51",
+      "characters": 1311
+    },
+    "Astra_维娅·星律/Astra_02_角色简介.md": {
+      "sha256": "4edf602da8d259c49087703ade1914b2ee183ba3a9ea83d852ddf0ce431ed67c",
+      "characters": 323
+    },
+    "Astra_维娅·星律/Astra_03_主要经历.md": {
+      "sha256": "d1ed3dcf437e3b22011f020a0a23d7c4cc8a53c8fccce8d99399b621e350a023",
+      "characters": 483
+    },
+    "Astra_维娅·星律/Astra_04_个人故事.md": {
+      "sha256": "4a9a0346697be345cabc365733d852cad84934a7c9dbdad8444ce8db7390a6d1",
+      "characters": 908
+    },
+    "Beacon_奥林·晨烛/Beacon_01_人设.md": {
+      "sha256": "c4edcfb15343b617964835f33a28618cfc6022fc22fbb36442a7aceb90399514",
+      "characters": 1251
+    },
+    "Beacon_奥林·晨烛/Beacon_02_角色简介.md": {
+      "sha256": "a12eed988e95339b6fffb2dc39ad76ca6c2b9af36a631f807b29f857041d67c8",
+      "characters": 315
+    },
+    "Beacon_奥林·晨烛/Beacon_03_主要经历.md": {
+      "sha256": "f4447bb76e61c0ee308b7d8ecec330ab342ff00f190fe25ae4d5fe0b6d9adf12",
+      "characters": 518
+    },
+    "Beacon_奥林·晨烛/Beacon_04_个人故事.md": {
+      "sha256": "e4981eab832081cdf4a0c5dd4dee14456bf909d145959f69ebee74ea13749acd",
+      "characters": 935
+    },
+    "Cairn_格罗·山魂/Cairn_01_人设.md": {
+      "sha256": "fb0d31bbc03ffe9ffe0fdf2eb465ebdeeda6e1681fe1c3acb1eac313c2b186d1",
+      "characters": 1301
+    },
+    "Cairn_格罗·山魂/Cairn_02_角色简介.md": {
+      "sha256": "15393bc44daa87ec0ac3e236503d0ab1c1b31bc04c63dd123d4c142d70d28ded",
+      "characters": 325
+    },
+    "Cairn_格罗·山魂/Cairn_03_主要经历.md": {
+      "sha256": "6481bf69988fee485d40f956ae74cb5bd7dc881d159cde7428c09ab9a0720b95",
+      "characters": 472
+    },
+    "Cairn_格罗·山魂/Cairn_04_个人故事.md": {
+      "sha256": "c3623afd3cc1ce9a8706a14d33214f878e8e9571562beea3cb7353a87af75dba",
+      "characters": 934
+    },
+    "Chime_绮萝·风语/Chime_01_人设.md": {
+      "sha256": "498141288191c58a4052a6e95de817c7a758db65c9cec35d8f13db9f707d6c3f",
+      "characters": 1250
+    },
+    "Chime_绮萝·风语/Chime_02_角色简介.md": {
+      "sha256": "870002f622141848f1531932dd2fd5255a161a8dfc2184804fa565dbbfd54637",
+      "characters": 304
+    },
+    "Chime_绮萝·风语/Chime_03_主要经历.md": {
+      "sha256": "47f8388e9c0a3140e79836d9142d802eec1884dd1aaa6c6daa55bc2a14bffebd",
+      "characters": 468
+    },
+    "Chime_绮萝·风语/Chime_04_个人故事.md": {
+      "sha256": "a4468ce43c6a4f98bffbe5f0a69434a0c45d87675e299300875d63a799232d25",
+      "characters": 868
+    },
+    "Cinder_烬弦·赤栎/Cinder_01_人设.md": {
+      "sha256": "1c7e2a7f436726b7ab282f7cd7ee2f550f7c8e1ab44f16996f2339e9d13b081a",
+      "characters": 1253
+    },
+    "Cinder_烬弦·赤栎/Cinder_02_角色简介.md": {
+      "sha256": "9068eecc1ed70ee7d2442f2a49c4ee3987fe9f505b0a3c4ab19e0d6d51b3f793",
+      "characters": 302
+    },
+    "Cinder_烬弦·赤栎/Cinder_03_主要经历.md": {
+      "sha256": "b002d51e0325134ce09bb77349d3a28dceebafa8a712fb4afda965f7243a1ffd",
+      "characters": 561
+    },
+    "Cinder_烬弦·赤栎/Cinder_04_个人故事.md": {
+      "sha256": "c638c249f767874ea65e14a0dac006eb88efac00adbc3904bb6cf760056dc7b4",
+      "characters": 971
+    },
+    "Clover_芙铃·狐药师/Clover_01_人设.md": {
+      "sha256": "a7c0e93ba97be473268f8e1aa01771a9a50137f9b0266918eed76ca525f46fd0",
+      "characters": 1261
+    },
+    "Clover_芙铃·狐药师/Clover_02_角色简介.md": {
+      "sha256": "c4372ffe273e077272bf3e5666d0af8b762bd7ea280dd3df21570fdaf3c38b04",
+      "characters": 327
+    },
+    "Clover_芙铃·狐药师/Clover_03_主要经历.md": {
+      "sha256": "26b4173ef4532a67fe3a06680cebc36bb339de176798c16c89d5fb231d0fc94f",
+      "characters": 451
+    },
+    "Clover_芙铃·狐药师/Clover_04_个人故事.md": {
+      "sha256": "196069c4519928830d98c41a62af9fbf3c8a821f17f69c3f704ba678f786d907",
+      "characters": 852
+    },
+    "Ember_绯榛·余烬灯/Ember_01_人设.md": {
+      "sha256": "14d7138c7aef27d6530eafc60105bfe28e14af85fdf9d6b7c62b08f579d9ce0b",
+      "characters": 1267
+    },
+    "Ember_绯榛·余烬灯/Ember_02_角色简介.md": {
+      "sha256": "befcae91d1d9f411d284b462ad3e2f9fa424d30ebd189fce62070a9e24ff28f1",
+      "characters": 305
+    },
+    "Ember_绯榛·余烬灯/Ember_03_主要经历.md": {
+      "sha256": "388f4b108ee0c7d36d19882f6706fbf1c4871255e29ff61349056f3a4fbc147b",
+      "characters": 462
+    },
+    "Ember_绯榛·余烬灯/Ember_04_个人故事.md": {
+      "sha256": "789a53ad6e1c7034de52e0860c11cf94dc14391b9150f383058b66d47a83d3f4",
+      "characters": 872
+    },
+    "Fang_芬牙·林行/Fang_01_人设.md": {
+      "sha256": "f7d331bf6343f8ecdcc52c654abd734c6d9596bc0a1101277f3f560d55eb2137",
+      "characters": 1265
+    },
+    "Fang_芬牙·林行/Fang_02_角色简介.md": {
+      "sha256": "89085c339e92295a54fd5b87641c067d859121449d372cd749e9f6f09ea0d40b",
+      "characters": 322
+    },
+    "Fang_芬牙·林行/Fang_03_主要经历.md": {
+      "sha256": "0f50657368bcba2fc9ef9bdaa185f0b88479f1b1dc3a36310f22082085b2f45d",
+      "characters": 470
+    },
+    "Fang_芬牙·林行/Fang_04_个人故事.md": {
+      "sha256": "d119d078007c08dde43c1f27a89fb4f4d5396aa97fedc11dd98514a4f60d0d19",
+      "characters": 954
+    },
+    "Flint_柏盾·铜根/Flint_01_人设.md": {
+      "sha256": "e0a2c9e09a043c68aa67771cc409049ce1ad8c7b031869fa7d65f1fa62ca6bec",
+      "characters": 1286
+    },
+    "Flint_柏盾·铜根/Flint_02_角色简介.md": {
+      "sha256": "7ce09f14d0ef49ae2cca40c32d2d12a3e1afd9e863a88c2e62e2db2accf096d8",
+      "characters": 304
+    },
+    "Flint_柏盾·铜根/Flint_03_主要经历.md": {
+      "sha256": "d515c2428906cab0785995436a747cb88aabf2da7742ba3edeca24614e40ccc3",
+      "characters": 481
+    },
+    "Flint_柏盾·铜根/Flint_04_个人故事.md": {
+      "sha256": "e95df6ba08454ef9e02e215523408c3425d4765f68818ec47f483c9df5a8f5b4",
+      "characters": 937
+    },
+    "Forge_焰斧·赤砧/Forge_01_人设.md": {
+      "sha256": "ae0bbdf2240f25c0461bf4d9a0034fdf77039c0a21ad730fa56b70eaaa36edd7",
+      "characters": 1239
+    },
+    "Forge_焰斧·赤砧/Forge_02_角色简介.md": {
+      "sha256": "1a27ebff6c5b4c4d56a84f03b63037298a9d2b56bd80d3a6edae88d5e5c39e96",
+      "characters": 304
+    },
+    "Forge_焰斧·赤砧/Forge_03_主要经历.md": {
+      "sha256": "8bcb4daa2dcd6d2ed4780cb9b36a72d5ccfd24d868077a813f1ffa6eff2a7318",
+      "characters": 448
+    },
+    "Forge_焰斧·赤砧/Forge_04_个人故事.md": {
+      "sha256": "6b1b1af3f4c72a5fd36e06dfd58ea7bdbdc50d2b71b3e30e49b7981b6365752c",
+      "characters": 898
+    },
+    "Frost_霜哨·北枝/Frost_01_人设.md": {
+      "sha256": "82f6e7c3c336bf45d57ebcd105abfeab5b336574ecbd874e257b95f320759c77",
+      "characters": 1216
+    },
+    "Frost_霜哨·北枝/Frost_02_角色简介.md": {
+      "sha256": "9c747c5277d924acf89ed492e1fde2ee77662ae04975c1bce6ad9f642374cbcc",
+      "characters": 309
+    },
+    "Frost_霜哨·北枝/Frost_03_主要经历.md": {
+      "sha256": "3c0dc90525e72b5411d4ac3ab8a3fe391c4e2d468e254981998ee074c582828f",
+      "characters": 489
+    },
+    "Frost_霜哨·北枝/Frost_04_个人故事.md": {
+      "sha256": "696a33f5cdd809612fb303495b244f2105f1cb09f7090714ebc143a160513b98",
+      "characters": 915
+    },
+    "Gale_岚翎·逐风羽/Gale_01_人设.md": {
+      "sha256": "fd3722cc7ed99989f4f123bcb69449f742e090b5177ec775e7d2ccca9410be78",
+      "characters": 1263
+    },
+    "Gale_岚翎·逐风羽/Gale_02_角色简介.md": {
+      "sha256": "c663130766b2a60a4dd971656f4e690c561345a22ea8b2bf713d77ca0320385b",
+      "characters": 304
+    },
+    "Gale_岚翎·逐风羽/Gale_03_主要经历.md": {
+      "sha256": "161395f20fa325cc23723b5d794e62e896cd3d7002cc0575e3d137d11c06d8d9",
+      "characters": 500
+    },
+    "Gale_岚翎·逐风羽/Gale_04_个人故事.md": {
+      "sha256": "46632c4ed001b811a510856e4a5dc032f848d625fe2056a96fdbce2918a77913",
+      "characters": 988
+    },
+    "Kestrel_瑟芙·长空誓/Kestrel_01_人设.md": {
+      "sha256": "583f7a48c476598ed671c45c099dbcba1792b0dd5d4a377648c537297ea85175",
+      "characters": 1235
+    },
+    "Kestrel_瑟芙·长空誓/Kestrel_02_角色简介.md": {
+      "sha256": "cc0309cc23413152c0af0406d032c325d97afe7fe748849d6421e53aea4c2b31",
+      "characters": 317
+    },
+    "Kestrel_瑟芙·长空誓/Kestrel_03_主要经历.md": {
+      "sha256": "6c604ed19bebe7a15bb9e82e3cf06484e3deb17950088fa42500ed9163c3655d",
+      "characters": 459
+    },
+    "Kestrel_瑟芙·长空誓/Kestrel_04_个人故事.md": {
+      "sha256": "f8132f8903a17e12b6a35b34a5a1a3ac8e4ac900bd6b11d50fa9cfc21bc624f5",
+      "characters": 923
+    },
+    "Rain_伊澜·雨织/Rain_01_人设.md": {
+      "sha256": "e49dadec70959e2f0b4fd913454a241d54f1e9201c4fdf00aa4a9c0fac8291ef",
+      "characters": 1255
+    },
+    "Rain_伊澜·雨织/Rain_02_角色简介.md": {
+      "sha256": "39a1c870ccf37425ecdc0063a09666c9599c985cca40dead1de0b8c957120248",
+      "characters": 309
+    },
+    "Rain_伊澜·雨织/Rain_03_主要经历.md": {
+      "sha256": "4feafe32b9c520dfe3709893ec04f411956e73f569e2a51996afab0c1d1093ae",
+      "characters": 534
+    },
+    "Rain_伊澜·雨织/Rain_04_个人故事.md": {
+      "sha256": "27b964c20c676836aaf1900d8d78a0ac226b8d52e9173decf7471bf8cf91d738",
+      "characters": 910
+    },
+    "Rowan_莫苔·符根/Rowan_01_人设.md": {
+      "sha256": "85ae86edbac6b04257f20897d70c7bb87f1870012e7de275cbf58fda584bc2b6",
+      "characters": 1288
+    },
+    "Rowan_莫苔·符根/Rowan_02_角色简介.md": {
+      "sha256": "895f1f9522175356aa9ffd3ac980b563cdcc82fcb94359d7f63a98e356541b21",
+      "characters": 310
+    },
+    "Rowan_莫苔·符根/Rowan_03_主要经历.md": {
+      "sha256": "54ac1926f8a87ff3120c3dbd237b0336fcb48eeaf070833fa9e4d9f68adb9a70",
+      "characters": 490
+    },
+    "Rowan_莫苔·符根/Rowan_04_个人故事.md": {
+      "sha256": "46dba437658a0b3c2c2b8061db7d77b3abfa9d4ddc2aa0a641f0d93bda297b4c",
+      "characters": 828
+    },
+    "Volt_赫兹·雷枝/Volt_01_人设.md": {
+      "sha256": "90e795da2d07e84438055e76c3d58ffbc1fa2a5e6786dd36de8a274bb0e5c013",
+      "characters": 1237
+    },
+    "Volt_赫兹·雷枝/Volt_02_角色简介.md": {
+      "sha256": "4baf433e5c2d3c6ef5203e33b005cccb2bcf8ce07a6a982061a5ce60e14182e5",
+      "characters": 307
+    },
+    "Volt_赫兹·雷枝/Volt_03_主要经历.md": {
+      "sha256": "b3677c7cb485d3cecc23db41b33d3f9e7c0a87822295b48501c31544a964b72a",
+      "characters": 488
+    },
+    "Volt_赫兹·雷枝/Volt_04_个人故事.md": {
+      "sha256": "9d9ff427014ac7be508acc3213008f1c9ddfc61b618c3a9d6f4d164f3976d32c",
+      "characters": 919
+    },
+    "Willow_艾露·叶脉/Willow_01_人设.md": {
+      "sha256": "22f3c1a65bb430397600c13cfbece20888ad8456c338eefebf3f2eea3d0bc48a",
+      "characters": 1247
+    },
+    "Willow_艾露·叶脉/Willow_02_角色简介.md": {
+      "sha256": "e648126dc6825bbae2fbdcb24336af8e2f2db9e2ca6b8e3bf5d51b7a97bfce70",
+      "characters": 304
+    },
+    "Willow_艾露·叶脉/Willow_03_主要经历.md": {
+      "sha256": "6c24418c6a6ea253d3e75b131246d2632ae9390ed5c7ed098851aea72033647c",
+      "characters": 484
+    },
+    "Willow_艾露·叶脉/Willow_04_个人故事.md": {
+      "sha256": "d648171b39bd90cdbebb6ad54f6a120589f0e38bf0488e0dc223c2b7827b7227",
+      "characters": 828
+    },
+    "世界观与主线剧情/01_底层世界观.md": {
+      "sha256": "1d08fc238a8e3087f8d0f94e779df5db7b083ee28b485dae7fbd1a53a667d76b",
+      "characters": 3165
+    },
+    "世界观与主线剧情/02_五章主线与25关衔接.md": {
+      "sha256": "1824e69e146749d6d4fbec4dceaf5840d35b16404bbb469bdc66f221124ce792",
+      "characters": 4479
+    },
+    "世界观与主线剧情/03_主线故事正文.md": {
+      "sha256": "f26375b5315a0fbfe0739ab3467c1db2d8afc9218b17f251156a20937930504f",
+      "characters": 3297
+    },
+    "世界观与主线剧情/04_关键对白与入队短剧情.md": {
+      "sha256": "3a21d46c66dbb7877e978a1716755fde10799e26a6e583136af90879f9ea3c10",
+      "characters": 3259
+    },
+    "世界观与主线剧情/05_时间线与设定一致性.md": {
+      "sha256": "c86fae6bbf3dc849b30ac8a08e5eef087bb25450b2e05e5f6205915c56eda5bd",
+      "characters": 1470
+    }
+  },
+  "new_dialogue": "tools/import_narrative.py STAGE_LINES; derived from the supplied per-stage outlines"
+}

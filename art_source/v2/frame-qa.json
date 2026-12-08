@@ -1,0 +1,3504 @@
+{
+  "hero.A1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.A2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.A3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.D1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.D2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.D3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.F1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.F2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.F3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.H1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.H2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.H3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.S1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.S2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.S3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.W1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.W2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "hero.W3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "skill",
+      "frames": 48,
+      "unique_frames": 48,
+      "unique_by_direction": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D4": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D5": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D6": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.D7": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G4": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 18,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G5": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G6": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 18,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.G7": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L4": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 8,
+      "unique_by_direction": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 4,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L5": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L6": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 45,
+      "unique_by_direction": [
+        15,
+        16,
+        16,
+        15
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 9,
+      "unique_by_direction": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.L7": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 6,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 62,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 62,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 62,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P4": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 5,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 9,
+      "unique_by_direction": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 3,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P5": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 62,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P6": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 59,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.P7": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 9,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 59,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 23,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf1": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 30,
+      "unique_by_direction": [
+        7,
+        9,
+        9,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf2": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 14,
+      "unique_by_direction": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf3": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 30,
+      "unique_by_direction": [
+        7,
+        9,
+        9,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf4": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 12,
+      "unique_by_direction": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 63,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        15
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf5": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf6": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ],
+  "enemy.Wf7": [
+    {
+      "state": "idle",
+      "frames": 24,
+      "unique_frames": 15,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "walk",
+      "frames": 32,
+      "unique_frames": 20,
+      "unique_by_direction": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "attack",
+      "frames": 64,
+      "unique_frames": 64,
+      "unique_by_direction": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "hurt",
+      "frames": 16,
+      "unique_frames": 16,
+      "unique_by_direction": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "edge_frames": []
+    },
+    {
+      "state": "death",
+      "frames": 24,
+      "unique_frames": 24,
+      "unique_by_direction": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "edge_frames": []
+    }
+  ]
+}

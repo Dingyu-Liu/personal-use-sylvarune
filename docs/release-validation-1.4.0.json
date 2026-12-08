@@ -1,0 +1,49 @@
+{
+  "version": "1.4.0",
+  "passed": true,
+  "android": {
+    "path": "/Users/edy/Documents/ChatGPT/产品/outputs/塔防/demo/delivery/android/SylvaRune-TD-1.4.0-Android.apk",
+    "bytes": 210572489,
+    "sha256": "2b8a7860d4f0101d25bbd7eb54024bee725673cccc845d03769a8ebb93f19780",
+    "update_signature_matches_1_3_1": true
+  },
+  "macos": {
+    "path": "/Users/edy/Documents/ChatGPT/产品/outputs/塔防/demo/delivery/macos/SylvaRune-TD-Preview-macOS.zip",
+    "bytes": 218250189,
+    "sha256": "54e07d3fef47192f0bb1ad56188bbffa15bc612880e42b10f1ee3d3207b57cf3",
+    "version": "1.4.0",
+    "build": "8"
+  },
+  "checks": {
+    "archive_gui": {
+      "checks": 434,
+      "failures": [],
+      "report": "tests/archive_flow_results.json"
+    },
+    "wide_layout": {
+      "checks": 82,
+      "failures": [],
+      "report": "tests/wide_layout_flow_results.json"
+    },
+    "input": {
+      "checks": 57,
+      "failures": [],
+      "report": "tests/input_flow_results.json"
+    },
+    "packaged_gui": {
+      "checks": 9,
+      "failures": [],
+      "report": "docs/packaged-reader-validation-1.4.0.json"
+    },
+    "packaged_resources": {
+      "checks": 576,
+      "failures": [],
+      "report": "delivery/macos/headless-smoke.log"
+    }
+  },
+  "total_checks": 1158,
+  "narrative_report": "docs/narrative-content-validation.json",
+  "all_new_body_text_bilingual": true,
+  "icons_verified": true,
+  "physical_android_tested": false
+}

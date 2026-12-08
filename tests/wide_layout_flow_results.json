@@ -1,0 +1,55 @@
+{
+	"checks": 82,
+	"drag_events": 6,
+	"emulated_mouse_buttons": 78,
+	"failures": [],
+	"layouts": [
+		{
+			"cell": "(12, 9)",
+			"logical": [
+				1600.0,
+				900.0
+			],
+			"map_rect": "[P: (224.0, 97.99997), S: (1152.0, 660.0)]",
+			"physical": [
+				1280,
+				720
+			],
+			"ratio": "16x9",
+			"screenshot": "docs/screenshots/android-wide-16x9-battle.png",
+			"stage": "1-1"
+		},
+		{
+			"cell": "(12, 8)",
+			"logical": [
+				2000.0,
+				900.0
+			],
+			"map_rect": "[P: (424.0, 97.99997), S: (1152.0, 660.0)]",
+			"physical": [
+				1440,
+				648
+			],
+			"ratio": "20x9",
+			"screenshot": "docs/screenshots/android-wide-20x9-battle.png",
+			"stage": "2-3"
+		},
+		{
+			"cell": "(12, 8)",
+			"logical": [
+				1440.0,
+				1080.0
+			],
+			"map_rect": "[P: (24.0, 119.25), S: (1392.0, 797.5)]",
+			"physical": [
+				1024,
+				768
+			],
+			"ratio": "4x3",
+			"screenshot": "docs/screenshots/android-wide-4x3-battle.png",
+			"stage": "3-3"
+		}
+	],
+	"method": "Godot desktop GUI at 16:9, 20:9, and 4:3. Input.parse_input_event injects ScreenTouch/ScreenDrag through native mouse emulation and full viewport/menu transforms. Android Back notification injected. Pixel edge sampling and screenshots verify rendered fill. No Android device validation claim.",
+	"touch_events": 78
+}

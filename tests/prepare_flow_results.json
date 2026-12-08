@@ -1,0 +1,5 @@
+{
+	"checks": 18,
+	"failures": [],
+	"method": "Actual Godot GUI, animated frames, input events and isolated save; no artificial UI-only mockup"
+}

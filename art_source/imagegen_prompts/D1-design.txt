@@ -1,0 +1,6 @@
+Use case: stylized-concept
+Asset type: original character design reference for an anime pixel-art tower-defense game
+Primary request: 原创男性成年矮人盾卫柏盾·铜根，142cm约5头身，低矮宽厚，红棕风化肤色、浅褐眼、浓眉额纹、暖棕夹灰头发，宽扇形大胡须末端两小辫。墨绿软垫内甲外覆根纹古铜深绿重板甲，完整护腿厚靴，低宽肩甲，苔色铜锈与修补铆钉。左手持硬木芯苔铜塔盾斜点地，盾面三斜痕和右下补铜，右手垂短柄根头战锤，脸不被盾挡住；稳重可靠。原创精细像素幻想全身立绘，平视三分之四，金属木材布甲分层，微弱黄绿根光；单人透明背景、盾锤双脚完整。不要儿童、树人、白金圣甲、文字UI水印。
+Style lock: 日系二次元精细像素风。日系动画的面部和发束表达、成熟人体比例、精细材质像素簇；不可欧美写实、幼儿卡通、粗糙几何人偶。先完成清楚结构稿，再依据同一身份做独立像素精修。
+Background: uniform neutral gray, no checkerboard. Preserve full body and all equipment inside generous canvas padding. No text, watermark or UI.
+Reference image roles: supplied user JPGs are style references only, not identity to copy. The canonical per-character brief controls identity, handedness, costume and anatomy.

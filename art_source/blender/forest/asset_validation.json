@@ -1,0 +1,471 @@
+{
+  "map": "forest",
+  "render_dimensions": [
+    960,
+    550
+  ],
+  "channels": 4,
+  "camera_max_error_px": 0.0001537799835205078,
+  "route_and_high_centers_checked": 45,
+  "occluded_centers": [],
+  "visibility_checks": [
+    {
+      "kind": "route",
+      "tile": [
+        0,
+        1
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.06644821166992188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        0,
+        9
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.07314300537109375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        1,
+        1
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.06305313110351562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        1,
+        9
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06730270385742188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        2,
+        1
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.07143402099609375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        2,
+        9
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06798171997070312,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        1
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.0721893310546875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        6
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.070556640625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        7
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.07276153564453125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        8
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.07306671142578125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        3,
+        9
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.07196807861328125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        1
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.07279205322265625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        2
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06986618041992188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        3
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.06335830688476562,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        4
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06290054321289062,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        5
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.07016754150390625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        4,
+        6
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.06864166259765625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        5
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.07274246215820312,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        5,
+        6
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.06853866577148438,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        6,
+        5
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.0708465576171875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        6,
+        6
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.07434844970703125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        7,
+        5
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.0640869140625,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        7,
+        6
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.0681915283203125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        5
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06283950805664062,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        6
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.06606292724609375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        7
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.06731033325195312,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        8,
+        8
+      ],
+      "first_object": "Trail_pavers__stone1",
+      "hit_z": 0.07397079467773438,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        9,
+        8
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.072235107421875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        10,
+        8
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.0705413818359375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        11,
+        8
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.063323974609375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        12,
+        5
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.07186126708984375,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        12,
+        6
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.06539535522460938,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        12,
+        7
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.06560516357421875,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        12,
+        8
+      ],
+      "first_object": "Trail_pavers__stone2",
+      "hit_z": 0.07285690307617188,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        13,
+        5
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.07209014892578125,
+      "visible": true
+    },
+    {
+      "kind": "route",
+      "tile": [
+        14,
+        5
+      ],
+      "first_object": "Trail_pavers__stone0",
+      "hit_z": 0.07149124145507812,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        2,
+        2
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        3,
+        4
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        5,
+        4
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        6,
+        4
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        7,
+        7
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        9,
+        7
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        11,
+        4
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        11,
+        7
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    },
+    {
+      "kind": "high",
+      "tile": [
+        13,
+        4
+      ],
+      "first_object": "Deployment_masonry__stone_dark",
+      "hit_z": 0.21500015258789062,
+      "visible": true
+    }
+  ],
+  "glb_header": {
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 4816180,
+    "actual_bytes": 4816180
+  },
+  "glb_imported_mesh_objects": 52,
+  "passed": true
+}

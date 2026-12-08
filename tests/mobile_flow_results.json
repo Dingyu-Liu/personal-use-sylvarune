@@ -1,0 +1,9 @@
+{
+	"checks": 18,
+	"drag_events": 6,
+	"emulated_mouse_buttons": 22,
+	"failures": [],
+	"method": "Godot macOS GUI with InputEventScreenTouch/ScreenDrag injected via Input.parse_input_event, native mouse emulation, 16:9 and 20:9 expanded viewport transforms; Android Back notification injection; no Android device claim",
+	"mouse_motion_events": 6,
+	"touch_events": 22
+}

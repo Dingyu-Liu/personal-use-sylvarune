@@ -1,0 +1,20 @@
+{
+  "layout_id": "1-1",
+  "theme": "cave",
+  "reused_exact_first_stage": true,
+  "layout_matches_base": true,
+  "size": [
+    960,
+    550
+  ],
+  "source": "art_source/blender/sim",
+  "cores": [
+    {
+      "id": "I",
+      "cell": [
+        14,
+        8
+      ]
+    }
+  ]
+}

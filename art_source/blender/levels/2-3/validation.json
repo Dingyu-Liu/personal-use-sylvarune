@@ -1,0 +1,493 @@
+{
+  "layout_id": "2-3",
+  "theme": "marsh",
+  "seed": 95660,
+  "samples": 16,
+  "size": [
+    960,
+    550
+  ],
+  "route_cells": 38,
+  "platforms": 12,
+  "cores": [
+    {
+      "id": "I",
+      "cell": [
+        0,
+        5
+      ]
+    }
+  ],
+  "scene_objects": 65,
+  "large_prop_positions": [
+    [
+      1.1,
+      10.1,
+      0.92
+    ],
+    [
+      14.1,
+      5.1,
+      0.92
+    ],
+    [
+      4.1,
+      10.1,
+      0.8
+    ],
+    [
+      3,
+      0.4,
+      0.8
+    ],
+    [
+      2.1,
+      8.1,
+      0.8
+    ],
+    [
+      1,
+      0.4,
+      0.8
+    ],
+    [
+      5,
+      0.4,
+      0.75
+    ],
+    [
+      12.1,
+      4.1,
+      0.75
+    ],
+    [
+      5.1,
+      2.1,
+      0.75
+    ],
+    [
+      12.1,
+      7.1,
+      0.3
+    ],
+    [
+      0.1,
+      2.1,
+      0.3
+    ],
+    [
+      2.1,
+      2.1,
+      0.3
+    ],
+    [
+      9.1,
+      10.1,
+      0.3
+    ]
+  ],
+  "max_projection_error_px": 0.00014460086822509766,
+  "rays": [
+    {
+      "cell": [
+        0,
+        5
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.093
+    },
+    {
+      "cell": [
+        1,
+        4
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        1,
+        5
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.0925
+    },
+    {
+      "cell": [
+        2,
+        5
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0977
+    },
+    {
+      "cell": [
+        2,
+        6
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        3,
+        3
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.099
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0963
+    },
+    {
+      "cell": [
+        3,
+        6
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0937
+    },
+    {
+      "cell": [
+        4,
+        4
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0926
+    },
+    {
+      "cell": [
+        4,
+        5
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        4,
+        6
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0917
+    },
+    {
+      "cell": [
+        5,
+        4
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.0907
+    },
+    {
+      "cell": [
+        5,
+        6
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0993
+    },
+    {
+      "cell": [
+        5,
+        7
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        6,
+        4
+      ],
+      "first_hit": "Bog_tile__water_deep",
+      "hit_z": 0.0265
+    },
+    {
+      "cell": [
+        6,
+        6
+      ],
+      "first_hit": "Bog_tile__water_deep",
+      "hit_z": 0.0265
+    },
+    {
+      "cell": [
+        6,
+        9
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        7,
+        3
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        7,
+        4
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0995
+    },
+    {
+      "cell": [
+        7,
+        6
+      ],
+      "first_hit": "Bog_tile__water_deep",
+      "hit_z": 0.0265
+    },
+    {
+      "cell": [
+        7,
+        7
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.096
+    },
+    {
+      "cell": [
+        7,
+        8
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.1021
+    },
+    {
+      "cell": [
+        7,
+        9
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0961
+    },
+    {
+      "cell": [
+        7,
+        10
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0993
+    },
+    {
+      "cell": [
+        8,
+        1
+      ],
+      "first_hit": "Water_highlights__water_edge",
+      "hit_z": 0.0305
+    },
+    {
+      "cell": [
+        8,
+        2
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.1024
+    },
+    {
+      "cell": [
+        8,
+        3
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0964
+    },
+    {
+      "cell": [
+        8,
+        4
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.095
+    },
+    {
+      "cell": [
+        8,
+        6
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0952
+    },
+    {
+      "cell": [
+        8,
+        7
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        9,
+        1
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.1004
+    },
+    {
+      "cell": [
+        9,
+        6
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0907
+    },
+    {
+      "cell": [
+        10,
+        1
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0953
+    },
+    {
+      "cell": [
+        10,
+        5
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        10,
+        6
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.1012
+    },
+    {
+      "cell": [
+        10,
+        9
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        11,
+        1
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0917
+    },
+    {
+      "cell": [
+        11,
+        2
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        11,
+        6
+      ],
+      "first_hit": "Bog_tile__water_deep",
+      "hit_z": 0.0265
+    },
+    {
+      "cell": [
+        11,
+        7
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0911
+    },
+    {
+      "cell": [
+        11,
+        8
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.0956
+    },
+    {
+      "cell": [
+        11,
+        9
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0953
+    },
+    {
+      "cell": [
+        12,
+        1
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0945
+    },
+    {
+      "cell": [
+        12,
+        8
+      ],
+      "first_hit": "Platform_top__wood1",
+      "hit_z": 0.245
+    },
+    {
+      "cell": [
+        12,
+        9
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0993
+    },
+    {
+      "cell": [
+        13,
+        1
+      ],
+      "first_hit": "Timber_route__wood1",
+      "hit_z": 0.0942
+    },
+    {
+      "cell": [
+        13,
+        9
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0943
+    },
+    {
+      "cell": [
+        14,
+        1
+      ],
+      "first_hit": "Timber_route__wood0",
+      "hit_z": 0.0991
+    },
+    {
+      "cell": [
+        14,
+        9
+      ],
+      "first_hit": "Timber_route__wood2",
+      "hit_z": 0.0968
+    }
+  ],
+  "render_seconds": 20.36
+}

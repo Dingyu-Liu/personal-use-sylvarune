@@ -1,0 +1,27 @@
+{
+  "id": "A1",
+  "name": "岚翎·逐风羽",
+  "visual_spec": {
+    "g": "m",
+    "age": 24,
+    "height": 178,
+    "body": "lean",
+    "race": "wing",
+    "skin": "#CAA67D",
+    "hair": "#7F9585",
+    "coat": "#24483B",
+    "trim": "#A37B50",
+    "glow": "#A4D8BE",
+    "weapon": "bow",
+    "hand": "L",
+    "hairdo": "short",
+    "wings": "#76503B",
+    "eye": "#607F6E"
+  },
+  "canonical": "art_source/references/角色立绘与服设详细设定.md",
+  "generator": "tools/generate_art_v2.py",
+  "portrait_source": "512x768 separately posed pixel drawing; two-pixel authored grid",
+  "sprite_source": "96x128 independent articulated drawing",
+  "shadows": "layers/shadow.png",
+  "not_image_generated": true
+}

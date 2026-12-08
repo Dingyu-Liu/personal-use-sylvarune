@@ -1,0 +1,3 @@
+# Prior puzzle asset audit
+
+The prior SylvaRune puzzle project is kept separate. No legacy gameplay UI, symbol card, old portrait background, art export, source script or save file was copied into this tower-defense artwork set. All battle units, tiles, decoration, UI portraits and app icon were newly authored in tools/generate_art.py. The forest-green visual direction is shared conceptually; no old immutable background is used as a tactical map. Lumi guide art is not yet included in this set and is not a nineteenth combat hero. Music and sound reuse are audited separately by the audio workstream.

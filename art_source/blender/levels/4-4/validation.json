@@ -1,0 +1,481 @@
+{
+  "layout_id": "4-4",
+  "theme": "grave",
+  "seed": 97733,
+  "samples": 16,
+  "size": [
+    960,
+    550
+  ],
+  "route_cells": 30,
+  "platforms": 12,
+  "cores": [
+    {
+      "id": "I",
+      "cell": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "II",
+      "cell": [
+        10,
+        8
+      ]
+    }
+  ],
+  "scene_objects": 64,
+  "large_prop_positions": [
+    [
+      14.1,
+      7.1,
+      1.15
+    ],
+    [
+      8.1,
+      10.1,
+      0.82
+    ],
+    [
+      1.1,
+      5.1,
+      0.82
+    ],
+    [
+      13,
+      10.5,
+      0.48
+    ],
+    [
+      5,
+      10.5,
+      0.48
+    ],
+    [
+      0.1,
+      2.1,
+      0.48
+    ],
+    [
+      6.1,
+      8.1,
+      0.48
+    ],
+    [
+      11.1,
+      6.1,
+      0.48
+    ],
+    [
+      11.1,
+      10.1,
+      0.48
+    ],
+    [
+      14.1,
+      5.1,
+      0.48
+    ],
+    [
+      12.1,
+      5.1,
+      0.48
+    ],
+    [
+      14.1,
+      9.1,
+      0.48
+    ],
+    [
+      8.1,
+      8.1,
+      0.48
+    ],
+    [
+      3.1,
+      10.1,
+      0.48
+    ],
+    [
+      2.1,
+      1.1,
+      0.48
+    ],
+    [
+      6.1,
+      10.1,
+      0.48
+    ],
+    [
+      7.1,
+      7.1,
+      0.48
+    ],
+    [
+      10,
+      10.5,
+      0.48
+    ],
+    [
+      12.1,
+      7.1,
+      0.3
+    ],
+    [
+      0.1,
+      4.1,
+      0.3
+    ],
+    [
+      11.1,
+      1.1,
+      0.3
+    ],
+    [
+      0,
+      10.5,
+      0.3
+    ]
+  ],
+  "max_projection_error_px": 0.0001537799835205078,
+  "rays": [
+    {
+      "cell": [
+        0,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0667
+    },
+    {
+      "cell": [
+        1,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0626
+    },
+    {
+      "cell": [
+        1,
+        9
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        2,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0676
+    },
+    {
+      "cell": [
+        3,
+        3
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        3,
+        7
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        3,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0641
+    },
+    {
+      "cell": [
+        4,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0742
+    },
+    {
+      "cell": [
+        4,
+        3
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0655
+    },
+    {
+      "cell": [
+        4,
+        4
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0663
+    },
+    {
+      "cell": [
+        4,
+        5
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0714
+    },
+    {
+      "cell": [
+        4,
+        6
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0728
+    },
+    {
+      "cell": [
+        4,
+        7
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0705
+    },
+    {
+      "cell": [
+        4,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0687
+    },
+    {
+      "cell": [
+        5,
+        5
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        5,
+        8
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        6,
+        2
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        7,
+        0
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0656
+    },
+    {
+      "cell": [
+        7,
+        1
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0677
+    },
+    {
+      "cell": [
+        7,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0632
+    },
+    {
+      "cell": [
+        7,
+        3
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0715
+    },
+    {
+      "cell": [
+        7,
+        4
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0744
+    },
+    {
+      "cell": [
+        7,
+        5
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0732
+    },
+    {
+      "cell": [
+        8,
+        4
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        8,
+        5
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0722
+    },
+    {
+      "cell": [
+        9,
+        2
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        9,
+        5
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.069
+    },
+    {
+      "cell": [
+        9,
+        6
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        10,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0674
+    },
+    {
+      "cell": [
+        10,
+        3
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0677
+    },
+    {
+      "cell": [
+        10,
+        4
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0689
+    },
+    {
+      "cell": [
+        10,
+        5
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0701
+    },
+    {
+      "cell": [
+        10,
+        6
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0633
+    },
+    {
+      "cell": [
+        10,
+        7
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0724
+    },
+    {
+      "cell": [
+        10,
+        8
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0724
+    },
+    {
+      "cell": [
+        11,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone0",
+      "hit_z": 0.0635
+    },
+    {
+      "cell": [
+        11,
+        3
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        12,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0672
+    },
+    {
+      "cell": [
+        12,
+        8
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        13,
+        1
+      ],
+      "first_hit": "Deployment_masonry__stone_dark",
+      "hit_z": 0.215
+    },
+    {
+      "cell": [
+        13,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone2",
+      "hit_z": 0.0723
+    },
+    {
+      "cell": [
+        14,
+        2
+      ],
+      "first_hit": "Trail_pavers__stone1",
+      "hit_z": 0.0665
+    }
+  ],
+  "render_seconds": 27.52
+}

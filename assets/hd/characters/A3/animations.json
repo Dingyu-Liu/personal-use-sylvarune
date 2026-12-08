@@ -1,0 +1,133 @@
+{
+  "id": "A3",
+  "name": "霜哨·北枝",
+  "art_version": "anime_pixel_v2",
+  "animations": [
+    {
+      "state": "idle",
+      "path": "assets/hd/characters/A3/idle_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "fps": 6,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "state": "walk",
+      "path": "assets/hd/characters/A3/walk_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 8,
+      "rows": 4,
+      "fps": 12,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "state": "attack",
+      "path": "assets/hd/characters/A3/attack_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 16,
+      "rows": 4,
+      "fps": 12,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "state": "skill",
+      "path": "assets/hd/characters/A3/skill_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 12,
+      "rows": 4,
+      "fps": 10,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "state": "hurt",
+      "path": "assets/hd/characters/A3/hurt_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 4,
+      "rows": 4,
+      "fps": 10,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    },
+    {
+      "state": "death",
+      "path": "assets/hd/characters/A3/death_sheet.png",
+      "cell": [
+        96,
+        128
+      ],
+      "columns": 6,
+      "rows": 4,
+      "fps": 10,
+      "pivot": [
+        48,
+        116
+      ],
+      "directions": [
+        "south",
+        "west",
+        "east",
+        "north"
+      ]
+    }
+  ]
+}
