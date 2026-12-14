@@ -24,7 +24,16 @@ var last_positions: Dictionary = {}
 var moving_directions: Dictionary = {}
 var last_moved: Dictionary = {}
 var death_ghosts: Array = []
+var environment: Texture2D
 var scene_render: Texture2D
+var halo: Texture2D
+var hurt_flashes: Dictionary={}
+var ripples: Array=[]
+var motion_reduced=false
+var selected_cells: Array=[]
+var selected_key=""
+var valid_cells: Array=[]
+var valid_key=""
 var has_hd_map = false
 var textures: Dictionary = {}
 var animation_metadata: Dictionary = {}
@@ -39,7 +48,10 @@ func bind(battle, data: Dictionary):
 	animation_clips.clear();animation_metadata.clear();textures.clear()
 	animation_time=0.0
 	actor_poses.clear(); last_positions.clear(); moving_directions.clear(); last_moved.clear(); death_ghosts.clear()
-	scene_render=texture("res://assets/hd/levels/"+str(map_data.get("layout_id",""))+"/background.png")
+	environment=texture("res://assets/dawn/"+map_data.id+".webp")
+	halo=texture("res://assets/dawn/glow.png")
+	hurt_flashes.clear();ripples.clear();valid_key="";selected_key=""
+	scene_render=texture("res://assets/dawn/"+str(map_data.get("layout_id",""))+".webp")
 	if not scene_render:scene_render=texture("res://assets/hd/maps/"+map_data.id+"/background.png")
 	has_hd_map=scene_render!=null
 	roads.clear(); highs.clear(); decorations.clear()
@@ -138,7 +150,7 @@ const MAP_ART_RECT = Rect2(40,145,960,550)
 var display_rect = MAP_ART_RECT
 var display_fitted = false
 func set_display_rect(rect: Rect2):
-	if rect.size.x<=0 or rect.size.y<=0: return
+	if rect.size.x<=0 or rect.size.y<=0 or (display_fitted and display_rect==rect): return
 	display_rect=rect
 	display_fitted=true
 	var factor=minf(rect.size.x/MAP_ART_RECT.size.x,rect.size.y/MAP_ART_RECT.size.y)
@@ -166,13 +178,18 @@ func _process(delta):
 	var animation_delta=0.0 if animation_paused else delta*animation_playback_rate
 	animation_time+=animation_delta
 	if active:
+		for uid in hurt_flashes.keys():
+			hurt_flashes[uid]-=animation_delta
+			if hurt_flashes[uid]<=0:hurt_flashes.erase(uid)
+		for r in ripples:r.age+=animation_delta
+		while not ripples.is_empty() and ripples.front().age>=0.55:ripples.pop_front()
 		for uid in actor_poses.keys():
 			actor_poses[uid].remaining-=animation_delta
 			if actor_poses[uid].remaining<=0: actor_poses.erase(uid)
 		for ghost in death_ghosts: ghost.age+=animation_delta
 		death_ghosts=death_ghosts.filter(func(g): return g.age<g.duration)
 		if sim:
-			for unit in sim.heroes+sim.enemies:
+			for unit in sim.enemies:
 				var prev=last_positions.get(unit.uid,unit.pos)
 				var movement=unit.pos-prev
 				if movement.length()>0.0001:
@@ -182,7 +199,13 @@ func _process(delta):
 		queue_redraw()
 func _draw():
 	if not active or sim==null: return
-	if display_fitted: draw_landscape_extension()
+	if environment:
+		# Keep the interactive grid isotropic. Only the scenery stretches to the physical edges.
+		var viewport=get_viewport_rect()
+		var lo=transform.affine_inverse()*viewport.position
+		var field=Rect2(lo,viewport.size/scale)
+		draw_texture_rect(environment,field,false)
+		if not motion_reduced:draw_motes(field)
 	if has_hd_map:
 		draw_texture_rect(scene_render,MAP_ART_RECT,false)
 	# Raised battlefield slab, with separate ground, paths and high platforms.
@@ -190,20 +213,31 @@ func _draw():
 	var range_list: Array = []
 	var valid: Array = []
 	if deployment_id!="":
-		valid=sim.valid_deploy_cells(deployment_id)
+		var key=deployment_id+":"+str(sim.next_uid)+":"+str(sim.heroes.size())
+		if key!=valid_key:
+			valid_key=key
+			valid_cells=sim.available_cells(deployment_id)
+		valid=valid_cells
 		var c=chosen_cell if chosen_cell.x>=0 else hovered
 		range_list=sim.range_cells(deployment_id,c,facing)
 	else:
 		for h in sim.heroes:
 			if h.uid==selected_uid:
-				for yy in 11:
-					for xx in 15:
-						if sim.in_range(h,Vector2(xx,yy)): range_list.append(Vector2i(xx,yy))
-	for y in 11:
+				var key=str(h.uid)+":"+str(h.skill_left>0)+":"+str(h.dir)
+				if key!=selected_key:
+					selected_key=key
+					selected_cells.clear()
+					for yy in 11:
+						for xx in 15:
+							if sim.in_range(h,Vector2(xx,yy)):selected_cells.append(Vector2i(xx,yy))
+				range_list=selected_cells
+				break
+	for y in (11 if not has_hd_map or deployment_id!="" or not range_list.is_empty() else 0):
 		for x in 15:
 			var c = Vector2i(x,y)
+			if has_hd_map and c not in valid and c not in range_list and c!=hovered:continue
 			var road = roads.has(c); var high=highs.has(c)
-			var noise = sin(x*36.1+y*16.9)*0.025
+			var noise = 0.0 if has_hd_map else sin(x*36.1+y*16.9)*0.025
 			var color=palette[1] if road else palette[0]
 			color=color.lightened(noise)
 			var p=local_point(Vector2(c))
@@ -233,13 +267,27 @@ func _draw():
 				draw_polyline(cell_poly(c,10 if high else 0)+PackedVector2Array([cell_poly(c,10 if high else 0)[0]]),Color(0.4,0.86,0.66,0.55),1)
 			if c in range_list:
 				draw_colored_polygon(cell_poly(c,10 if high else 0),Color(0.85,0.72,0.35,0.28))
-			if c==hovered and deployment_id!="":
+			if c==hovered and deployment_id!="" and c in valid:
 				draw_polyline(cell_poly(c,10 if high else 0)+PackedVector2Array([cell_poly(c,10 if high else 0)[0]]),Color("f5e2b0"),2)
-	# Route arrows are an optional tactical overlay, not a substitute for paths.
 	if show_routes:
 		for route in map_data.routes.values():
 			for i in route.size()-1:
-				draw_line(local_point(Vector2(route[i][0],route[i][1])),local_point(Vector2(route[i+1][0],route[i+1][1])),Color(0.9,0.73,0.4,0.48),2)
+				var a=local_point(Vector2(route[i][0],route[i][1]))
+				var b=local_point(Vector2(route[i+1][0],route[i+1][1]))
+				var vec=(b-a).normalized()
+				var count=maxi(1,roundi(a.distance_to(b)/43))
+				for j in count:
+					var t=(j+(0.5 if motion_reduced else fposmod(animation_time*0.85,1.0)))/count
+					var p=a.lerp(b,t)
+					for sign_dir in [-1,1]:
+						draw_line(p-vec*6+vec.orthogonal()*5*sign_dir,p,Color("ffefb5"),2.2,true)
+	for r in ripples:
+		var life=float(r.age)/0.55
+		var p=local_point(r.pos)
+		draw_set_transform(p,0,Vector2(1,0.58))
+		draw_arc(Vector2.ZERO,12+42*sqrt(life),0,TAU,36,Color(r.col,1-life),2.4)
+		draw_set_transform(Vector2.ZERO)
+		glow(p-Vector2(0,17),56,Color(r.col,0.45*(1-life)))
 	var entities: Array=[]
 	for d in ([] if has_hd_map else decorations): entities.append({"kind":"decor","pos":Vector2(d.cell),"d":d})
 	for h in sim.heroes: entities.append({"kind":"hero","pos":h.pos,"d":h})
@@ -258,7 +306,7 @@ func _draw():
 			continue
 		var friendly=v.kind=="hero"
 		var is_boss=not friendly and str(d.id).ends_with("7")
-		var s=0.57 if friendly else 0.74 if is_boss else 0.48
+		var s=0.67 if friendly else 0.87 if is_boss else 0.56
 		if friendly and highs.has(d.cell): p.y-=10
 		var foot=p
 		draw_set_transform(p,0,Vector2(1,0.35))
@@ -274,23 +322,36 @@ func _draw():
 			var action=actor_poses[d.uid]
 			pose=str(action.kind);elapsed=float(action.duration)-float(action.remaining);duration_override=float(action.duration)
 			actor_direction=int(action.get("dir",actor_direction))
-		draw_actor_animation(str(d.id),friendly,pose,actor_direction,elapsed,looping,p,s,Color.WHITE,duration_override)
+		var hit=float(hurt_flashes.get(d.uid,0.0))*3.3
+		if not motion_reduced and not looping and pose=="attack":
+			p+=Vector2.from_angle(actor_direction*PI/2)*sin(PI*clampf(elapsed/duration_override,0,1))*(3.0 if friendly else 4.5)
+		draw_actor_animation(str(d.id),friendly,pose,actor_direction,elapsed,looping,p,s,Color(1+hit,1+hit*0.65,1+hit*0.5),duration_override)
 		if friendly:
 			var directions=[Vector2.RIGHT,Vector2.DOWN,Vector2.LEFT,Vector2.UP]
 			var vec=directions[int(d.dir)]
-			draw_line(foot,foot+vec*18,Color("d0dd9c"),2)
+			var tip=foot+vec*17
+			draw_colored_polygon(PackedVector2Array([tip+vec*5,tip-vec*3+vec.orthogonal()*4,tip-vec*3-vec.orthogonal()*4]),Color("ffefb6"))
 			if d.uid==selected_uid:
 				draw_arc(foot,22,0,TAU,32,Color("f0d796"),2)
 			if d.skill_left>0:
 				draw_arc(foot,24,animation_time,animation_time+5,24,Color("99dfbc"),2)
 			elif d.skill_cd<=0:
-				draw_circle(p+Vector2(18,-45),3,Color("efce7d"))
+				var mark=p+Vector2(21,-51)
+				glow(mark,14,Color(1,0.77,0.23,0.8))
+				draw_colored_polygon(PackedVector2Array([mark+Vector2(0,-6),mark+Vector2(4,0),mark+Vector2(0,6),mark-Vector2(4,0)]),Color("ffe394"))
 		var bar_width=54 if is_boss else 32
 		var hp_ratio=clampf(float(d.hp)/float(d.max_hp),0,1)
-		var hp_pos=p+Vector2(-bar_width/2.0,-65 if is_boss else -54 if friendly else -44)
+		var hp_pos=p+Vector2(-bar_width/2.0,-76 if is_boss else -61 if friendly else -51)
 		draw_rect(Rect2(hp_pos,Vector2(bar_width,4)),Color("0b1715"))
 		draw_rect(Rect2(hp_pos,Vector2(bar_width*hp_ratio,4)),Color("8ad4a5") if friendly else Color("e18c78"))
-		if sim.shield_total(d)>0: draw_line(hp_pos+Vector2(0,-3),hp_pos+Vector2(bar_width*minf(1,sim.shield_total(d)/d.max_hp),-3),Color("9ce2e9"),2)
+		if friendly:
+			var definition=sim.hero_defs[d.id]
+			var recharging=maxf(1,float(definition.skill_cd if d.skill_started>=0 else definition.initial_cd))
+			var ready=clampf(1.0-d.skill_cd/recharging,0.0,1.0)
+			if d.skill_left>0:ready=clampf(d.skill_left/maxf(0.1,definition.skill_duration),0.0,1.0)
+			draw_rect(Rect2(hp_pos+Vector2(0,4),Vector2(bar_width,3)),Color("091b21"))
+			draw_rect(Rect2(hp_pos+Vector2(0,5),Vector2(bar_width*ready,2)),Color("ffdc87") if d.skill_left>0 or d.skill_cd<=0 else Color("72c6f8"))
+		if not d.shields.is_empty() and sim.shield_total(d)>0: draw_line(hp_pos+Vector2(0,-3),hp_pos+Vector2(bar_width*minf(1,sim.shield_total(d)/d.max_hp),-3),Color("9ce2e9"),2)
 		for status in d.get("statuses",[]):
 			if status.kind in ["freeze","stun","root"]: draw_arc(foot,19,0,TAU,20,Color("a1dfeb"),2)
 		if friendly and not d.blocked.is_empty():
@@ -302,6 +363,7 @@ func _draw():
 			var engaged=device.get("active",false) or device.get("suppressed",false)
 			match key:
 				"lamps":
+					if engaged:glow(p-Vector2(0,23),90,Color(1,0.85,0.35,0.57))
 					draw_rect(Rect2(p-Vector2(3,26),Vector2(6,28)),Color("698477"))
 					draw_circle(p-Vector2(0,27),7,Color("efdc92") if engaged else Color("6e7a65"))
 					if engaged: draw_circle(p-Vector2(0,27),16,Color(1,0.9,0.5,0.15))
@@ -310,13 +372,17 @@ func _draw():
 					draw_rect(Rect2(p-Vector2(12,27),Vector2(24,30)),Color("71827e"))
 					glyph(("OFF" if engaged else "SEAL") if locale=="en" else ("静" if engaged else "封"),p+Vector2(-7,-8),14,Color("c6d8bd"))
 				"fissures":
-					draw_line(p-Vector2(15,5),p+Vector2(14,7),Color("dc987c"),4)
+					var crack=PackedVector2Array([p+Vector2(-21,-11),p+Vector2(-6,-9),p+Vector2(-9,-4),p+Vector2(7,-7),p+Vector2(4,1),p+Vector2(22,4)])
+					glow(p,46,Color(1,0.19,0.06,0.7) if not engaged else Color(0.3,1,0.86,0.48))
+					draw_polyline(crack,Color("391e29"),7)
+					draw_polyline(crack,Color("ffae63") if not engaged else Color("72e8c6"),2)
 				"bog": draw_bog(p,c[0]*7+c[1]*13)
 				"veins":
 					for i in 3: draw_line(p+Vector2(i*6-9,0),p+Vector2(i*6-7,-12-i*3),Color("79c8b0"),3)
 	for heart in sim.core_states:
 		var core_pos=local_point(Vector2(heart.cell))
 		var pulse=0.80+sin(animation_time*2.0)*0.12
+		glow(core_pos-Vector2(0,24),67,Color(0.32,1,0.76,pulse*0.76))
 		draw_set_transform(core_pos,0,Vector2(1,0.55))
 		draw_circle(Vector2.ZERO,27,Color(0.40,0.83,0.62,0.13*pulse))
 		draw_arc(Vector2.ZERO,28,0,TAU,40,Color("92d6b2"),3)
@@ -327,15 +393,30 @@ func _draw():
 		if sim.core_states.size()>1:label+="  %d/%d"%[heart.hp,heart.max_hp]
 		var width=font.get_string_size(label,HORIZONTAL_ALIGNMENT_LEFT,-1,12).x if font else 60
 		glyph(label,core_pos+Vector2(-width/2,24),12,Color("d2efd1"))
+	var incoming=sim.incoming_wave()
+	var approaching=sim.wave_routes.get(incoming.get("wave",0),[])
+	if show_routes:
+		for route_name in sim.air_route_ids:
+			if route_name not in approaching and not (sim.wave==0 and route_name in sim.wave_routes.get(1,[])):continue
+			var route=sim.routes[route_name]
+			for n in range(1,route.size()):
+				var a=local_point(route[n-1])-Vector2(0,13)
+				var b=local_point(route[n])-Vector2(0,13)
+				draw_dashed_line(a,b,Color("b9e7ff"),2,5.0)
 	for route_name in map_data.routes:
 		var c=map_data.routes[route_name][0]; var p=local_point(Vector2(c[0],c[1]))
-		draw_arc(p,20,0,TAU,24,Color("e29475"),2)
+		if route_name in approaching:
+			var pulse=0.65 if motion_reduced else 0.55+0.25*sin(animation_time*4)
+			glow(p,52,Color(1,0.38,0.09,pulse))
+			draw_arc(p,23+pulse*3,0,TAU,36,Color(1,0.68,0.38,pulse),2)
+		draw_circle(p,17,Color("462727"))
+		draw_arc(p,19,0,TAU,24,Color("ff946e"),2)
 		glyph(route_name,p+Vector2(-5,5),16,Color("f6c29c"))
 	for effect in sim.effects: draw_effect(effect)
 	for ghost in death_ghosts:
 		var p=local_point(ghost.pos)
 		if ghost.friendly and highs.has(Vector2i(ghost.pos)):p.y-=10
-		var s=0.57 if ghost.friendly else 0.74 if str(ghost.id).ends_with("7") else 0.48
+		var s=0.67 if ghost.friendly else 0.87 if str(ghost.id).ends_with("7") else 0.56
 		var alpha=1.0-clampf((ghost.age/ghost.duration-0.65)/0.35,0,1)
 		draw_actor_animation(ghost.id,ghost.friendly,"death",int(ghost.dir),float(ghost.age),false,p,s,Color(1,1,1,alpha),float(ghost.duration))
 	if show_routes or deployment_id!="":
@@ -353,66 +434,23 @@ func _draw():
 
 	if deployment_id!="": draw_deploy_ghost()
 
-func draw_landscape_extension():
-	var local_rect=Rect2(transform.affine_inverse()*display_rect.position,display_rect.size/scale)
-	var base=palette[0].darkened(0.12)
-	draw_rect(local_rect,base)
-	# Broad horizontal atmosphere layers keep the entire viewport part of the scene.
-	for band in 22:
-		var top=local_rect.position.y+local_rect.size.y*band/22.0
-		var glow=sin((band+0.5)*PI/22.0)*0.045
-		draw_rect(Rect2(local_rect.position.x,top,local_rect.size.x,local_rect.size.y/22.0+1),palette[2]*Color(1,1,1,glow))
-	for side in [-1,1]:
-		var boundary=MAP_ART_RECT.position.x if side<0 else MAP_ART_RECT.end.x
-		var outer=local_rect.position.x if side<0 else local_rect.end.x
-		var width=absf(outer-boundary)
-		if width<2: continue
-		# Layered silhouettes are scenery only; no duplicate routes or deployment tiles.
-		for layer in 3:
-			var contour=PackedVector2Array()
-			contour.append(Vector2(boundary,local_rect.end.y))
-			for j in 13:
-				var x=boundary+side*width*j/12.0
-				var y=MAP_ART_RECT.position.y+250+layer*74+sin(j*1.31+side+layer*2.4)*30
-				contour.append(Vector2(x,y))
-			contour.append(Vector2(outer,local_rect.end.y))
-			draw_colored_polygon(contour,palette[1].darkened(0.45+layer*0.13))
-		var scenery_count=maxi(3,int(width/48))
-		for j in scenery_count:
-			var fraction=(j+0.45)/float(scenery_count)
-			var x=boundary+side*width*fraction
-			var y=MAP_ART_RECT.position.y+225+fposmod(j*137.3+side*37,280)
-			var p=Vector2(x,y)
-			var height=36+fposmod(j*31.7,65)
-			var col=palette[0].darkened(0.14+fraction*0.45)
-			if map_data.id in ["cave","rift"]:
-				draw_colored_polygon(PackedVector2Array([p+Vector2(-17,15),p+Vector2(-12,-height*0.65),p+Vector2(1,-height),p+Vector2(17,-height*0.4),p+Vector2(19,15)]),col)
-				draw_line(p+Vector2(1,-height),p+Vector2(5,8),palette[2]*Color(1,1,1,0.18),2)
-			elif map_data.id=="grave":
-				draw_rect(Rect2(p+Vector2(-13,-height),Vector2(26,height+20)),col)
-				draw_line(p+Vector2(-13,-height),p+Vector2(13,-height),palette[2]*Color(1,1,1,0.15),2)
-			else:
-				draw_line(p+Vector2(0,12),p+Vector2(2,-height),col,7)
-				for branch in 4:
-					var q=p+Vector2(1,-height+branch*18)
-					var breadth=16+branch*7
-					draw_colored_polygon(PackedVector2Array([q+Vector2(0,-28),q+Vector2(-breadth,15),q+Vector2(breadth,15)]),col)
-			if map_data.id=="marsh":
-				draw_set_transform(p+Vector2(0,16),0,Vector2(1,0.2))
-				draw_arc(Vector2.ZERO,24,0,TAU,20,palette[2]*Color(1,1,1,0.1),1)
-				draw_set_transform(Vector2.ZERO)
-		# Slow drifting lights provide atmosphere on the decorative flanks.
-		for j in 9:
-			var p=Vector2(boundary+side*width*fposmod(j*0.137+0.08,1),MAP_ART_RECT.position.y+80+fposmod(j*83.0-animation_time*3.0,440))
-			var alpha=0.12+0.12*sin(animation_time*0.7+j*1.8)
-			draw_circle(p,4,palette[2]*Color(1,1,1,alpha*0.2))
-			draw_circle(p,1,palette[2]*Color(1,1,1,alpha))
+func glow(p: Vector2, radius: float, color: Color):
+	if halo:draw_texture_rect(halo,Rect2(p-Vector2.ONE*radius,Vector2.ONE*radius*2),false,color)
+
+func draw_motes(field: Rect2):
+	var light=Color("ffc079") if map_data.id=="rift" else Color("99eaff") if map_data.id in ["forest","grave"] else Color("effb9b")
+	for i in 47:
+		var t=animation_time*(0.5+fposmod(i*0.71,0.6))
+		var p=field.position+Vector2(fposmod(i*223.61+sin(i+t)*14,field.size.x),fposmod(i*93.43-t*16,field.size.y))
+		var alpha=0.43+0.35*sin(t*1.6+i)
+		glow(p,10,Color(light,alpha*0.48))
+		draw_rect(Rect2(p,Vector2(2,2)),Color(light,alpha))
 
 func draw_deploy_ghost():
 	var local_pointer=transform.affine_inverse()*pointer
 	var p=local_pointer if dragging else local_point(Vector2(chosen_cell)) if chosen_cell.x>=0 else local_pointer
 	if chosen_cell.x>=0 and highs.has(chosen_cell): p.y-=10
-	var valid=chosen_cell.x>=0 or hovered in sim.valid_deploy_cells(deployment_id)
+	var valid=chosen_cell.x>=0 or hovered in valid_cells
 	draw_set_transform(p,0,Vector2(1,0.4));draw_circle(Vector2.ZERO,22,Color(0.45,0.9,0.7,0.3));draw_set_transform(Vector2.ZERO)
 	draw_actor_animation(deployment_id,true,"idle",facing,animation_time,true,p,0.65,Color(1,1,1,0.95) if valid else Color(1,0.55,0.45,0.7))
 	if choosing_facing:
@@ -429,19 +467,27 @@ func receive_event(event: Dictionary):
 	if kind in ["attack","enemy_attack"] and event.has("from"):
 		var units=sim.heroes if kind=="attack" else sim.enemies
 		for unit in units:
-			if unit.pos.distance_to(event.from)<0.15:
+			if (unit.uid==event.uid if event.get("uid",-1)>=0 else unit.pos.distance_to(event.from)<0.15):
 				play_actor_pose(unit,kind=="attack","attack")
 				if kind=="enemy_attack":
 					var offset=event.to-event.from
 					moving_directions[unit.uid]=(0 if offset.x>=0 else 2) if absf(offset.x)>absf(offset.y) else (1 if offset.y>=0 else 3)
 					actor_poses[unit.uid].dir=moving_directions[unit.uid]
 				break
+	if kind=="hurt" and not motion_reduced:hurt_flashes[event.uid]=0.135
+	if kind in ["deploy","skill","device"] and event.has("pos") and not motion_reduced:
+		ripples.append({"age":0.0,"pos":event.pos,"col":Color("ffe39c") if kind=="skill" else Color("8efada")})
 	if kind=="hurt" and not actor_poses.has(event.uid):play_actor_pose({"uid":event.uid,"id":event.id},bool(event.get("hero",false)),"hurt")
 	if kind=="skill":play_actor_pose({"uid":event.uid,"id":event.id},true,"skill")
+	if kind=="leak":
+		last_positions.erase(event.uid);last_moved.erase(event.uid);moving_directions.erase(event.uid)
+		hurt_flashes.erase(event.uid);actor_poses.erase(event.uid)
 	if kind in ["death","hero_death","retreat"]:
 		var clip=animation_clip(str(event.id),kind!="death","death")
 		death_ghosts.append({"id":str(event.id),"pos":event.pos,"friendly":kind!="death","age":0.0,"duration":float(clip.get("duration",0.7)),"dir":event.get("dir",moving_directions.get(event.get("uid",-1),0))})
-		actor_poses.erase(event.get("uid",-1))
+		var uid=event.get("uid",-1)
+		actor_poses.erase(uid);last_positions.erase(uid);last_moved.erase(uid)
+		moving_directions.erase(uid);hurt_flashes.erase(uid)
 
 func draw_bog(p: Vector2,seed_value: float):
 	var t=animation_time+seed_value
@@ -480,7 +526,7 @@ func draw_effect(effect: Dictionary):
 			draw_line(tip-unit*18,tip,Color(0.95,0.93,0.7,alpha),2)
 			draw_line(tip-unit*30,tip-unit*18,Color(0.65,0.91,0.82,alpha*0.4),3)
 			draw_colored_polygon(PackedVector2Array([tip+unit*4,tip-unit*3+unit.orthogonal()*3,tip-unit*3-unit.orthogonal()*3]),Color(0.9,1,0.93,alpha))
-		elif kind in ["slash","enemy_attack","hit"]:
+		elif kind in ["slash","enemy_attack","enemy_skill","hit"]:
 			var angle=unit.angle()
 			for j in 3:
 				var c=col; c.a=alpha*(0.8-j*0.2)
@@ -498,7 +544,8 @@ func draw_effect(effect: Dictionary):
 				draw_circle(trail,5-j*0.5,c)
 			if kind=="heal":
 				draw_arc(b,14+phase*10,0,TAU,28,Color(0.7,0.98,0.65,alpha*0.6),2)
-		if phase>0.5:
+		if phase>0.5 and not motion_reduced:
+			glow(b,35+12*phase,Color(col,alpha))
 			for j in 6:
 				var angle=j*TAU/6+0.3
 				var q=b+Vector2.from_angle(angle)*(phase-0.5)*30

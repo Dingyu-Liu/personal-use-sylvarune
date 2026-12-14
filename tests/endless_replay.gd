@@ -9,13 +9,12 @@ func _initialize():
 	# These eight heroes are legitimately available after campaign 1-5.
 	var squad=["A1","D1","H1","F1","S1","W1","A2","W2"]
 	service.start_endless(squad);service.profile.endless.seed=20261202
-	var layouts={"cave":[["A1",11,7,3],["D1",10,5,2],["H1",8,6,0],["F1",9,7,3],["S1",7,4,0],["W1",10,6,3],["A2",5,4,0],["W2",10,7,3]],"marsh":[["A1",12,6,3],["D1",11,5,2],["H1",11,4,1],["F1",13,4,2],["S1",9,4,0],["W1",12,5,2],["A2",7,6,3],["W2",10,5,2]],"forest":[["A1",11,4,0],["D1",12,5,1],["H1",13,4,1],["F1",11,7,0],["S1",9,7,0],["W1",13,5,2],["A2",7,7,0],["W2",12,6,1]],"grave":[["D1",10,7,1],["F1",9,7,0],["H1",12,7,2],["A1",12,4,1],["S1",9,4,0],["W1",10,6,1],["A2",7,7,0],["W2",13,7,1]],"rift":[["D1",11,5,3],["H1",11,6,0],["F1",10,4,1],["W1",12,7,1],["A1",13,4,1],["S1",9,7,0],["A2",7,5,0],["W2",12,5,1]]}
 	var report=[]
 	for n in range(1,31):
 		var run=service.profile.endless
 		var stage=service.make_endless(n,run.seed,run)
 		var sim=Sim.new();sim.setup(config,stage,squad,run.buffs,run.seed+n,run.core);sim.start()
-		var commands=layouts[stage.map_id]
+		var commands=preload("res://tests/route_strategy.gd").plan(sim,["A1","D1","A2","F1","H1","W1","S1","W2"])
 		for tick in range(20000):
 			for c in commands:
 				var exists=false

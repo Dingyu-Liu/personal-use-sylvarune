@@ -183,12 +183,14 @@ func run():
 		check(outcome.ok,"combat fixture deploys "+fixture[0])
 		if outcome.ok:game.sim.set_auto(outcome.uid,true)
 	game.sim.start()
+	var walked=false
 	for i in 1600:
 		game.sim.step();real_events();game.view.animation_paused=false;game.view._process(.05)
 		if i%30==0:await frame()
+		walked=walked or not game.view.last_moved.is_empty()
 	for kind in ["attack","hurt","skill","death"]:check(int(seen.get(kind,0))>0,"real simulation emits "+kind+" with delivered animations")
 	for kind in ["attack","hurt","skill"]:check(int(observed_poses.get(kind,0))>0,"real "+kind+" event starts delivered pose")
-	check(not game.view.moving_directions.is_empty(),"real movement updates four-direction walking")
+	check(walked,"real movement updates four-direction walking")
 	var hero=game.find_hero("A1")
 	check(not hero.is_empty(),"removal fixture hero survived")
 	if not hero.is_empty():

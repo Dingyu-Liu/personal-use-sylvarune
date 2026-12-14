@@ -3,12 +3,21 @@ const Sim = preload("res://game/simulation/battle_sim.gd")
 const Progress = preload("res://game/services/progress_store.gd")
 const View = preload("res://game/presentation/battle_view.gd")
 const Archive = preload("res://game/ui/archive_view.gd")
-const BG = Color("091c1b")
+const Camp = preload("res://game/ui/camp_view.gd")
+const BIOMES=["cave","marsh","forest","grave","rift"]
+const BG = Color("081b20")
+var camp=Camp.new()
+var panel_styles: Dictionary={}
+var localized: Dictionary={}
+var last_size=Vector2.ZERO
+var last_screen=""
+var indicator_cache={}
+var next_wave_flash=0.0
 const PANEL = Color("102b28")
 const LINE = Color("36564a")
-const WHITE = Color("e5ebd8")
-const MUTED = Color("8aa89b")
-const GOLD = Color("d9bd7d")
+const WHITE = Color("f2f1df")
+const MUTED = Color("adbfba")
+const GOLD = Color("efce8b")
 const MINT = Color("9bd2ad")
 var content: Dictionary
 var store
@@ -46,6 +55,8 @@ var locale = "en"
 var translations: Dictionary = {}
 var preparation = false
 var preparation_endless = false
+var preview_layout := ""
+var preview_terrain: Texture2D
 var prepare_return = "campaign"
 var drag_phase = ""
 var drag_origin = Vector2.ZERO
@@ -110,8 +121,10 @@ func _ready():
 	update_layout()
 	if ResourceLoader.exists("res://game/services/audio_manager.gd"):
 		audio=load("res://game/services/audio_manager.gd").new(); add_child(audio)
-		for bus in store.profile.settings: audio.set_volume(bus,float(store.profile.settings[bus]))
+		for bus in store.profile.settings: audio.set_volume(bus,float(store.profile.settings[bus]),false)
+		audio.select_score(store.profile.get("classic_score",false))
 		audio.start_music("camp")
+		audio.set_environment("forest")
 	feedback_layer=Node2D.new();feedback_layer.z_index=100;add_child(feedback_layer)
 	feedback_layer.draw.connect(draw_feedback)
 	DisplayServer.window_set_title("SylvaRune · Oath of the Forest")
@@ -143,6 +156,7 @@ func mobile_back():
 func _process(delta):
 	if "--smoke-exit" in OS.get_cmdline_user_args() and Engine.get_process_frames()>15 and not quitting: quit_safely()
 	clock_time+=delta
+	next_wave_flash=maxf(0.0,next_wave_flash-delta)
 	update_presentation(delta)
 	update_layout()
 	archives.sync_visibility(self)
@@ -164,9 +178,13 @@ func _process(delta):
 func handle_event(event: Dictionary):
 	var kind=str(event.get("type",event.get("kind","")))
 	if view and view.has_method("receive_event"): view.receive_event(event)
-	if kind=="wave": toast(tr_text("第 %d 波敌军抵达")%sim.wave)
+	if kind=="wave":
+		next_wave_flash=1.35
+		if audio:audio.play_sfx("spawn")
 	if kind=="warning": toast(str(event.get("message",event.get("text",tr_text("危险预警：留意战场标记")))))
 	if kind=="boss_phase": toast(str(event.get("text",tr_text("首领进入下一阶段"))))
+	if audio and kind=="enemy_attack":audio.play_sfx("shield")
+	if audio and kind in ["warning","boss_phase"]:audio.play_sfx("boss_cast")
 	if audio and kind=="attack": audio.play_sfx({"slash":"melee","frost":"ice","sniper":"crossbow","magic":"wind"}.get(event.effect,event.effect))
 	if audio and kind in ["deploy","skill","leak","hero_death","retreat","device"]: audio.play_sfx({"skill":"buff","leak":"core_hit","device":"buff","hero_death":"death"}.get(kind,kind))
 func _unhandled_input(event):
@@ -209,6 +227,7 @@ func _unhandled_input(event):
 			if event.keycode==KEY_R and picked!="": direction=(direction+1)%4
 			if event.keycode==KEY_ENTER and pending_cell.x>=0: confirm_deploy()
 			if event.keycode==KEY_TAB: speed=3-speed
+			if event.keycode==KEY_N:call_wave()
 			if event.keycode==KEY_Q and selected_uid>=0: use_skill()
 			if event.keycode>=KEY_0 and event.keycode<=KEY_9:
 				var i=9 if event.keycode==KEY_0 else event.keycode-KEY_1
@@ -280,17 +299,23 @@ func paragraph(value: String,p: Vector2,width: float,size: int=16,color: Color=M
 	if line!="": text_at(line,Vector2(p.x,y),size,color); y+=line_height
 	return y
 func panel(rect: Rect2,color: Color=PANEL,border: Color=LINE):
-	var sb=StyleBoxFlat.new(); sb.bg_color=color; sb.border_color=border; sb.set_border_width_all(1); sb.set_corner_radius_all(8)
-	draw_style_box(sb,rect)
+	var key=Vector2i(color.to_rgba32(),border.to_rgba32())
+	if not panel_styles.has(key):
+		if panel_styles.size()>=128:panel_styles.clear()
+		var sb=StyleBoxFlat.new()
+		sb.bg_color=color;sb.border_color=border
+		sb.set_border_width_all(1);sb.set_corner_radius_all(4)
+		panel_styles[key]=sb
+	draw_style_box(panel_styles[key],rect)
 func button(label: String,rect: Rect2,action: Callable,primary: bool=false,enabled: bool=true,small: bool=false):
 	label=tr_text(label)
 	var hovered=rect.has_point(mouse) and enabled
-	var fill=Color("b8ce9b") if primary else Color("21463a") if hovered else Color("17352f")
+	var fill=(Color("ffe6ad") if hovered else Color("eccc8e")) if primary else Color("2b594a") if hovered else Color("163733ed")
 	if not enabled: fill=Color("122823")
 	panel(rect,fill,GOLD if primary else Color("62816a") if hovered else LINE)
 	var size=15 if small else 18
 	while font.get_string_size(label,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>rect.size.x-16 and size>10: size-=1
-	var c=(BG if primary else WHITE) if enabled else Color("6e887a")
+	var c=(BG if primary else WHITE) if enabled else Color("849b95")
 	var w=font.get_string_size(label,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x
 	text_at(label,rect.position+Vector2((rect.size.x-w)*0.5,(rect.size.y+size)*0.5-3),size,c)
 	buttons.append({"rect":rect,"action":action,"enabled":enabled})
@@ -350,7 +375,7 @@ func header(subtitle: String):
 func _draw():
 	buttons.clear()
 	text_scroll_rects.clear()
-	if screen!="battle":draw_rect(Rect2(0,0,1440,900),BG)
+	if screen not in ["battle","camp"]:draw_rect(Rect2(-position,battle_size()),Color(0.015,0.072,0.083,0.80))
 	match screen:
 		"camp": draw_camp()
 		"campaign": draw_campaign()
@@ -365,58 +390,15 @@ func _draw():
 	if notification_left>0:
 		if screen=="battle":
 			if not battle_has_modal() and picked=="":
-				var width=minf(1000,battle_size().x-380)
+				var width=minf(850,battle_size().x-585)
 				panel(Rect2((battle_size().x-width)/2,battle_size().y-165,width,30),Color("254338"),GOLD)
 				text_fitted(notification,Vector2((battle_size().x-width)/2+12,battle_size().y-144),width-24,14,WHITE)
 		else:
 			panel(Rect2(440,20,560,44),Color("254338"),GOLD)
 			text_fitted(notification,Vector2(460,48),520,15,WHITE)
 func draw_camp():
-	var backdrop=tex("res://assets/hd/maps/forest/background.png")
-	var hd_backdrop=backdrop!=null
-	if not backdrop: backdrop=tex("res://assets/art/maps/forest/chapter.png")
-	if backdrop: draw_texture_rect(backdrop,Rect2(0,88,1440,825),false,Color(0.6,0.72,0.65,0.30))
-	# Layered forest silhouettes and original full-size character portraits.
-	for i in (0 if hd_backdrop else 25):
-		var x=fmod(i*107.7,1440); var y=300+fmod(i*61.3,360)
-		var col=Color("13382d") if i%2==0 else Color("102c27")
-		draw_rect(Rect2(x,y,12,480),col)
-		for j in 4: draw_colored_polygon(PackedVector2Array([Vector2(x-75+j*12,y+100+j*65),Vector2(x+6,y-55+j*65),Vector2(x+85-j*12,y+100+j*65)]),col)
-	for i in 30:
-		var p=Vector2(fmod(i*213.3+clock_time*3,1440),150+fmod(i*73.7+sin(clock_time+i)*8,620))
-		draw_circle(p,1.5,Color(0.7,0.85,0.56,0.35+0.2*sin(clock_time+i)))
-	header(tr_text("守林者营地"))
-	tag(tr_text("塔防 · 本机试玩版"),Vector2(66,135))
-	text_at(tr_text("当森林呼唤，"),Vector2(66,229),44,WHITE,true)
-	text_at(tr_text("你就是最后的防线。"),Vector2(66,295),44,WHITE,true)
-	paragraph(tr_text("集结六族守林者，在风雨与符火之间筑起防线。\n读懂路线，布置朝向，让每一次技能都恰逢其时。"),Vector2(70,347),670,19,MUTED,31)
-	var stars=0
-	for v in store.profile.stars.values(): stars+=int(v)
-	text_at(tr_text("05 章     /     25 场战役     /     18 位守林者"),Vector2(70,454),17,GOLD)
-	button(tr_text("继续主线   →"),Rect2(70,493,245,58),func(): practice=false; go("campaign"),true)
-	button(tr_text("自由演练"),Rect2(332,493,185,58),func(): practice=true; go("campaign"))
-	button(tr_text("守林者与编队"),Rect2(534,493,210,58),func(): go("roster"))
-	button("Character gallery" if locale=="en" else "角色总览",Rect2(70,580,325,54),func():go("characters"))
-	button("Story archive" if locale=="en" else "剧情总览",Rect2(410,580,334,54),func():go("stories"))
-	text_at("All portraits & stories open to read" if locale=="en" else "所有立绘与故事均可预览 · 无需解锁",Vector2(74,665),16,MUTED)
-	portrait("D1",Rect2(800,285,190,290),false,1.0,true)
-	portrait("A1",Rect2(920,183,280,385),false,1.0,true)
-	portrait("F1",Rect2(1145,293,180,275),false,1.0,true)
-	text_at(tr_text("LUMI  /  林间来信"),Vector2(880,610),13,GOLD)
-	paragraph(tr_text("“路还没断。把灯举起来，我们一起守住它。”"),Vector2(880,641),455,18,WHITE,27)
-	var card_y=704
-	panel(Rect2(64,card_y,408,138)); tag("ROGUELITE",Vector2(88,card_y+19))
-	text_at(tr_text("无尽守望"),Vector2(88,card_y+73),26,WHITE,true)
-	var endless_open=int(store.profile.stars.get("1-5",0))>0
-	button(tr_text("继续远征") if store.profile.endless.get("active",false) else tr_text("启程") if endless_open else tr_text("通关 1-5 解锁"),Rect2(283,card_y+79,164,40),func(): enter_endless(),false,endless_open,true)
-	text_at(tr_text("五选二成长 · 每五关更换战场"),Vector2(88,card_y+130),11,MUTED)
-	panel(Rect2(492,card_y,407,138)); text_at(tr_text("敌情档案"),Vector2(516,card_y+49),25,WHITE,true)
-	text_at(tr_text("五大阵营 · 35 种敌人与首领"),Vector2(516,card_y+82),15,MUTED)
-	button(tr_text("查阅 →"),Rect2(752,card_y+89,122,34),func(): go("codex"),false,true,true)
-	panel(Rect2(919,card_y,457,138)); text_at(tr_text("守林手记"),Vector2(943,card_y+49),25,WHITE,true)
-	text_at(tr_text("已获 %d / 75 星    ·    解锁 %d / 18 人")%[stars,store.profile.unlocked.size()],Vector2(943,card_y+83),15,MUTED)
-	button(tr_text("查看 →"),Rect2(1230,card_y+89,122,34),func(): go("journal"),false,true,true)
-	text_at(tr_text("离线自动保存    ·    风雨与符火，与你同守    ·    无抽卡 / 无广告"),Vector2(65,878),12,Color("66877a"))
+	camp.draw(self)
+
 func draw_campaign():
 	header(tr_text("自由演练  /  全章节开放 · 不计进度") if practice else tr_text("主线战役  /  森林五部曲"))
 	text_at(tr_text("选择一道防线"),Vector2(52,146),32,WHITE,true)
@@ -424,15 +406,18 @@ func draw_campaign():
 	text_at(tr_text("演练可使用全部守林者；战斗数值与主线一致。") if practice else tr_text("首次通关获得守林印记，剧情推进解锁新伙伴。每一关都能重试。"),Vector2(53,182),17,MUTED)
 	for c in 5:
 		var x=48+c*272
-		panel(Rect2(x,220,254,603))
-		text_at("0%d"%(c+1),Vector2(x+20,267),30,GOLD,true)
-		text_at(chapter_names[c],Vector2(x+20,310),24,WHITE,true)
-		paragraph(chapter_subtitles[c],Vector2(x+20,340),215,14,MUTED,23)
+		var unlocked_chapter=practice or store.stage_open(c*5)
+		panel(Rect2(x,208,254,630),Color("0b2023ed"),GOLD if unlocked_chapter else LINE)
+		var picture=tex("res://assets/dawn/card_"+BIOMES[c]+".webp")
+		draw_texture_rect(picture,Rect2(x+2,210,250,125),false,Color.WHITE if unlocked_chapter else Color("949da8"))
+		draw_rect(Rect2(x+2,210,53,39),Color(0.03,0.07,0.11,0.85))
+		text_at("0%d"%(c+1),Vector2(x+12,238),21,GOLD,true)
+		text_fitted(chapter_names[c],Vector2(x+15,368),224,22,WHITE,true)
 		for local in 5:
-			var idx=c*5+local; var s=content.stages[idx]; var y=396+local*78
+			var idx=c*5+local; var s=content.stages[idx]; var y=393+local*85
 			var unlocked=practice or store.stage_open(idx)
 			var stars=int(store.profile.stars.get(s.id,0))
-			button("%s  %s"%[s.id,s.name],Rect2(x+15,y,224,50),func(): enter_stage(idx,practice),local==4,unlocked,true)
+			button("%s  %s"%[s.id,s.name],Rect2(x+15,y,224,50),func(): enter_stage(idx,practice),local==4 and unlocked,unlocked,true)
 			text_at("★".repeat(stars)+"☆".repeat(3-stars) if unlocked else tr_text("前一关通关后开放"),Vector2(x+24,y+68),12,GOLD if unlocked else MUTED)
 	text_at(tr_text("首领关额外目标：击败首领。首领进入树心即判失败。"),Vector2(52,868),15,GOLD)
 func squad_slot_rect(i: int) -> Rect2:
@@ -450,17 +435,39 @@ func flying(id: String) -> bool:
 	for card in flying_cards:
 		if card.id==id:return true
 	return false
+func role_ink(role: String) -> Color:
+	return {"射手":Color("96df9c"),"法师":Color("c5abf9"),"医疗":Color("82e4d9"),"盾卫":Color("91bff4"),"战士":Color("f69e7c"),"辅助":Color("edce7f")}.get(role,MINT)
 func draw_squad_card(id: String,rect: Rect2,compact: bool=false,dim: bool=false):
 	var h=hero_defs[id]
-	panel(rect,Color("17392f") if not dim else Color("102722"),GOLD if compact else LINE)
+	var ink=role_ink(h.role)
+	panel(rect,Color("0d2828").lerp(ink,0.16 if not dim else 0.035),GOLD if rect.has_point(mouse) else Color(ink,0.66 if compact else 0.35))
+	draw_rect(Rect2(rect.position+Vector2(1,1),Vector2(rect.size.x-2,3)),Color(ink,0.4 if dim else 0.95))
 	portrait(id,Rect2(rect.position+Vector2(8,4),Vector2(rect.size.x-16,69 if compact else 78)),false,0.25 if dim else 1.0)
 	text_fitted(tr_text(h.name.split("·")[0]),rect.position+Vector2(8,87 if compact else 98),rect.size.x-16,13 if compact else 16,MUTED if dim else WHITE)
 	text_fitted((str(int(h.deploy_cost))+" DP") if compact else tr_text(h.role)+" · "+str(int(h.deploy_cost))+" DP",rect.position+Vector2(8,104 if compact else 120),rect.size.x-16,11,MUTED)
+func set_relaxed(enabled: bool):
+	var previous=store.profile.get("story_assist",false)
+	if previous==enabled:return
+	store.profile.story_assist=enabled
+	if not store.save():
+		store.profile.story_assist=previous
+		toast(tr_text("保存失败，请重试"))
+		ui_sound("error")
+		return
+	queue_redraw()
+
 func draw_roster():
 	ensure_squad_edit()
 	header(tr_text("关卡预览与编队") if preparation else tr_text("守林者编队"))
 	text_at(tr_text("编入你的防线"),Vector2(48,137),29,WHITE,true)
-	text_at(tr_text("点击下方卡片加入，点击上方卡片移出。保存后开始游戏。"),Vector2(48,164),14,MUTED)
+	var relaxed=preparation and not preparation_endless and store.profile.get("story_assist",false)
+	var hint=tr_text("点击下方卡片加入，点击上方卡片移出。保存后开始游戏。")
+	if relaxed:
+		hint="+28 starting DP, faster recovery, +4 HP per heart and weaker enemies." if locale=="en" else "初始部署点 +28，回费更快，每个核心生命 +4，敌人减弱。"
+	text_fitted(hint,Vector2(48,164),586,14,MINT if relaxed else MUTED)
+	if preparation and not preparation_endless:
+		button("Standard" if locale=="en" else "标准",Rect2(650,119,140,44),func():set_relaxed(false),not relaxed,true,true)
+		button("Relaxed" if locale=="en" else "轻松",Rect2(798,119,150,44),func():set_relaxed(true),relaxed,true,true)
 	panel(Rect2(34,179,920,146),Color("0e2823"))
 	for i in 10:
 		var r=squad_slot_rect(i)
@@ -509,7 +516,16 @@ func draw_stage_preview():
 		return
 	text_fitted(battle_stage.id+"  /  "+tr_text(battle_stage.name),Vector2(x+20,153),386,22,WHITE,true)
 	var m=selected_map();var preview=Rect2(x+20,174,388,222)
-	var image=tex("res://assets/hd/levels/"+str(m.get("layout_id",""))+"/background.png")
+	# Canvas draw commands retain only a RID. Keep the current overlay alive through the frame.
+	var layout=str(m.get("layout_id",""))
+	if preview_layout!=layout:
+		preview_layout=layout
+		preview_terrain=load("res://assets/dawn/"+layout+".webp") if layout!="" else null
+	var image=preview_terrain
+	var scene=tex("res://assets/dawn/"+m.id+".webp")
+	if scene:
+		var src_size=scene.get_size()*Vector2(0.69,0.74)
+		draw_texture_rect_region(scene,preview,Rect2((scene.get_size()-src_size)*.5,src_size))
 	if not image:image=tex("res://assets/hd/maps/"+m.id+"/background.png")
 	if image:draw_texture_rect(image,preview,false)
 	var factor=preview.size/Vector2(960,550)
@@ -616,9 +632,18 @@ func draw_settings():
 	text_at(tr_text("Language / 语言"),Vector2(259,660),18,GOLD)
 	button("English",Rect2(482,634,180,40),func(): set_language("en"),locale=="en")
 	button(tr_text("简体中文"),Rect2(680,634,180,40),func(): set_language("zh"),locale=="zh")
-	text_at(tr_text("存档位置"),Vector2(259,705),13,GOLD)
-	paragraph(ProjectSettings.globalize_path("user://forest_defense_v1.json"),Vector2(259,732),900,14,MUTED,24)
-	text_at(("Landscape play · Pauses in background" if locale=="en" else "横屏游玩 · 切到后台自动暂停") if touch_controls else tr_text("窗口可缩放  ·  切到后台自动暂停"),Vector2(259,780),16,WHITE)
+	var classic=store.profile.get("classic_score",false)
+	text_at("Soundtrack" if locale=="en" else "配乐版本",Vector2(259,726),18,GOLD)
+	button("First Light" if locale=="en" else "林间初光",Rect2(482,699,180,42),func():choose_score(false),not classic)
+	button("Classic" if locale=="en" else "经典原声",Rect2(680,699,180,42),func():choose_score(true),classic)
+	var reduced=store.profile.get("reduce_motion",false)
+	button(("Less motion" if locale=="en" else "减少动态效果")+"  "+(("On" if reduced else "Off") if locale=="en" else ("开" if reduced else "关")),Rect2(895,699,266,42),func():store.profile.reduce_motion=not reduced;store.save(),reduced)
+	text_at(("Saved on this device   ·   Pauses in background" if locale=="en" else "本机自动存档  ·  切到后台自动暂停"),Vector2(259,780),15,MUTED)
+func choose_score(classic: bool):
+	store.profile.classic_score=classic
+	if audio:audio.select_score(classic)
+	store.save()
+
 func set_volume(bus: String,v: float):
 	store.profile.settings[bus]=v; store.save()
 	if audio: audio.set_volume(bus,v)
@@ -643,8 +668,10 @@ func launch_prepared(animate: bool=false):
 	else: start_battle(battle_stage,squad,{},12345+stage_index)
 func start_battle(stage: Dictionary,squad: Array,buffs: Dictionary,seed_value: int,core: int=-1):
 	notification_left=0;briefing_open=false;story_open=false;archives.hide_reader()
-	battle_stage=stage; sim=Sim.new(); sim.setup(content,stage,squad,buffs,seed_value,core)
+	battle_stage=stage; sim=Sim.new(); sim.setup(content,stage,squad,buffs,seed_value,core,store.profile.get("story_assist",false))
 	view.bind(sim,content); view.show_routes=true; view.visible=true
+	view.motion_reduced=store.profile.get("reduce_motion",false)
+	indicator_cache.clear();next_wave_flash=0.0
 	paused=true; speed=1; accumulator=0; picked=""; pending_cell=Vector2i(-1,-1); selected_uid=-1; inspected_enemy=-1; result={}
 	screen="battle";update_layout()
 	if audio:
@@ -661,22 +688,21 @@ func battle_field_rect() -> Rect2:
 	return Rect2(24,98,size.x-48,size.y-240)
 func update_layout():
 	var size=battle_size()
+	if last_screen==screen and last_size==size:return
+	last_screen=screen;last_size=size
 	position=Vector2.ZERO if screen=="battle" else (size-Vector2(1440,900))*0.5
 	if view and screen=="battle":view.set_display_rect(battle_field_rect())
 	if backdrop_layer:backdrop_layer.queue_redraw()
 func draw_backdrop():
 	var rect=Rect2(-position,battle_size())
 	backdrop_layer.draw_rect(rect,BG)
-	var background=view.scene_render if screen=="battle" and view else tex("res://assets/hd/maps/forest/background.png")
+	if screen=="battle":return
+	var background=tex("res://assets/dawn/camp.webp")
 	if background:
 		var factor=maxf(rect.size.x/background.get_width(),rect.size.y/background.get_height())
 		var source_size=rect.size/factor
-		var source=Rect2((background.get_size()-source_size)*0.5,source_size)
-		backdrop_layer.draw_texture_rect_region(background,rect,source,Color(0.33,0.45,0.39))
-	# The extended menu canvas shares the forest palette instead of black bars.
-	for i in 40:
-		var p=rect.position+Vector2(fmod(i*181.7+clock_time*2,rect.size.x),fmod(i*139.7+sin(clock_time+i)*8,rect.size.y))
-		backdrop_layer.draw_circle(p,1.5,Color(0.72,0.85,0.56,0.16))
+		var source=Rect2((background.get_size()-source_size)*Vector2(0.76,0.47),source_size)
+		backdrop_layer.draw_texture_rect_region(background,rect,source)
 func battle_dialog_rect() -> Rect2:
 	return Rect2((battle_size()-Vector2(379,563))*0.5,Vector2(379,563))
 func briefing_rect() -> Rect2:
@@ -706,7 +732,10 @@ func draw_battle_ui():
 	button("Briefing" if locale=="en" else "战术简报",briefing_button_rect(),open_briefing)
 	button("Stage story" if locale=="en" else "本关剧情",story_button_rect(),open_stage_story)
 	text_fitted(battle_stage.id+"  /  "+tr_text(battle_stage.name),Vector2(350,43),w-1250,21,WHITE,true)
-	text_fitted(tr_text("自由演练 · 无进度奖励") if practice else tr_text("无尽守望") if battle_stage.get("endless",false) else tr_text(chapter_names[stage_index/5]),Vector2(350,67),w-1250,13,MUTED)
+	var mode=tr_text("自由演练 · 无进度奖励") if practice else tr_text("无尽守望") if battle_stage.get("endless",false) else tr_text(chapter_names[stage_index/5])
+	if sim.stage_data.get("story_assist",false):
+		mode=("Relaxed · Practice" if practice else "Relaxed · Campaign") if locale=="en" else ("轻松 · 自由演练" if practice else "轻松 · 主线战役")
+	text_fitted(mode,Vector2(350,67),w-1250,13,MUTED)
 	text_at(tr_text("树心"),Vector2(w-880,32),12,MUTED)
 	if sim.core_states.size()>1:
 		for i in sim.core_states.size():
@@ -714,7 +743,9 @@ func draw_battle_ui():
 			text_at("%s  %d / %d"%[heart.id,heart.hp,heart.max_hp],Vector2(w-880,43+i*16) if sim.core_states.size()>2 else Vector2(w-880,52+i*20),14 if sim.core_states.size()>2 else 16,MINT if heart.hp>heart.max_hp*0.3 else GOLD)
 	else:text_at("%02d / %02d"%[sim.core,sim.max_core],Vector2(w-880,65),26,MINT)
 	text_at(tr_text("波次"),Vector2(w-690,32),12,MUTED)
-	text_at("%d / %d"%[sim.wave,battle_stage.waves.size()],Vector2(w-690,65),26,WHITE)
+	text_at("%d / %d"%[sim.wave,battle_stage.waves.size()],Vector2(w-690,65),26,GOLD if next_wave_flash>0.0 else WHITE)
+	draw_rect(Rect2(w-690,72,97,3),LINE)
+	draw_rect(Rect2(w-690,72,97.0*sim.spawn_cursor/maxi(1,sim.spawn_queue.size()),3),GOLD)
 	text_at(tr_text("部署点"),Vector2(w-550,32),12,MUTED)
 	text_at("%02d"%int(sim.dp),Vector2(w-550,67),32,GOLD)
 	text_at("%d / %d"%[sim.heroes.size(),battle_stage.deploy_limit],Vector2(w-435,43),18,MINT)
@@ -731,7 +762,9 @@ func draw_battle_ui():
 		var x=rect.position.x;var y=rect.position.y;var card_w=rect.size.x
 		var cd=float(sim.redeploy.get(id,0));var cost=sim.deploy_cost(id)
 		var possible=cd<=0 and sim.dp>=cost
-		panel(rect,Color("274635") if id==picked else PANEL,GOLD if id==picked else LINE)
+		var tint=role_ink(h.role)
+		panel(rect,Color("244b40") if id==picked else PANEL.lerp(tint,0.10 if possible else 0.015),GOLD if id==picked or rect.has_point(mouse) else LINE)
+		draw_rect(Rect2(x+2,y+1,(card_w-4)*clampf(sim.dp/maxf(cost,1),0,1),3),tint if possible else Color("748784"))
 		portrait(id,Rect2(x+4,y+3,58,61),false,1.0 if possible else 0.42)
 		text_at("%d"%((i+1)%10),Vector2(x+8,y+17),11,MUTED)
 		text_at(str(cost),Vector2(x+card_w-43,y+29),23,GOLD if possible else MUTED)
@@ -743,6 +776,21 @@ func draw_battle_ui():
 	if picked!="":draw_deploy_panel()
 	else:
 		button(tr_text("隐藏路线") if view.show_routes else tr_text("显示路线"),Rect2(24,bottom-173,146,34),func():view.show_routes=not view.show_routes,false,true,true)
+		var inc=sim.incoming_wave()
+		if not battle_has_modal() and not paused and notification_left<=0 and not inc.is_empty():
+			var lanes=sim.wave_routes.get(inc.wave,[])
+			var names=PackedStringArray()
+			for lane in lanes:
+				names.append(("Air" if locale=="en" else "空中") if lane in sim.air_route_ids else str(lane))
+			var lesson=battle_stage.id=="1-1" and sim.wave==0 and sim.heroes.is_empty()
+			var hint=(("Drag a card to a lit tile. Lift, then swipe to face." if locale=="en" else "拖动卡片到亮起的格子，松手后再滑动选择朝向。") if lesson else ("Incoming   " if locale=="en" else "来袭路线   ")+"  /  ".join(names))
+			var tw=font.get_string_size(hint,HORIZONTAL_ALIGNMENT_LEFT,-1,16).x+38
+			panel(Rect2((w-tw)/2,bottom-179,tw,38),Color("0b221feb"),Color(GOLD,.6))
+			text_at(hint,Vector2((w-tw)/2+19,bottom-154),16,WHITE)
+		if not paused and not battle_has_modal() and not inc.is_empty():
+			var rally=("Call wave %d   ·   %ds" if locale=="en" else "提前迎敌  %d  ·  %d秒")%[inc.wave,inc.seconds]
+			if inc.bonus>0:rally+="   +%d DP"%inc.bonus
+			button(rally,Rect2(w-282,bottom-185,258,46),call_wave,true,true,true)
 		if paused and not battle_has_modal():
 			panel(Rect2(w*0.5-210,bottom-169,420,30),Color(0.04,0.13,0.11,0.92),LINE)
 			text_fitted(tr_text("已暂停 · 可以部署与查看范围"),Vector2(w*0.5-196,bottom-148),392,14,GOLD)
@@ -772,11 +820,32 @@ func draw_tactics():
 	text_at(("Battle is frozen while this briefing is open." if locale=="en" else "查看简报期间，战斗时间冻结。"),Vector2(x,y+526),15,MUTED)
 	button(tr_text("关闭"),briefing_close_rect(),close_briefing,true)
 	if sim.state=="ready":button(tr_text("开始守卫  →"),Rect2(x,y+553,240,44),begin_battle,true)
+func coverage(id: String,cell: Vector2i,face: int) -> int:
+	var key=str([id,cell,face,sim.next_uid,sim.heroes.size()])
+	if indicator_cache.has(key):return indicator_cache[key]
+	var cells=sim.range_cells(id,cell,face)
+	var amount=0
+	if hero_defs[id].role=="医疗":
+		for ally in sim.heroes:
+			if ally.cell in cells:amount+=1
+	else:
+		for c in cells:
+			if view.roads.has(c):amount+=1
+	if indicator_cache.size()>128:indicator_cache.clear()
+	indicator_cache[key]=amount
+	return amount
+
 func draw_deploy_panel():
 	var w=battle_size().x;var bottom=battle_size().y
 	panel(Rect2(24,bottom-173,w-48,34),Color(0.04,0.13,0.11,0.96),GOLD)
 	var hint=tr_text("拖动角色到绿色可部署格，松开选择位置。") if pending_cell.x<0 else tr_text("从角色所在格向上、下、左或右拖动，松开确认朝向。")
-	if pending_cell.x>=0:hint+="  "+(["EAST →","SOUTH ↓","WEST ←","NORTH ↑"][direction] if locale=="en" else ["向右 →","向下 ↓","向左 ←","向上 ↑"][direction])
+	if pending_cell.x>=0:
+		hint="Swipe to face, release to deploy." if locale=="en" else "滑动选方向，松手部署。"
+		hint+="  "+(["EAST →","SOUTH ↓","WEST ←","NORTH ↑"][direction] if locale=="en" else ["向右 →","向下 ↓","向左 ←","向上 ↑"][direction])
+	if pending_cell.x>=0:
+		var n=coverage(picked,pending_cell,direction)
+		var label=("Allies in reach" if locale=="en" else "覆盖友军") if hero_defs[picked].role=="医疗" else ("Path tiles in reach" if locale=="en" else "覆盖道路格")
+		hint+="     ·     "+label+"  "+str(n)
 	text_fitted(tr_text(hero_defs[picked].name.split("·")[0])+"  ·  "+hint,Vector2(38,bottom-150),w-250,15,WHITE)
 	button(tr_text("取消选择"),Rect2(w-166,bottom-173,142,34),clear_selection,false,true,true)
 func draw_hero_panel():
@@ -849,7 +918,7 @@ func click_battle():
 	if battle_has_modal() or not view.contains_screen_point(mouse):return
 	var cell=view.screen_to_cell(mouse)
 	if picked!="":
-		if cell in sim.valid_deploy_cells(picked):
+		if cell in sim.available_cells(picked):
 			pending_cell=cell; drag_phase="facing"; facing_drag=false; facing_distance=0
 		else: toast(tr_text("这个位置不能部署该职业，请选择绿色格"))
 		return
@@ -859,6 +928,7 @@ func click_battle():
 		if dist<closest: closest=dist; nearest=h
 	if not nearest.is_empty(): selected_uid=nearest.uid; inspected_enemy=-1; return
 	for e in sim.enemies:
+		if not sim.is_visible(e):continue
 		var dist=mouse.distance_to(view.point(e.pos)-Vector2(0,16)*view.scale.x)
 		if dist<closest: closest=dist; nearest=e
 	if not nearest.is_empty(): inspected_enemy=nearest.uid; selected_uid=-1; return
@@ -881,6 +951,10 @@ func use_skill():
 	else:
 		if audio: audio.play_sfx("buff")
 		clear_selection()
+func call_wave():
+	if paused or picked!="" or battle_has_modal():return
+	if sim.rally_wave():ui_sound("confirm")
+
 func toggle_pause():
 	clear_selection(); paused=not paused
 func finish_battle():
@@ -956,11 +1030,20 @@ func set_language(code: String):
 func tr_text(value: String) -> String:
 	if locale!="en": return value
 	if translations.has(value): return str(translations[value])
+	if localized.has(value):return localized[value]
+	# Avoid scanning every translation key for already-localized labels, clocks and scores.
+	var han=false
+	for i in value.length():
+		var cp=value.unicode_at(i)
+		if cp>=0x3400 and cp<=0x9fff:han=true;break
+	if not han:return value
 	var out=value
 	# Templates are localized before interpolation where possible; dynamic fragments
 	# are replaced longest-first to keep names and numbers intact.
 	for key in translation_keys:
 		if out.contains(key): out=out.replace(key,str(translations[key]))
+	if localized.size()>=1024:localized.clear()
+	localized[value]=out
 	return out
 var translation_keys: Array=[]
 func start_card_drag(id: String):
@@ -970,7 +1053,7 @@ func start_card_drag(id: String):
 func finish_card_drag(at: Vector2):
 	if picked=="": return
 	var cell=view.screen_to_cell(at)
-	if cell in sim.valid_deploy_cells(picked):
+	if cell in sim.available_cells(picked):
 		pending_cell=cell; drag_phase="facing"; facing_drag=false; facing_distance=0
 	else:
 		toast(tr_text("这个位置不能部署该职业，请选择绿色格"))
@@ -1030,7 +1113,7 @@ func update_hover_feedback():
 		hover_key=next
 		if next!="":ui_sound("hover")
 func transition_to(callback: Callable,title: String):
-	if not transition_enabled:
+	if not transition_enabled or store.profile.get("reduce_motion",false):
 		callback.call();return
 	if transition_time>=0:return
 	transition_callback=callback;transition_title=title;transition_time=0.0;transition_switched=false

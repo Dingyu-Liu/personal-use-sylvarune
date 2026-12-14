@@ -1,4 +1,4 @@
-# SylvaRune: Forest Defense · Android build 1.4.0
+# SylvaRune: Forest Defense · Android build 1.5.0
 
 完整 Godot 4.5.1 源码；入口 `project.godot`。仓库同时包含 macOS、Android APK 与 Android AAB 导出预设。
 
@@ -21,19 +21,19 @@
     python3 tools/build_android.py --engine /path/to/Godot --sdk /path/to/Android/sdk --java /path/to/JDK --keystore /path/to/signing.keystore --key-alias YOUR_ALIAS
 
 密钥密码通过 `SYLVARUNE_KEYSTORE_PASSWORD` 环境变量提供。
-原安装包保留既有包名、版本和签名；如需覆盖已有安装，需使用原签名密钥。
+覆盖已有安装时请沿用原包名和签名密钥。
 签名私钥未放入仓库；原密钥由项目作者在本机单独保管。
 
-已有测试 APK：`com.sylvarune.td.preview`，versionName `1.4.0-test.1`，versionCode `1004000`。
-目录名称“正式版”用于本次整理交付；没有改动已验收安装包，也没有将其宣称为商店已发布版本。
+已有测试 APK：`com.sylvarune.td.preview`，versionName `1.5.0-test.1`，versionCode `1005000`。
+APK 签名证书与 1.4.0 一致，可直接安装更新。
 
 Godot/font license copies are in `tools/godot_licenses/` and `assets/fonts/OFL.txt`.
 
-## 构建 Android AAB · 1.4.0 / 1004001
+## 构建 Android AAB · 1.5.0 / 1005001
 
 AAB 文件是 Google Play 的提交格式；不能像 APK 一样在手机直接点开安装。
-本次 AAB 复用原包名 `com.sylvarune.td.preview` 和原签名，versionName `1.4.0`、versionCode `1004001`，最低 API 24、target SDK 36。
-旧测试 APK 保留 `1.4.0-test.1` / `1004000`，没有用旧文件覆盖新版本信息。
+本次 AAB 复用原包名 `com.sylvarune.td.preview` 和原签名，versionName `1.5.0`、versionCode `1005001`，最低 API 24、target SDK 36。
+需要在手机上直接试玩时，请从 [GitHub Releases](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/tag/v1.5.0) 下载 APK。
 
 已附可复现构建脚本 `tools/build_android_aab.py`、Android protobuf manifest 工具 `tools/SetBundleTargetSdk.java`，以及 Google 官方 `tools/android_bundle/bundletool-all-1.18.3.jar`。
 需要另行安装 Godot 4.5.1、同版本 Android APK 导出模板、Android SDK build-tools 36.0.0 和完整 JDK（17 或兼容版本）。
@@ -48,4 +48,4 @@ Godot APK 模板的 Java/native 引擎沿用官方 4.5.1（compile SDK 35）；�
 Godot 4.5.1 APK 导出会省略未使用的 themed_icon.xml、留下资源表引用，脚本会从同版本官方模板补回此资源；不会覆盖自定义图标。
 `Android Release AAB` 预设保存发布参数；通过 Godot 编辑器直接导出时则需另外安装完整 Android Gradle build template。
 
-本次只在本机生成和验证文件，没有提交到 Google Play。具体校验结果见同级 Android安装包中的 AAB 构建与核验报告。
+本次发布在 GitHub，未提交到 Google Play。可查阅[构建与验证记录](releases/1.5.0/README.md)和[安装包校验值](releases/1.5.0/download-manifest.json)。

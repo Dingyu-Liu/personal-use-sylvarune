@@ -23,6 +23,7 @@ func run():
 		if result.ok:game.sim.set_auto(result.uid,true)
 	game.sim.start();game.paused=true
 	# Drive the real simulation and render every fourth tick through the normal view.
+	var walked=false
 	for tick in 1600:
 		game.sim.step()
 		for event in game.sim.drain_events():
@@ -34,9 +35,10 @@ func run():
 			if seen.has("attack") and not FileAccess.file_exists("res://docs/screenshots/hd-animation-combat.png"):
 				await RenderingServer.frame_post_draw
 				root.get_texture().get_image().save_png("res://docs/screenshots/hd-animation-combat.png")
+		walked=walked or not game.view.last_moved.is_empty()
 	for kind in ["attack","hurt","death","skill"]:
 		check(int(seen.get(kind,0))>0,"real combat emits "+kind)
-	check(not game.view.moving_directions.is_empty(),"enemy routes update walking direction")
+	check(walked,"enemy routes update walking direction")
 	var hero=game.find_hero("A1")
 	check(not hero.is_empty(),"retreat fixture survives")
 	if not hero.is_empty():

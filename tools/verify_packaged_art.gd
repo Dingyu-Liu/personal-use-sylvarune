@@ -17,6 +17,13 @@ func run():
 	game.store=load("res://game/services/progress_store.gd").new(game.content,"user://unused_packaged_art_smoke.json")
 	game.transition_enabled=false
 	check(game.screen=="camp","Exported camp starts")
+	for name in ["camp","cave","marsh","forest","grave","rift"]:
+		check(load("res://assets/dawn/"+name+".webp") is Texture2D,"Exported scene "+name)
+	for id in game.content.stage_maps:
+		check(load("res://assets/dawn/"+id+".webp") is Texture2D,"Exported terrain "+id)
+	for key in ["camp","battle","boss","endless"]:
+		var stream=game.audio._stream("music",key,true)
+		check(stream!=null and stream.get_length()>35,"Exported music "+key)
 	for group in ["characters","enemies"]:
 		var friendly=group=="characters"
 		var units=game.art_manifest.get(group,{})
@@ -59,12 +66,15 @@ func run():
 	check(game.view.animation_sample("G1",false,"walk",1,.2,true).path.begins_with("res://assets/delivered/enemies/"),"Exported enemy walk")
 	print(JSON.stringify({"checks":checks,"clips":clips,"failures":failures,"method":"Exported pack via bundled runtime; isolated progress; no physical phone claim"}))
 	game.buttons.clear()
-	if game.audio:game.audio.stop_all()
+	if game.audio:
+		game.audio.stop_all()
+		# Allow the mixer to drain the last bus buffers before freeing players.
+		await create_timer(0.5).timeout
 	game.queue_free()
 	game=null
 	# Release this coroutine's local texture references before engine shutdown.
 	call_deferred("finish")
 
 func finish():
-	await create_timer(.25).timeout
+	await create_timer(.65).timeout
 	quit(0 if failures.is_empty() else 1)

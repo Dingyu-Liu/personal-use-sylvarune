@@ -6,8 +6,10 @@ func _initialize():
 	stage.core_hp=10000;stage.initial_dp=70;stage.deploy_limit=8
 	stage.waves=[{"index":1,"groups":[{"enemy_id":"G1","count":1,"interval":1,"route":"A","spawn_delay":1000}]}]
 	var sim=Sim.new();sim.setup(data,stage,["D1","D2","W1","F1","F3","H1","A1","S1"])
-	for c in [["D1",10,5,2],["D2",10,7,3],["W1",11,8,2],["F1",9,7,3],["F3",7,4,0],["H1",8,6,0],["A1",11,7,3],["S1",5,7,0]]:
-		sim.dp=100;var r=sim.deploy(c[0],Vector2i(c[1],c[2]),c[3]);sim.set_auto(r.uid,true)
+	for c in [["D1",6,6,2],["D2",8,6,0],["W1",5,6,2],["F1",7,7,3],["F3",4,5,0],["H1",9,5,2],["A1",11,7,3],["S1",3,7,0]]:
+		sim.dp=100;var r=sim.deploy(c[0],Vector2i(c[1],c[2]),c[3])
+		if not r.ok:push_error(str(c)+str(r));quit(1);return
+		sim.set_auto(r.uid,true)
 	for i in range(120):sim._spawn(["G1","G3","G4","G5","G6"][i%5],"A" if i%2==0 else "B",float(i%11))
 	sim.start()
 	var micros=Time.get_ticks_usec()

@@ -19,9 +19,13 @@ func run() -> void:
 	for key in ["camp", "battle", "boss", "endless"]:
 		var stream = audio._stream("music", key, true)
 		check(stream != null, "load music " + key)
-		check(stream.get_length() >= 90 and stream.get_length() <= 150, "music duration " + key)
-		check(stream.loop_mode == AudioStreamWAV.LOOP_FORWARD, "music loops " + key)
+		check(stream.get_length() >= 35 and stream.get_length() <= 70, "music duration " + key)
+		check(stream is AudioStreamOggVorbis and stream.loop, "music loops " + key)
 		audio.start_music(key)
+		audio.select_score(true)
+		var old = audio._stream("music", key, true)
+		check(old is AudioStreamWAV and old.loop_mode == AudioStreamWAV.LOOP_FORWARD,"classic music "+key)
+		audio.select_score(false)
 	for key in ["cave", "marsh", "forest", "grave", "rift"]:
 		var stream = audio._stream("ambience", key, true)
 		check(stream != null and stream.get_length() >= 20, "environment " + key)
@@ -29,9 +33,9 @@ func run() -> void:
 	for key in audio.SFX_NAMES:
 		check(audio._stream("sfx", key) != null, "sfx " + key)
 		audio.play_sfx(key)
-	audio.set_volume("music", .4)
+	audio.set_volume("music", .4, false)
 	check(is_equal_approx(audio.volumes.Music, .4), "music volume")
-	audio.set_volume("music", .62)
+	audio.set_volume("music", .62, false)
 	audio.set_paused(true)
 	check(audio._paused, "pause flag")
 	for player in audio._music_players + audio._environment_players:

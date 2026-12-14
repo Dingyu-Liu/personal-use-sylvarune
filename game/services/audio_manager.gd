@@ -1,8 +1,8 @@
 extends Node
 class_name ForestAudio
 ## Offline original music, ambience and combat cues. No network or SDK dependency.
-## Music/Ambience use two-player 600 ms crossfades. Critical alerts can preempt
-## ordinary attacks; all streams are local WAV assets with explicit loop bounds.
+## Equal-power transitions between tracks. Long recordings stream from Ogg.
+## Original WAV tracks remain selectable, and alerts take priority over attacks.
 
 const ROOT := "res://assets/audio/"
 const MUSIC := {"camp": "camp", "battle": "battle", "boss": "boss", "endless": "endless", "final": "endless", "final_boss": "endless"}
@@ -22,6 +22,9 @@ const MAX_VOICES := 12
 
 var volumes := {"Music": 0.62, "Ambience": 0.38, "SFX": 0.72, "UI": 0.68}
 var _cache: Dictionary = {}
+var classic_score := false
+var _pitch_rng := RandomNumberGenerator.new()
+var _alert_tween: Tween
 var _music_players: Array[AudioStreamPlayer] = []
 var _environment_players: Array[AudioStreamPlayer] = []
 var _voices: Array[AudioStreamPlayer] = []
@@ -58,6 +61,8 @@ func _player(bus: String) -> AudioStreamPlayer:
 
 func _stream(category: String, key: String, looping: bool = false) -> AudioStream:
 	var path := ROOT + category + "/" + key + ".wav"
+	if category=="music" and not classic_score:
+		path=ROOT+"dawn/"+key+".ogg"
 	if _cache.has(path):
 		return _cache[path]
 	if not ResourceLoader.exists(path):
@@ -69,8 +74,30 @@ func _stream(category: String, key: String, looping: bool = false) -> AudioStrea
 		if looping:
 			stream.loop_begin = 0
 			stream.loop_end = roundi(stream.get_length() * stream.mix_rate)
-	_cache[path] = stream
+	elif stream is AudioStreamOggVorbis:
+		stream.loop=looping
+	if not looping:_cache[path] = stream
 	return stream
+
+func select_score(classic: bool) -> void:
+	if classic_score==classic:return
+	classic_score=classic
+	var track=_current_music
+	_current_music=""
+	if not track.is_empty():start_music(track)
+
+func _crossfade(old: AudioStreamPlayer, next: AudioStreamPlayer) -> Tween:
+	var initial := old.volume_linear
+	var fade := create_tween()
+	fade.tween_method(func(t: float):
+		next.volume_linear=sin(t*PI*0.5)
+		old.volume_linear=initial*cos(t*PI*0.5)
+	,0.0,1.0,0.85)
+	fade.tween_callback(func():
+		old.stop()
+		old.stream=null
+	)
+	return fade
 
 func start_music(track: String = "camp") -> void:
 	var key: String = MUSIC.get(track, "battle")
@@ -90,10 +117,7 @@ func start_music(track: String = "camp") -> void:
 	next.volume_db = -60.0
 	next.play()
 	next.stream_paused = _paused
-	_music_tween = create_tween().set_parallel(true)
-	_music_tween.tween_property(next, "volume_db", 0.0, 0.6)
-	_music_tween.tween_property(old, "volume_db", -60.0, 0.6)
-	_music_tween.chain().tween_callback(old.stop)
+	_music_tween=_crossfade(old,next)
 
 func set_environment(mapid: String) -> void:
 	var key: String = ENVIRONMENTS.get(mapid, "forest")
@@ -113,10 +137,7 @@ func set_environment(mapid: String) -> void:
 	next.volume_db = -60.0
 	next.play()
 	next.stream_paused = _paused
-	_environment_tween = create_tween().set_parallel(true)
-	_environment_tween.tween_property(next, "volume_db", 0.0, 0.6)
-	_environment_tween.tween_property(old, "volume_db", -60.0, 0.6)
-	_environment_tween.chain().tween_callback(old.stop)
+	_environment_tween=_crossfade(old,next)
 
 func play_sfx(name: String) -> void:
 	var key: String = ALIASES.get(name, name)
@@ -151,16 +172,25 @@ func play_sfx(name: String) -> void:
 	voice.set_meta("critical", critical)
 	voice.stream = stream
 	voice.volume_db = 0.0 if critical or is_ui else -3.0
-	voice.pitch_scale = 1.0
+	voice.pitch_scale = 1.0 if is_ui or critical else _pitch_rng.randf_range(0.95,1.045)
+	if critical:
+		if _alert_tween and _alert_tween.is_valid():_alert_tween.kill()
+		_alert_tween=create_tween()
+		_alert_tween.tween_method(_duck,1.0,0.52,0.09)
+		_alert_tween.tween_interval(0.32)
+		_alert_tween.tween_method(_duck,0.52,1.0,0.56)
 	voice.play()
 
-func set_volume(bus: String, value: float) -> void:
+func _duck(scale: float):
+	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Music"),linear_to_db(maxf(0.0001,float(volumes.Music)*scale)))
+
+func set_volume(bus: String, value: float, persist: bool=true) -> void:
 	var normalized: String = {"music": "Music", "ambience": "Ambience", "sfx": "SFX", "ui": "UI"}.get(bus.to_lower(), bus)
 	if not volumes.has(normalized):
 		return
 	volumes[normalized] = clampf(value, 0.0, 1.0)
 	_apply_volume(normalized)
-	_save_settings()
+	if persist:_save_settings()
 
 func _apply_volume(bus: String) -> void:
 	var index := AudioServer.get_bus_index(bus)
@@ -179,6 +209,8 @@ func set_paused(value: bool) -> void:
 			player.stop()
 
 func stop_all() -> void:
+	if _alert_tween and _alert_tween.is_valid():_alert_tween.kill()
+	_apply_volume("Music")
 	if _music_tween and _music_tween.is_valid():
 		_music_tween.kill()
 	if _environment_tween and _environment_tween.is_valid():

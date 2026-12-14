@@ -96,14 +96,16 @@ func draw_characters(game):
 	for i in game.content.roster.size():
 		var id=str(game.content.roster[i].id);var character=book.characters[id]
 		var rect=Rect2(55+i%6*224,211+int(i/6)*210,210,198)
-		game.panel(rect,Color("1b3c31") if rect.has_point(game.mouse) else game.PANEL,game.GOLD if rect.has_point(game.mouse) else game.LINE)
+		var accent=game.role_ink(game.hero_defs[id].role)
+		game.panel(rect,game.PANEL.lerp(accent,0.24 if rect.has_point(game.mouse) else 0.08),game.GOLD if rect.has_point(game.mouse) else Color(accent,0.45))
+		game.draw_rect(Rect2(rect.position+Vector2(2,2),Vector2(206,3)),accent)
 		var image=game.portrait_texture(character.gallery)
 		if image:
 			var area=Rect2(rect.position+Vector2(8,6),Vector2(194,141))
 			var size=image.get_size()*minf(area.size.x/image.get_width(),area.size.y/image.get_height())
 			game.draw_texture_rect(image,Rect2(area.position+(area.size-size)*.5,size),false)
 		game.text_fitted(str(character.name),rect.position+Vector2(12,169),186,19,game.WHITE,true)
-		game.text_fitted(game.tr_text(game.hero_defs[id].role)+"  ·  "+str(character.code),rect.position+Vector2(12,188),186,12,game.MUTED)
+		game.text_fitted(game.tr_text(game.hero_defs[id].role)+"  ·  "+str(int(game.hero_defs[id].deploy_cost))+" DP",rect.position+Vector2(12,188),186,12,game.MUTED)
 		game.buttons.append({"rect":rect,"action":func():open_character(id),"enabled":true})
 	if selected_character!="":draw_character_detail(game)
 
@@ -148,8 +150,8 @@ func draw_stories(game):
 	for i in 5:
 		var chapter=book.chapters[i];var x=62+i*267
 		game.panel(Rect2(x,387,249,367))
-		var image=game.tex("res://assets/hd/maps/"+str(chapter.map_id)+"/background.png")
-		if image:game.draw_texture_rect(image,Rect2(x+8,395,233,132),false,Color(.72,.85,.76))
+		var image=game.tex("res://assets/dawn/card_"+str(chapter.map_id)+".webp")
+		if image:game.draw_texture_rect(image,Rect2(x+8,395,233,124),false,Color.WHITE)
 		game.text_at("0%d"%(i+1),Vector2(x+19,568),31,game.GOLD,true)
 		game.paragraph(str(chapter.title).split("：")[-1].split(": ")[-1],Vector2(x+19,603),211,19,game.WHITE,28)
 		game.text_at(words(game,"五关故事 · 正文与对白","Five stages · Story & dialogue"),Vector2(x+19,686),12,game.MUTED)

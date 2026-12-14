@@ -37,6 +37,8 @@ def main():
     parser.add_argument('--engine',type=Path,default=DEFAULT_ENGINE)
     parser.add_argument('--arch',choices=['native','x86_64','arm64','universal'],default='native')
     parser.add_argument('--skip-import',action='store_true')
+    parser.add_argument('--smoke-audio',choices=['CoreAudio','Dummy'],default='CoreAudio',
+                        help='Audio backend for the test process only. Use Dummy on hosts without an output device.')
     parser.add_argument('--zip',action='store_true',help='Also produce a portable app ZIP')
     args=parser.parse_args()
     if platform.system()!='Darwin': raise SystemExit('This build tool requires macOS.')
@@ -76,12 +78,14 @@ def main():
         if path.is_file(): shutil.copy2(path,license_dir/path.name)
     if (ROOT/'assets/fonts/OFL.txt').exists():
         shutil.copy2(ROOT/'assets/fonts/OFL.txt',license_dir/'NOTO_FONT_OFL.txt')
+    shutil.copy2(ROOT/'assets/fonts/cinzel/OFL.txt',license_dir/'CINZEL_FONT_OFL.txt')
+    shutil.copy2(ROOT/'audio_source/dawn/VSCO-LICENSE.txt',license_dir/'VSCO_CC0.txt')
     if (ROOT/'audio_source/LICENSE.txt').exists():
         shutil.copy2(ROOT/'audio_source/LICENSE.txt',license_dir/'ORIGINAL_AUDIO.txt')
     info={'CFBundleDevelopmentRegion':'en','CFBundleExecutable':'SylvaRuneTD',
         'CFBundleIdentifier':'com.sylvarune.td.preview','CFBundleInfoDictionaryVersion':'6.0',
         'CFBundleName':'SylvaRune TD Preview','CFBundleDisplayName':'SylvaRune TD Preview',
-        'CFBundlePackageType':'APPL','CFBundleShortVersionString':'1.4.0','CFBundleVersion':'8',
+        'CFBundlePackageType':'APPL','CFBundleShortVersionString':'1.5.0','CFBundleVersion':'9',
         'CFBundleIconFile':'SylvaRune.icns','NSHighResolutionCapable':True,
         'LSMinimumSystemVersion':'11.0','LSApplicationCategoryType':'public.app-category.strategy-games',
         'NSHumanReadableCopyright':'Original SylvaRune project. Godot Engine contributors (MIT).',
@@ -93,21 +97,20 @@ def main():
     run(['codesign','--force','--sign','-',mac/'SylvaRuneTD'])
     run(['codesign','--force','--sign','-',staged])
     run(['codesign','--verify','--deep','--strict','--verbose=2',staged],OUT/'codesign.log')
-    # Keep the native audio backend: Dummy can retain stopped WAV playbacks at
-    # headless shutdown even though all scene/resource checks have passed.
-    smoke=run([mac/'SylvaRuneTD','--headless','--audio-driver','CoreAudio','--script',ROOT/'tools/verify_packaged_art.gd'],OUT/'headless-smoke.log',timeout=90)
+    # The application itself continues to use the normal system audio driver.
+    smoke=run([mac/'SylvaRuneTD','--headless','--audio-driver',args.smoke_audio,'--script',ROOT/'tools/verify_packaged_art.gd'],OUT/'headless-smoke.log',timeout=90)
     if 'SCRIPT ERROR:' in smoke.stdout+smoke.stderr or 'ERROR:' in smoke.stderr:
         raise RuntimeError('Packaged runtime emitted errors; inspect headless-smoke.log')
     app=OUT/APP_NAME
     if app.exists(): shutil.rmtree(app)
     shutil.move(staged,app)
-    report={'app':str(app),'version':version,'architecture':arch,'host':platform.platform(),
+    report={'app':str(app),'smoke_audio':args.smoke_audio,'version':version,'architecture':arch,'host':platform.platform(),
         'signed':'local ad-hoc, not notarized','pck_sha256':sha(app/'Contents/Resources/game.pck'),
         'runtime_sha256':sha(app/'Contents/MacOS/GodotRuntime'),
         'launcher_sha256':sha(app/'Contents/MacOS/SylvaRuneTD'),
         'runtime_bytes':sum(p.stat().st_size for p in app.rglob('*') if p.is_file()),
         'checks':['codesign --verify --deep --strict','bundled launcher runs exported camp and battle with isolated progress','53 delivered units and 283 animation textures resolve in exported pack', '18 full bilingual character dossiers, five chapters, 25 stage stories and gallery thumbnails', 'source manuscripts and translation cache excluded'],
-        'app_version':'1.4.0','not_checked':['Apple notarization','Physical Android phone performance'],
+        'app_version':'1.5.0','not_checked':['Apple notarization','Physical Android phone performance'],
         'built_at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
     if args.zip:
         archive=OUT/'SylvaRune-TD-Preview-macOS.zip'

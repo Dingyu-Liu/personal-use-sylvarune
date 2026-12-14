@@ -19,6 +19,8 @@ var core_states: Array = []
 var ground_route_ids: Array = []
 var air_route_ids: Array = []
 var wave: int = 0
+var wave_routes: Dictionary={}
+var boss_ids: Dictionary={}
 var kills: int = 0
 var leaks: int = 0
 var state: String = "ready"
@@ -63,11 +65,22 @@ static func resolve_map(config: Dictionary, stage: Dictionary) -> Dictionary:
 		for key in chosen.air_routes:chosen.route_cores[key]="I"
 	return chosen
 
-func setup(config: Dictionary, stage: Dictionary, selected: Array, modifiers: Dictionary = {}, seed_value: int = 12345, core_override: int = -1) -> void:
+func setup(config: Dictionary, stage: Dictionary, selected: Array, modifiers: Dictionary = {}, seed_value: int = 12345, core_override: int = -1, story_assist: bool = false) -> void:
 	data = config
 	stage_data = stage.duplicate(true)
 	squad = selected.duplicate()
 	buffs = modifiers.duplicate()
+	# Apply only to this encounter. The selected stage, progression and endless run are shared.
+	if story_assist and not stage_data.get("endless",false):
+		stage_data.story_assist = true
+		stage_data.initial_dp = int(stage_data.get("initial_dp",22)) + 28
+		stage_data.core_hp = int(stage_data.get("core_hp",20)) + 4
+		stage_data.enemy_speed_multiplier = float(stage_data.get("enemy_speed_multiplier",1)) * 0.78
+		stage_data.enemy_hp_multiplier = float(stage_data.get("enemy_hp_multiplier",1)) * 0.60
+		stage_data.enemy_atk_multiplier = float(stage_data.get("enemy_atk_multiplier",1)) * 0.65
+		stage_data.enemy_def_multiplier = float(stage_data.get("enemy_def_multiplier",1)) * 0.65
+		buffs.B09 = 6 # 48% faster DP recovery
+		buffs.B31 = 1 # extended night vision
 	heroes.clear(); enemies.clear(); effects.clear(); events.clear(); pending.clear(); inputs.clear()
 	hero_defs.clear(); enemy_defs.clear(); routes.clear(); devices.clear(); spawn_queue.clear()
 	core_states.clear();ground_route_ids.clear();air_route_ids.clear()
@@ -76,7 +89,10 @@ func setup(config: Dictionary, stage: Dictionary, selected: Array, modifiers: Di
 	spawn_clock = 0.0; accumulator = 0.0; night_until = 0.0; boss_leaked = false; state = "ready"
 	rng.seed = seed_value
 	for h in data.roster: hero_defs[h.id] = h
-	for e in data.enemies: enemy_defs[e.id] = e
+	wave_routes.clear();boss_ids.clear()
+	for e in data.enemies:
+		enemy_defs[e.id] = e
+		if str(e.tier) in ["首领","Boss","BOSS"] or str(e.id).ends_with("7"):boss_ids[e.id]=true
 	map_data=resolve_map(data,stage_data)
 	for key in map_data.routes:
 		routes[key]=expanded_route(map_data.routes[key]);ground_route_ids.append(key)
@@ -107,6 +123,8 @@ func setup(config: Dictionary, stage: Dictionary, selected: Array, modifiers: Di
 					route_id=str(air_route_ids[air_cursor%air_route_ids.size()]);air_cursor+=1
 				elif not ground_route_ids.has(route_id):route_id=str(ground_route_ids[0])
 				var at = start_time + float(g.get("spawn_delay",0)) + n * float(g.interval)
+				if not wave_routes.has(int(w.index)):wave_routes[int(w.index)]=[]
+				if route_id not in wave_routes[int(w.index)]:wave_routes[int(w.index)].append(route_id)
 				spawn_queue.append({"at":at,"enemy_id":g.enemy_id,"route":route_id,"wave":int(w.index)})
 				last = maxf(last,at)
 		start_time = maxf(start_time + wave_gap,last + end_gap)
@@ -125,7 +143,7 @@ static func expanded_route(points: Array) -> Array:
 	return out
 
 func _b(n: int) -> int:
-	return int(buffs.get("B%02d" % n,0))
+	return 0 if buffs.is_empty() else int(buffs.get("B%02d" % n,0))
 
 func _key(cell: Vector2i) -> String:
 	return "%d,%d" % [cell.x,cell.y]
@@ -134,10 +152,10 @@ func start() -> void:
 	if state == "ready": state = "running"; inputs.append({"at":time,"action":"start"})
 
 func drain_events() -> Array:
-	var out = events.duplicate(true)
+	var out = events
 	for e in out:
 		if e.has("text"):e["message"]=e.text
-	events.clear()
+	events = []
 	return out
 
 func deploy_cost(id: String) -> int:
@@ -162,6 +180,11 @@ func valid_deploy_cells(id: String) -> Array:
 				for lane in ground_route_ids:
 					if Vector2i(routes[lane][0])==c:entrance=true;break
 				if not cells.has(c) and not occupied_device and not entrance and not is_core_cell(c):cells.append(c)
+	return cells
+
+func available_cells(id: String) -> Array:
+	var cells=valid_deploy_cells(id)
+	for h in heroes:cells.erase(h.cell)
 	return cells
 
 func is_core_cell(cell: Vector2i) -> bool:
@@ -213,6 +236,7 @@ func set_auto(uid: int, enabled: bool) -> void:
 	if not h.is_empty(): h.auto_skill = enabled; inputs.append({"at":time,"action":"auto","uid":uid,"enabled":enabled})
 
 func _hero(uid: int) -> Dictionary:
+	if uid<=0:return {}
 	for h in heroes:
 		if h.uid == uid and h.hp>0: return h
 	return {}
@@ -252,7 +276,15 @@ func in_range(unit: Dictionary, target_pos: Vector2) -> bool:
 	var kind = str(hero_defs[unit.id].range)
 	if unit.id=="W3" and unit.skill_left>0: kind="R3"
 	if unit.id=="W2" and unit.skill_left>0: return absf(target_pos.x-unit.pos.x)+absf(target_pos.y-unit.pos.y)<=1.5
-	return _range_offsets(kind,unit.cell,unit.dir).has(Vector2i(roundi(target_pos.x),roundi(target_pos.y)))
+	# Precompute the four orientations once, using exactly the same shapes as the UI.
+	var key=kind+str(unit.dir)
+	if not _range_masks.has(key):
+		var mask={}
+		for cell in _range_offsets(kind,Vector2i.ZERO,unit.dir):mask[cell]=true
+		_range_masks[key]=mask
+	return _range_masks[key].has(Vector2i(roundi(target_pos.x),roundi(target_pos.y))-unit.cell)
+
+var _range_masks: Dictionary = {}
 
 func operate_device(cell: Vector2i) -> Dictionary:
 	if not devices.has(_key(cell)): return {"ok":false,"reason":"此格没有装置"}
@@ -310,10 +342,11 @@ func _power(unit: Dictionary, kind: String) -> float:
 	return best
 
 func _controlled(unit: Dictionary) -> bool:
+	if unit.statuses.is_empty():return false
 	return _power(unit,"stun")>0 or _power(unit,"freeze")>0
 
 func _boss(e: Dictionary) -> bool:
-	return str(enemy_defs[e.id].tier) in ["首领","Boss","BOSS"] or str(e.id).ends_with("7")
+	return boss_ids.has(e.id)
 
 func _attack(unit: Dictionary) -> float:
 	var bonus = _power(unit,"atk")
@@ -335,7 +368,7 @@ func _attack(unit: Dictionary) -> float:
 		return float(def.attack)*(1+bonus)
 	bonus+=float(unit.get("phase_atk",0))
 	for other in enemies:
-		if other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.id=="D5" and other.pos.distance_to(unit.pos)<=2: bonus+=.15; break
+		if other.id=="D5" and other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.pos.distance_to(unit.pos)<=2: bonus+=.15; break
 	var base_atk=700.0 if stage_data.get("endless",false) and _boss(unit) else float(enemy_defs[unit.id].attack)
 	return base_atk*float(stage_data.get("enemy_atk_multiplier",1))*(1+bonus)
 
@@ -352,7 +385,7 @@ func _defense(unit: Dictionary) -> float:
 		if stage_data.get("endless",false) and _boss(unit):base=minf(750,base)
 		base*=float(stage_data.get("enemy_def_multiplier",1))
 		for other in enemies:
-			if other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.id=="G6" and other.pos.distance_to(unit.pos)<=2.5: bonus+=.15; break
+			if other.id=="G6" and other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.pos.distance_to(unit.pos)<=2.5: bonus+=.15; break
 	return base*(1+bonus)*(1-_power(unit,"armor"))
 
 func _resistance(unit: Dictionary) -> float:
@@ -372,7 +405,7 @@ func _resistance(unit: Dictionary) -> float:
 				if other.uid!=unit.uid and str(other.id).begins_with("Wf") and other.pos.distance_to(unit.pos)<=2: wolves+=1
 			if wolves>=2: res+=10
 		for other in enemies:
-			if other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.id=="D6" and other.pos.distance_to(unit.pos)<=2.5: res+=10; break
+			if other.id=="D6" and other.hp>0 and other.uid!=unit.uid and not _boss(unit) and other.pos.distance_to(unit.pos)<=2.5: res+=10; break
 	return clampf(res,-30,80)
 
 func _as(unit: Dictionary) -> float:
@@ -446,12 +479,12 @@ func _heal(target: Dictionary, amount: float, source: Dictionary = {}) -> void:
 	target.hp+=actual
 	statistics.healing+=actual
 	if not source.is_empty() and actual>0:
-		_fx("heal",source.pos,target.pos,actual)
+		_fx("heal",source.pos,target.pos,actual,{"actor":source.get("uid",-1)})
 		if _b(28)>0 and hero_defs[source.id].role=="医疗": _shield(target,target.max_hp*minf(.05,.01*_b(28)),3,"blessing:%d"%source.uid)
 
 func _damage(target: Dictionary, amount: float, damage_type: String, source: Dictionary = {}, ignore_def: float = 0, final_mult: float = 1) -> void:
 	if target.hp<=0:return
-	var resist = _resistance(target)
+	var resist = _resistance(target) if damage_type in ["法术","魔法"] else 0.0
 	if not source.is_empty() and source.get("hero",false):
 		ignore_def=minf(.6,ignore_def+minf(.3,.03*_b(22)))
 		resist=clampf(resist-minf(20,2*_b(23)),-30,80)
@@ -487,8 +520,9 @@ func _damage(target: Dictionary, amount: float, damage_type: String, source: Dic
 func _fx(kind: String, from: Vector2, to: Vector2, amount: float = 0, extra: Dictionary = {}) -> void:
 	var fx={"kind":kind,"from":from,"to":to,"pos":to,"time":.3,"ttl":.3,"amount":amount}
 	fx.merge(extra,true);fx.duration=fx.time;fx.ttl=fx.time;effects.append(fx)
-	if kind in ["arrow","slash","fire","frost","lightning","heal","sniper","magic"]: events.append({"type":"attack","effect":kind,"from":from,"to":to})
-	if kind=="enemy_attack": events.append({"type":"enemy_attack","effect":kind,"from":from,"to":to})
+	if kind in ["arrow","slash","fire","frost","lightning","heal","sniper","magic","enemy_attack","enemy_skill"]:
+		var event_type="enemy_attack" if kind.begins_with("enemy_") or extra.get("hostile",false) else "attack"
+		events.append({"type":event_type,"uid":extra.get("actor",-1),"effect":kind,"from":from,"to":to})
 	if effects.size()>180: effects.pop_front()
 
 func _spawn(id: String, route_id: String, progress: float = 0, hp_mult: float = 1, summoned: bool = false) -> Dictionary:
@@ -539,9 +573,8 @@ func _targets(h: Dictionary, ground_only: bool = false) -> Array:
 	var result: Array=[]
 	var melee=hero_defs[h.id].role in ["盾卫","战士"] and not (h.id=="W3" and h.skill_left>0)
 	for e in enemies:
-		if e.hp<=0 or not is_visible(e):continue
-		if e.air and (melee or ground_only):continue
-		if in_range(h,e.pos) or e.blocked_by==h.uid:result.append(e)
+		if e.hp<=0 or (e.air and (melee or ground_only)):continue
+		if (in_range(h,e.pos) or e.blocked_by==h.uid) and is_visible(e):result.append(e)
 	result.sort_custom(func(a,b):
 		if melee and (a.blocked_by==h.uid)!=(b.blocked_by==h.uid):return a.blocked_by==h.uid
 		if absf(a.remaining-b.remaining)>.001:return a.remaining<b.remaining
@@ -567,6 +600,23 @@ func step(dt: float = TICK) -> void:
 		accumulator-=TICK
 		_tick()
 
+# A rally advances only the spawn schedule. It never advances cooldowns,
+# hazards or simulated time, and the consumed gap cannot pay out twice.
+func incoming_wave() -> Dictionary:
+	if state!="running" or spawn_cursor>=spawn_queue.size() or enemies.size()>=120:return {}
+	var item=spawn_queue[spawn_cursor]
+	var gap=float(item.at)-spawn_clock
+	if item.wave<=wave or gap<=0.001:return {}
+	return {"wave":item.wave,"seconds":ceili(gap),"bonus":mini(5,floori(gap*0.5)),"route":item.route}
+
+func rally_wave() -> bool:
+	var incoming=incoming_wave()
+	if incoming.is_empty():return false
+	spawn_clock=spawn_queue[spawn_cursor].at
+	dp=minf(100,dp+incoming.bonus)
+	inputs.append({"at":time,"action":"rally","wave":incoming.wave})
+	return true
+
 func _tick() -> void:
 	time+=TICK
 	dp=minf(100,dp+TICK*(1+minf(.8,.08*_b(9))))
@@ -588,7 +638,8 @@ func _tick() -> void:
 		var old_left=float(h.skill_left)
 		h.skill_left=maxf(0,h.skill_left-TICK)
 		if old_left>0 and h.skill_left<=0 and h.id=="D3":h.max_hp=_hero_base_hp(h);h.hp=minf(h.hp,h.max_hp)
-		h.skill_cd=maxf(maxf(0,h.skill_cd-TICK*_cd_speed(h)),maxf(0,float(h.get("cd_floor",0))-time)*_cd_speed(h))
+		var recharge=_cd_speed(h)
+		h.skill_cd=maxf(maxf(0,h.skill_cd-TICK*recharge),maxf(0,float(h.get("cd_floor",0))-time)*recharge)
 		if h.auto_skill and h.skill_cd<=0 and h.skill_left<=0:cast_skill(h.uid)
 		if h.skill_left>0 and h.id in ["F2","S2"] and time-h.skill_started>=float(h.pulse)*2-.00001 and h.pulse<5:_pulse(h);h.pulse+=1
 		if h.id=="D1" and h.skill_left>0:_heal(h,h.max_hp*.01*TICK,h)
@@ -605,7 +656,8 @@ func _tick() -> void:
 	for e in enemies.duplicate():
 		if e.hp<=0:continue
 		e.attack_cd-=TICK
-		if e.attack_cd<=0 and not _controlled(e) and not _enemy_casting(e):_enemy_attack(e)
+		if e.attack_cd<=0 and (e.blocked_by!=0 or float(enemy_defs[e.id].range_tiles)>0) and not _controlled(e) and not _enemy_casting(e):
+			_enemy_attack(e)
 	_cleanup()
 	if core<=0 or boss_leaked:
 		state="defeat";events.append({"type":"defeat","reason":"首领突破防线" if boss_leaked else "核心失守"})
@@ -618,6 +670,7 @@ func _has_pending_spawns() -> bool:
 	return false
 
 func _tick_status(unit: Dictionary) -> void:
+	if unit.statuses.is_empty() and unit.shields.is_empty():return
 	if not unit.get("hero",false) and _power(unit,"slow")>0:statistics.slow_seconds+=TICK
 	var dots={}
 	for s in unit.statuses:
@@ -638,13 +691,22 @@ func _tick_status(unit: Dictionary) -> void:
 	unit.shields=unit.shields.filter(func(s):return s.until>time and s.amount>.001)
 
 func _move_and_block() -> void:
-	for h in heroes:h.blocked=[]
+	var blockers: Array=[]
+	var capacity: Dictionary={}
+	for h in heroes:
+		h.blocked.clear()
+		var weight=_block(h)
+		if h.hp>0 and weight>0:
+			blockers.append(h)
+			capacity[h.uid]=weight
 	for e in enemies:
 		if e.hp<=0:continue
 		if e.blocked_by!=0:
 			var blocker=_hero(e.blocked_by)
 			if blocker.is_empty():e.blocked_by=0
-			else:blocker.blocked.append(e.uid)
+			else:
+				blocker.blocked.append(e.uid)
+				if capacity.has(blocker.uid):capacity[blocker.uid]-=int(enemy_defs[e.id].block_weight)
 	for e in enemies:
 		if e.hp<=0 or e.blocked_by!=0 or _controlled(e) or _power(e,"root")>0 or e.stop_until>time:continue
 		var slow=_power(e,"slow")
@@ -655,13 +717,11 @@ func _move_and_block() -> void:
 		e.progress+=speed*TICK
 		_update_position(e)
 		if not e.air:
-			for h in heroes:
-				if h.hp<=0 or _block(h)<=0 or h.pos.distance_to(e.pos)>.35+speed*TICK:continue
-				var used=0
-				for uid in h.blocked:
-					var blocked=_enemy(uid)
-					if not blocked.is_empty():used+=int(enemy_defs[blocked.id].block_weight)
-				if _block(h)-used<int(enemy_defs[e.id].block_weight):continue
+			for h in blockers:
+				if h.hp<=0 or h.pos.distance_to(e.pos)>.35+speed*TICK:continue
+				var weight=int(enemy_defs[e.id].block_weight)
+				if capacity[h.uid]<weight:continue
+				capacity[h.uid]-=weight
 				e.blocked_by=h.uid;h.blocked.append(e.uid)
 				e.progress=old_progress;_update_position(e)
 				if e.id=="Wf3" and not e.charged:
@@ -695,7 +755,7 @@ func _cleanup() -> void:
 			for other in core_states:core=mini(core,int(other.hp))
 			if _boss(e):boss_leaked=true
 			enemies.erase(e)
-			events.append({"type":"leak","id":e.id,"pos":e.pos,"core":core,"core_id":heart.id,"core_hp":heart.hp})
+			events.append({"type":"leak","uid":e.uid,"id":e.id,"pos":e.pos,"core":core,"core_id":heart.id,"core_hp":heart.hp})
 
 func cast_skill(uid: int) -> Dictionary:
 	var h=_hero(uid)
@@ -774,7 +834,7 @@ func _hero_attack(h: Dictionary) -> bool:
 				if e.hp>0 and e.air==main.air and e.pos.distance_to(main.pos)<=radius:
 					_damage(e,atk,"法术",h)
 					if empowered:_status(e,"burn",60,3,str(h.uid),true)
-			_fx("fire",h.pos,main.pos,atk,{"radius":radius,"time":.4})
+			_fx("fire",h.pos,main.pos,atk,{"actor":h.uid,"radius":radius,"time":.4})
 		"F3":
 			var chain=[main]
 			var multipliers=[1.0,.85,.7,.55,.4] if empowered else [1.0,.7,.5]
@@ -788,13 +848,13 @@ func _hero_attack(h: Dictionary) -> bool:
 				chain.append(next)
 			for i in range(chain.size()):
 				_damage(chain[i],atk*multipliers[i],"法术",h)
-				_fx("lightning",h.pos if i==0 else chain[i-1].pos,chain[i].pos,atk)
+				_fx("lightning",h.pos if i==0 else chain[i-1].pos,chain[i].pos,atk,{"actor":h.uid})
 			if empowered and h.attacks%3==0:_status(main,"stun",1,1,str(h.uid))
 		"W2":
 			for e in targets.slice(0,3 if empowered else 1):
 				_damage(e,atk*(1.4 if empowered else 1),"物理",h);_status(e,"armor",.1,5,str(h.uid))
 				if empowered:_status(e,"burn",75,4,str(h.uid),true)
-				_fx("slash",h.pos,e.pos,atk)
+				_fx("slash",h.pos,e.pos,atk,{"actor":h.uid})
 		_:
 			var count=2 if h.id=="A1" and empowered else 1
 			if h.id=="W1" and empowered:
@@ -807,7 +867,7 @@ func _hero_attack(h: Dictionary) -> bool:
 					for _n in range(posmod(4-h.dir,4)):delta=Vector2(-delta.y,delta.x)
 					if roundi(delta.x)==4:final_mult=1.2
 				_damage(e,atk,str(def.damage_type),h,.35 if h.id=="A2" and empowered else 0,final_mult)
-				_fx("arrow" if def.role=="射手" else ("slash" if def.role in ["战士","盾卫"] else "magic"),h.pos,e.pos,atk)
+				_fx("arrow" if def.role=="射手" else ("slash" if def.role in ["战士","盾卫"] else "magic"),h.pos,e.pos,atk,{"actor":h.uid})
 				match h.id:
 					"A2":_status(e,"burn",90 if empowered else 50,4,str(h.uid),true)
 					"F2":_status(e,"slow",.2,2,str(h.uid))
@@ -820,7 +880,7 @@ func _hero_attack(h: Dictionary) -> bool:
 					if e.uid==main.uid:continue
 					var delta=e.pos-main.pos
 					if delta.dot(vector)>0 and absf(delta.cross(vector))<=.5:
-						_damage(e,atk*.7,"物理",h);_fx("arrow",main.pos,e.pos);pierced+=1
+						_damage(e,atk*.7,"物理",h);_fx("arrow",main.pos,e.pos,0,{"actor":h.uid});pierced+=1
 						if pierced>=2:break
 	return true
 
@@ -852,7 +912,7 @@ func _enemy_attack(e: Dictionary) -> void:
 	else:
 		_damage(target,_attack(e)*mult,dtype,e)
 		if _power(e,"acid")>0:_status(target,"poison",35,5,str(e.uid),true);e.statuses=e.statuses.filter(func(s):return s.kind!="acid")
-	_fx("enemy_attack",e.pos,target.pos)
+	_fx("enemy_attack",e.pos,target.pos,0,{"actor":e.uid})
 
 func _environment() -> void:
 	var interval=45 if map_data.id=="cave" else (35 if map_data.id=="rift" else 0)
@@ -912,6 +972,7 @@ func _init_enemy_skills(e: Dictionary) -> void:
 	for key in e.skills:e.skills[key]=time+float(e.skills[key])
 
 func _enemy_skills(e: Dictionary) -> void:
+	if e.skills.is_empty() and e.id!="P6" and not _boss(e):return
 	var ratio=e.hp/e.max_hp
 	if e.id=="P6" and ratio<.3 and not e.phases.has("shield"):
 		e.phases.shield=true;_shield(e,e.max_hp*.15,8,"phase")
@@ -932,10 +993,10 @@ func _enemy_skills(e: Dictionary) -> void:
 			if ratio<=.3 and not e.phases.has("30"):
 				e.phases["30"]=true;e.phase_as=25;_shield(e,e.max_hp*.2,15,"phase")
 				events.append({"type":"boss_phase","id":e.id,"text":"黯根王座：最终护盾"})
-	if _controlled(e) or _power(e,"silence")>0 or _enemy_casting(e):return
 	if _boss(e) and e.cast_gap>time:return
 	for key in e.skills:
 		if float(e.skills[key])>time:continue
+		if _controlled(e) or _power(e,"silence")>0 or _enemy_casting(e):return
 		if _trigger_enemy_skill(e,key):
 			var periods={"bash":12,"bomb":14,"rally":18,"quake":18,"summon_g":26,"acid":12,"harden":18,"tide":16,"bubble":20,"mudrain":20,"summon_l":28,"mark":14,"screech":16,"shadow":18,"howl":20,"mooncut":18,"night":26,"darklamp":14,"soulblade":16,"silence":20,"slash":18,"candle":20,"summon_p":30,"ember":15,"wall":20,"dive":18,"flame":18,"shell":20,"sever":18,"rain":24,"command":30}
 			e.skills[key]=time+float(periods.get(key,20))*(.9 if e.id=="D7" and e.phases.has("65") else 1)
@@ -996,14 +1057,14 @@ func _trigger_enemy_skill(e: Dictionary,key: String) -> bool:
 				"darklamp":_status(target,"healdown",.25,6,str(e.uid))
 				"ember":_damage(target,_attack(e)*1.2,"法术",e);_status(target,"burn",45,4,str(e.uid),true)
 				"dive":_damage(target,_attack(e)*1.4,"法术",e);e.stop_until=time+1
-			_fx("enemy_skill",e.pos,target.pos)
+			_fx("enemy_skill",e.pos,target.pos,0,{"actor":e.uid})
 		"slash":
 			var near: Array=[]
 			for h in heroes:
 				if h.hp>0 and h.pos.distance_to(e.pos)<=1.2:near.append(h)
 			near.sort_custom(func(a,b):return a.pos.distance_to(e.pos)<b.pos.distance_to(e.pos))
 			if near.is_empty():return false
-			for h in near.slice(0,2):_damage(h,_attack(e)*1.5,"物理",e);_fx("slash",e.pos,h.pos)
+			for h in near.slice(0,2):_damage(h,_attack(e)*1.5,"物理",e);_fx("slash",e.pos,h.pos,0,{"actor":e.uid,"hostile":true})
 		"bomb","quake","mudrain","shadow","mooncut","silence","candle","flame","sever","rain":
 			if target.is_empty():return false
 			var positions: Array=[]

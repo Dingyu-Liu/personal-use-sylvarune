@@ -1,0 +1,1261 @@
+{
+  "description": "Godot 4.5.1 x86_64 macOS, 400 fixed simulation ticks per run. Not a wall-clock FPS or phone benchmark. Legal stage 1-5 deployment replaces old coordinates.",
+  "before": [
+    {
+      "average_tick_ms": 3.275215,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 17.964,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 1.310086
+    },
+    {
+      "average_tick_ms": 3.24911,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 15.785,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 1.299644
+    },
+    {
+      "average_tick_ms": 3.328635,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 15.702,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 1.331454
+    }
+  ],
+  "after": [
+    {
+      "average_tick_ms": 1.584125,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 9.966,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 0.63365
+    },
+    {
+      "average_tick_ms": 1.5755125,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 10.431,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 0.630205
+    },
+    {
+      "average_tick_ms": 1.580445,
+      "bounded_effects": 7,
+      "ending_enemies": 21,
+      "ending_heroes": 2,
+      "fixed_ticks": 400,
+      "maximum_tick_ms": 9.904,
+      "simulated_seconds": 20,
+      "starting_enemies": 120,
+      "starting_heroes": 8,
+      "wall_seconds": 0.632178
+    }
+  ],
+  "simulation_checks": 300,
+  "strategy_diagnostic": {
+    "squad": [
+      "A1",
+      "D1",
+      "F1",
+      "W1",
+      "H1",
+      "S1"
+    ],
+    "note": "One automatic squad on every layout. Results from this limited strategy are not a measure of difficulty for an experienced player using campaign unlocks.",
+    "results": [
+      {
+        "core": 12,
+        "heroes": 5,
+        "kills": 39,
+        "leaks": 0,
+        "seconds": 185.550000000008,
+        "stage": "1-1",
+        "state": "victory"
+      },
+      {
+        "core": 12,
+        "heroes": 5,
+        "kills": 50,
+        "leaks": 0,
+        "seconds": 193.90000000001,
+        "stage": "1-2",
+        "state": "victory"
+      },
+      {
+        "core": 10,
+        "heroes": 6,
+        "kills": 59,
+        "leaks": 0,
+        "seconds": 186.250000000008,
+        "stage": "1-3",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 6,
+        "kills": 21,
+        "leaks": 12,
+        "seconds": 176.800000000006,
+        "stage": "1-4",
+        "state": "defeat"
+      },
+      {
+        "core": 2,
+        "heroes": 6,
+        "kills": 43,
+        "leaks": 8,
+        "seconds": 211.800000000014,
+        "stage": "1-5",
+        "state": "defeat"
+      },
+      {
+        "core": 10,
+        "heroes": 4,
+        "kills": 52,
+        "leaks": 0,
+        "seconds": 197.450000000011,
+        "stage": "2-1",
+        "state": "victory"
+      },
+      {
+        "core": 1,
+        "heroes": 3,
+        "kills": 48,
+        "leaks": 9,
+        "seconds": 199.800000000011,
+        "stage": "2-2",
+        "state": "victory"
+      },
+      {
+        "core": 3,
+        "heroes": 6,
+        "kills": 56,
+        "leaks": 7,
+        "seconds": 212.700000000014,
+        "stage": "2-3",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 6,
+        "kills": 20,
+        "leaks": 10,
+        "seconds": 102.649999999996,
+        "stage": "2-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 7,
+        "leaks": 10,
+        "seconds": 64.1999999999985,
+        "stage": "2-5",
+        "state": "defeat"
+      },
+      {
+        "core": 10,
+        "heroes": 4,
+        "kills": 62,
+        "leaks": 0,
+        "seconds": 190.650000000009,
+        "stage": "3-1",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 29,
+        "leaks": 10,
+        "seconds": 149.6,
+        "stage": "3-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 4,
+        "kills": 9,
+        "leaks": 10,
+        "seconds": 69.5999999999982,
+        "stage": "3-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 4,
+        "kills": 12,
+        "leaks": 18,
+        "seconds": 96.3499999999967,
+        "stage": "3-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 4,
+        "kills": 9,
+        "leaks": 10,
+        "seconds": 69.8999999999982,
+        "stage": "3-5",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 21,
+        "leaks": 10,
+        "seconds": 129.199999999995,
+        "stage": "4-1",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 4,
+        "leaks": 10,
+        "seconds": 51.2999999999992,
+        "stage": "4-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 9,
+        "leaks": 10,
+        "seconds": 73.8999999999979,
+        "stage": "4-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 5,
+        "leaks": 18,
+        "seconds": 72.299999999998,
+        "stage": "4-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 5,
+        "leaks": 10,
+        "seconds": 49.5499999999993,
+        "stage": "4-5",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 14,
+        "leaks": 10,
+        "seconds": 99.0499999999965,
+        "stage": "5-1",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 0,
+        "leaks": 10,
+        "seconds": 47.4499999999994,
+        "stage": "5-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 6,
+        "leaks": 10,
+        "seconds": 60.5499999999987,
+        "stage": "5-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 6,
+        "leaks": 12,
+        "seconds": 72.399999999998,
+        "stage": "5-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 0,
+        "leaks": 27,
+        "seconds": 106.349999999996,
+        "stage": "5-5",
+        "state": "defeat"
+      }
+    ],
+    "clears": 7
+  },
+  "unlock_diagnostic": {
+    "note": "Assume every prior campaign stage has been cleared. Automatically pick from available heroes with no manual skill timing or layout-specific tactics.",
+    "results": [
+      {
+        "core": 12,
+        "heroes": 5,
+        "kills": 39,
+        "leaks": 0,
+        "seconds": 185.550000000008,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-1",
+        "state": "victory"
+      },
+      {
+        "core": 12,
+        "heroes": 5,
+        "kills": 50,
+        "leaks": 0,
+        "seconds": 193.90000000001,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-2",
+        "state": "victory"
+      },
+      {
+        "core": 10,
+        "heroes": 6,
+        "kills": 59,
+        "leaks": 0,
+        "seconds": 186.250000000008,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-3",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 6,
+        "kills": 29,
+        "leaks": 13,
+        "seconds": 266.200000000026,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "1-4",
+        "state": "defeat"
+      },
+      {
+        "core": 4,
+        "heroes": 6,
+        "kills": 45,
+        "leaks": 6,
+        "seconds": 211.800000000014,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "1-5",
+        "state": "defeat"
+      },
+      {
+        "core": 10,
+        "heroes": 4,
+        "kills": 52,
+        "leaks": 0,
+        "seconds": 199.050000000011,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "2-1",
+        "state": "victory"
+      },
+      {
+        "core": 2,
+        "heroes": 6,
+        "kills": 49,
+        "leaks": 8,
+        "seconds": 184.900000000008,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "2-2",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 8,
+        "leaks": 10,
+        "seconds": 90.349999999997,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 7,
+        "kills": 13,
+        "leaks": 12,
+        "seconds": 93.8499999999968,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 2,
+        "leaks": 10,
+        "seconds": 41.4999999999998,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-5",
+        "state": "defeat"
+      },
+      {
+        "core": 10,
+        "heroes": 4,
+        "kills": 62,
+        "leaks": 0,
+        "seconds": 193.05000000001,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "3-1",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 8,
+        "leaks": 10,
+        "seconds": 72.549999999998,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "3-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 11,
+        "leaks": 10,
+        "seconds": 69.2499999999982,
+        "squad": [
+          "A3",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S1"
+        ],
+        "stage": "3-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 5,
+        "leaks": 16,
+        "seconds": 73.599999999998,
+        "squad": [
+          "A3",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S1"
+        ],
+        "stage": "3-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 1,
+        "leaks": 10,
+        "seconds": 44.6499999999996,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "3-5",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 16,
+        "leaks": 10,
+        "seconds": 115.149999999996,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W3",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "4-1",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 0,
+        "kills": 0,
+        "leaks": 10,
+        "seconds": 46.2499999999995,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W3",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "4-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 0,
+        "kills": 1,
+        "leaks": 10,
+        "seconds": 51.6999999999992,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H2",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 0,
+        "kills": 3,
+        "leaks": 18,
+        "seconds": 70.2999999999981,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H2",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 1,
+        "leaks": 10,
+        "seconds": 43.1499999999997,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-5",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 3,
+        "leaks": 10,
+        "seconds": 65.3499999999984,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-1",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 0,
+        "kills": 0,
+        "leaks": 10,
+        "seconds": 46.3499999999995,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 0,
+        "kills": 0,
+        "leaks": 10,
+        "seconds": 52.1499999999992,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 1,
+        "leaks": 11,
+        "seconds": 55.049999999999,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 0,
+        "leaks": 26,
+        "seconds": 97.8999999999966,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-5",
+        "state": "defeat"
+      }
+    ],
+    "clears": 6
+  },
+  "relaxed_diagnostic": {
+    "note": "Same unlock order and per-stage seeds as unlock_diagnostic, with Relaxed enabled. No manual skill timing or boss-specific tactics.",
+    "clears": 15,
+    "results": [
+      {
+        "core": 16,
+        "heroes": 6,
+        "kills": 39,
+        "leaks": 0,
+        "seconds": 187.850000000008,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-1",
+        "state": "victory"
+      },
+      {
+        "core": 16,
+        "heroes": 6,
+        "kills": 50,
+        "leaks": 0,
+        "seconds": 194.65000000001,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-2",
+        "state": "victory"
+      },
+      {
+        "core": 14,
+        "heroes": 6,
+        "kills": 59,
+        "leaks": 0,
+        "seconds": 191.000000000009,
+        "squad": [
+          "A1",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1"
+        ],
+        "stage": "1-3",
+        "state": "victory"
+      },
+      {
+        "core": 14,
+        "heroes": 7,
+        "kills": 42,
+        "leaks": 0,
+        "seconds": 412.050000000059,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "1-4",
+        "state": "victory"
+      },
+      {
+        "core": 13,
+        "heroes": 7,
+        "kills": 50,
+        "leaks": 1,
+        "seconds": 225.300000000017,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W1",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "1-5",
+        "state": "defeat"
+      },
+      {
+        "core": 14,
+        "heroes": 4,
+        "kills": 52,
+        "leaks": 0,
+        "seconds": 206.700000000013,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "2-1",
+        "state": "victory"
+      },
+      {
+        "core": 12,
+        "heroes": 3,
+        "kills": 55,
+        "leaks": 2,
+        "seconds": 206.200000000013,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "S1",
+          "A1"
+        ],
+        "stage": "2-2",
+        "state": "victory"
+      },
+      {
+        "core": 7,
+        "heroes": 8,
+        "kills": 56,
+        "leaks": 7,
+        "seconds": 207.450000000013,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-3",
+        "state": "victory"
+      },
+      {
+        "core": 10,
+        "heroes": 6,
+        "kills": 45,
+        "leaks": 4,
+        "seconds": 184.150000000008,
+        "squad": [
+          "A2",
+          "D1",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-4",
+        "state": "victory"
+      },
+      {
+        "core": 10,
+        "heroes": 7,
+        "kills": 50,
+        "leaks": 4,
+        "seconds": 236.100000000019,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H1",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "2-5",
+        "state": "defeat"
+      },
+      {
+        "core": 14,
+        "heroes": 5,
+        "kills": 62,
+        "leaks": 0,
+        "seconds": 199.700000000011,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "3-1",
+        "state": "victory"
+      },
+      {
+        "core": 14,
+        "heroes": 7,
+        "kills": 61,
+        "leaks": 0,
+        "seconds": 181.750000000007,
+        "squad": [
+          "A2",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A1",
+          "S1"
+        ],
+        "stage": "3-2",
+        "state": "victory"
+      },
+      {
+        "core": 14,
+        "heroes": 8,
+        "kills": 73,
+        "leaks": 0,
+        "seconds": 187.450000000008,
+        "squad": [
+          "A3",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S1"
+        ],
+        "stage": "3-3",
+        "state": "victory"
+      },
+      {
+        "core": 12,
+        "heroes": 6,
+        "kills": 50,
+        "leaks": 3,
+        "seconds": 188.550000000009,
+        "squad": [
+          "A3",
+          "D2",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S1"
+        ],
+        "stage": "3-4",
+        "state": "victory"
+      },
+      {
+        "core": 13,
+        "heroes": 8,
+        "kills": 59,
+        "leaks": 1,
+        "seconds": 220.200000000016,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W2",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "3-5",
+        "state": "defeat"
+      },
+      {
+        "core": 3,
+        "heroes": 4,
+        "kills": 58,
+        "leaks": 11,
+        "seconds": 243.000000000021,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W3",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "4-1",
+        "state": "victory"
+      },
+      {
+        "core": 13,
+        "heroes": 8,
+        "kills": 68,
+        "leaks": 1,
+        "seconds": 204.250000000012,
+        "squad": [
+          "A3",
+          "D3",
+          "F1",
+          "W3",
+          "H2",
+          "F2",
+          "A2",
+          "S2"
+        ],
+        "stage": "4-2",
+        "state": "victory"
+      },
+      {
+        "core": 0,
+        "heroes": 6,
+        "kills": 57,
+        "leaks": 14,
+        "seconds": 209.200000000013,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H2",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-3",
+        "state": "defeat"
+      },
+      {
+        "core": 8,
+        "heroes": 5,
+        "kills": 48,
+        "leaks": 6,
+        "seconds": 191.500000000009,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H2",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-4",
+        "state": "victory"
+      },
+      {
+        "core": 3,
+        "heroes": 5,
+        "kills": 56,
+        "leaks": 11,
+        "seconds": 254.300000000024,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "4-5",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 32,
+        "leaks": 14,
+        "seconds": 173.350000000005,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-1",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 3,
+        "kills": 20,
+        "leaks": 14,
+        "seconds": 118.349999999995,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-2",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 42,
+        "leaks": 14,
+        "seconds": 180.750000000007,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-3",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 1,
+        "kills": 15,
+        "leaks": 22,
+        "seconds": 117.099999999995,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-4",
+        "state": "defeat"
+      },
+      {
+        "core": 0,
+        "heroes": 2,
+        "kills": 28,
+        "leaks": 27,
+        "seconds": 218.500000000015,
+        "squad": [
+          "A3",
+          "D3",
+          "F3",
+          "W3",
+          "H3",
+          "F1",
+          "A2",
+          "F2"
+        ],
+        "stage": "5-5",
+        "state": "defeat"
+      }
+    ]
+  }
+}

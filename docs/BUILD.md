@@ -1,6 +1,6 @@
 # macOS offline preview build
 
-The preview is a native `.app` containing a compiled launcher, an x86_64 Godot
+The preview is a native `.app` containing a compiled launcher, a universal Godot
 4.5.1 runtime and one exported `game.pck`. Finder launches the bundled runtime
 directly. No development server, installed Godot, Python, JavaScript runtime or
 SDK is needed to play it. All pictures, fonts, audio, data and scripts are inside
@@ -10,16 +10,16 @@ survive moving the app or replacing it with a newer build.
 ## Build on this Mac
 
 ```sh
-python3 tools/build_macos.py --zip
+python3 tools/build_macos.py --arch universal --zip
 ```
 
 Default engine:
 `../.toolchain/Godot.app/Contents/MacOS/Godot`, verified against version
 `4.5.1.stable.official.f62fdbde1`. An alternate path can be supplied with
-`--engine /absolute/path/to/Godot`. `--arch native` is the default. The current
-machine is x86_64 macOS 15.7.9, so the delivered app uses x86_64. `--arch universal`
-builds both launcher architectures and retains the original universal runtime,
-but that output is larger and its arm64 behavior has not been tested here.
+`--engine /absolute/path/to/Godot`. `--arch native` is the default. The 1.5.0 release
+uses `--arch universal`, which builds the launcher for Intel and Apple silicon
+and retains both architectures in the bundled runtime. The packaged game was
+run on Intel hardware. Apple silicon gameplay has not been tested.
 
 Build prerequisites are the existing official Godot download and standard
 macOS `clang`, `lipo`, `sips`, `iconutil`, `codesign` and `ditto` tools. The build
@@ -43,8 +43,7 @@ build; rebuild after the final code or resource edit.
 - `delivery/macos/build-report.json`: version, architecture, hashes, size/checks
 - `import.log`, `export.log`, `codesign.log`, `headless-smoke.log`
 
-The 1.2.1 local demo build created on 2026-12-03 is about 222 MiB unpacked and
-120 MiB zipped. The exported game pack is about 43 MiB. The largest component
+The [1.5.0 universal ZIP](releases/1.5.0/download-manifest.json) is about 287 MiB. The largest component
 is the official runtime, which contains editor functionality even though the
 launcher always supplies `--main-pack`. Use a proper release export template
 for a smaller later distribution. Runtime exports exclude art/audio source,

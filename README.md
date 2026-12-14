@@ -2,24 +2,26 @@
 
 Just experimenting for fun; no practical purpose.
 
+**[v1.5.0 · First Light](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/tag/v1.5.0)** brings a new woodland camp, five illustrated battlefields, four original tracks and an optional Relaxed difficulty.
+
 **森符秘境：守林誓约** — a personal, offline tower defense game made with Godot 4.5.1, with Android and macOS builds. The interface and full character/world stories support English and Simplified Chinese. New saves default to English; change the language in Settings.
 
-![Wardens' camp](docs/screenshots/03_wardens_camp.png)
+![First Light camp on macOS](docs/releases/1.5.0/camp.jpg)
 
 ## Download and play
 
-Open **[Releases](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/latest)** for the playable builds. GitHub's **Code → Download ZIP** downloads the editable project, not an installed game.
+Choose your platform below or visit **[Releases](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/latest)**. To edit the game, use **Code → Download ZIP** and open the project in Godot.
 
 | File | Purpose |
 | --- | --- |
-| [SylvaRune-1.4.0-Android.apk](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.4.0/SylvaRune-1.4.0-Android.apk) | Direct installation on an Android phone, API 24 or later; play in landscape. |
-| [SylvaRune-1.4.0-macOS-x86_64.zip](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.4.0/SylvaRune-1.4.0-macOS-x86_64.zip) | Unzip and open the included app on an Intel Mac, macOS 11 or later. |
-| [SylvaRune-1.4.0-code1004001-Android.aab](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.4.0/SylvaRune-1.4.0-code1004001-Android.aab) | Android App Bundle for Play Console/testing tools; cannot be installed by tapping it on a phone. |
-| [SHA256SUMS.txt](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.4.0/SHA256SUMS.txt) | Checksums of the downloadable builds. |
+| [SylvaRune-1.5.0-Android.apk](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.5.0/SylvaRune-1.5.0-Android.apk) | Install on Android 7.0 or later and play in landscape. Update the previous APK in place to keep your save. |
+| [SylvaRune-1.5.0-macOS-Universal.zip](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.5.0/SylvaRune-1.5.0-macOS-Universal.zip) | Unzip and open on an Intel or Apple silicon Mac running macOS 11 or later. |
+| [SylvaRune-1.5.0-code1005001-Android.aab](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.5.0/SylvaRune-1.5.0-code1005001-Android.aab) | Android App Bundle for Play Console and testing tools. For direct installation, choose the APK. |
+| [SHA256SUMS.txt](https://github.com/Dingyu-Liu/personal-use-sylvarune/releases/download/v1.5.0/SHA256SUMS.txt) | Checksums of the downloadable builds. |
 
-**手机试玩：** 下载 APK 后安装；已有旧版时选择更新，保留原有存档。**电脑试玩：** 下载 macOS ZIP，解压后打开其中的应用。目前提供的电脑安装包为 Intel macOS 版。
+**安卓手机** 下载 APK 即可安装。已装 1.4.0 测试版的玩家可直接更新，保留进度。**Mac 电脑** 下载通用版 ZIP，解压后打开应用。游戏支持简体中文和英语，可在 Settings 中切换。
 
-The macOS app uses local ad-hoc signing and is not Apple-notarized. These are personal test builds; this repository does not indicate Google Play or Apple store approval.
+The macOS app is signed locally and has no Apple notarization.
 
 ## What's included
 
@@ -28,10 +30,13 @@ The macOS app uses local ad-hoc signing and is not Apple-notarized. These are pe
 - Animated squad selection, touch/mouse drag deployment, collapsible battle briefing and stage stories.
 - Campaign progression, free practice and an endless mode with blessings.
 - Character gallery and world/story archive, readable even before content is unlocked.
-- Delivered character portraits and four-direction animation atlases, Blender-rendered backgrounds, animated terrain effects, music and sound effects.
+- Original character portraits and four-direction animation atlases, new illustrated environments, terrain overlays drawn from the level data and four new music tracks.
+- Standard or Relaxed difficulty in campaign and practice. Call a wave early to earn up to five deployment points.
 - Local saves and offline play; Android and macOS keep their own progress.
 
-![Squad preparation](docs/screenshots/02_squad_preparation.png)
+![Squad preparation on macOS](docs/releases/1.5.0/squad.jpg)
+
+![Forest battle on macOS](docs/releases/1.5.0/forest.jpg)
 
 ## Open the source project
 
@@ -56,7 +61,7 @@ Install the matching Godot export templates and the platform tools first. Build 
 **macOS** — requires macOS command-line developer tools and Godot 4.5.1:
 
 ```sh
-python3 tools/build_macos.py --engine /path/to/Godot --zip
+python3 tools/build_macos.py --engine /path/to/Godot --arch universal --zip
 ```
 
 See [macOS build details](docs/BUILD.md).
@@ -65,14 +70,14 @@ See [macOS build details](docs/BUILD.md).
 
 | Android build | versionName | versionCode |
 | --- | --- | --- |
-| Direct-install APK | `1.4.0-test.1` | `1004000` |
-| AAB | `1.4.0` | `1004001` |
+| Direct-install APK | `1.5.0-test.1` | `1005000` |
+| AAB | `1.5.0` | `1005001` |
 
 The existing Android application ID is `com.sylvarune.td.preview`. Updating an installed copy requires its original signing identity. Private signing keys, passwords, local SDKs and editor caches are excluded from this repository.
 
 ## Screenshots and validation
 
-The screenshots in `docs/screenshots/` are actual captures of the existing APK running in an Android emulator. They are not physical-phone captures or new gameplay validation of the AAB. Existing automated reports are retained as historical evidence; uploading the project does not constitute a new full gameplay or balance test. The AAB passed packaging/signature checks and emulator installation/launch checks; its full visual gameplay has not been verified. See the [AAB validation record](docs/releases/1.4.0/android-aab-validation.json), [macOS build record](docs/releases/1.4.0/macos-validation.json), [download hashes](docs/releases/1.4.0/download-manifest.json), [source release validation](docs/release-validation-1.4.0.json) and [Android notes](docs/ANDROID_TEST.md).
+The screenshots above come from the packaged macOS game. The [1.5.0 release notes](docs/releases/1.5.0/README.md) cover device testing, simulation measurements and build checks. See the [download manifest](docs/releases/1.5.0/download-manifest.json) for file sizes and SHA-256 hashes. The [1.4.0 records](docs/releases/1.4.0/) and [earlier Android emulator screenshots](docs/screenshots/) remain available.
 
 ## Notices
 

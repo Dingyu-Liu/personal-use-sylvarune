@@ -2,22 +2,35 @@ extends SceneTree
 var config
 var Sim=load("res://game/simulation/battle_sim.gd")
 var report=[]
+var use_unlocks=false
+var assist=false
 func _initialize():
 	config=JSON.parse_string(FileAccess.get_file_as_string("res://data/design.json"))
-	for index in [0,4,9,14,19,24]:run_stage(index)
-	FileAccess.open("res://tests/sim_strategy_results.json",FileAccess.WRITE).store_string(JSON.stringify(report,"\t"))
+	use_unlocks="--unlocks" in OS.get_cmdline_user_args()
+	assist="--assist" in OS.get_cmdline_user_args()
+	for index in config.stages.size():run_stage(index)
+	var path="res://tests/sim_strategy_unlocked_results.json" if use_unlocks else "res://tests/sim_strategy_results.json"
+	if assist:path=path.replace("_results.json","_assisted_results.json")
+	FileAccess.open(path,FileAccess.WRITE).store_string(JSON.stringify(report,"\t"))
 	quit()
 func run_stage(index):
 	var sim=Sim.new()
-	var squad=["A1","D1","H1","F1","S1","W1"]
-	sim.setup(config,config.stages[index],squad)
-	var layouts={
-	"cave":[["A1",11,7,3],["D1",10,5,2],["H1",8,6,0],["F1",9,7,3],["S1",7,4,0],["W1",10,6,3]],
-	"marsh":[["A1",12,6,3],["D1",11,5,2],["H1",11,4,1],["F1",13,4,2],["S1",9,4,0],["W1",12,5,2]],
-	"forest":[["A1",11,4,0],["D1",12,5,1],["H1",13,4,1],["F1",11,7,0],["S1",9,7,0],["W1",13,5,2]],
-	"grave":[["D1",10,7,1],["F1",9,7,0],["H1",12,7,2],["A1",12,4,1],["S1",9,4,0],["W1",10,6,1]],
-	"rift":[["D1",11,5,3],["H1",11,6,0],["F1",10,4,1],["W1",12,7,1],["A1",13,4,1],["S1",9,7,0]]}
-	var commands=layouts[sim.map_data.id]
+	var squad=["A1","D1","F1","W1","H1","S1"]
+	# An optional second replay uses only the normal stage unlocks that precede this map.
+	if use_unlocks:
+		var store=preload("res://game/services/progress_store.gd").new(config,"user://unused_route_strategy.json")
+		var available=store.INITIAL.duplicate()
+		for n in index:
+			for id in store.unlock_stages:
+				if store.unlock_stages[id]==config.stages[n].id:available.append(id)
+		squad=[]
+		for group in [["A3","A2","A1"],["D3","D2","D1"],["F3","F1"],["W3","W2","W1"],["H3","H2","H1"],["F1","F2","A2","S1"],["A2","A1","F2"],["F2","S2","S1"]]:
+			for id in group:
+				if id in available and id not in squad:
+					squad.append(id)
+					break
+	sim.setup(config,config.stages[index],squad,{},12345+index,-1,assist)
+	var commands=preload("res://tests/route_strategy.gd").plan(sim,squad)
 	sim.start()
 	for _tick in range(16000):
 		for c in commands:
@@ -25,16 +38,18 @@ func run_stage(index):
 			for h in sim.heroes:
 				if h.id==c[0]:exists=true
 			if not exists:
+				if sim.heroes.size()>=sim.stage_data.deploy_limit:break
 				if float(sim.redeploy.get(c[0],0))>0:continue
 				if sim.dp>=sim.deploy_cost(c[0]):
 					var result=sim.deploy(c[0],Vector2i(c[1],c[2]),c[3])
 					if result.ok:sim.set_auto(result.uid,true)
 				break
-		if sim.map_data.id=="forest" and sim.heroes.size()>=4:
-			sim.operate_device(Vector2i(12,4));sim.operate_device(Vector2i(7,8))
-		if sim.map_data.id=="grave" and sim.heroes.size()>=4:sim.operate_device(Vector2i(9,6))
-		sim.step()
+		if sim.heroes.size()>=4:
+			for device in sim.devices.values():
+				if (device.kind in ["lamps","totems"] and not device.active) or device.warning:
+					sim.operate_device(device.cell)
+		sim.step();sim.drain_events()
 		if sim.state!="running":break
-	var result={"stage":config.stages[index].id,"state":sim.state,"seconds":sim.time,"kills":sim.kills,"leaks":sim.leaks,"core":sim.core,"heroes":sim.heroes.size(),"inputs":sim.inputs}
+	var result={"squad":squad,"stage":config.stages[index].id,"state":sim.state,"seconds":sim.time,"kills":sim.kills,"leaks":sim.leaks,"core":sim.core,"heroes":sim.heroes.size(),"inputs":sim.inputs}
 	report.append(result)
 	print("STRATEGY ",result.stage," ",result.state," t=",result.seconds," kills=",result.kills," leaks=",result.leaks," core=",result.core)
